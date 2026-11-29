@@ -4,7 +4,7 @@
 		<id>23</id>
 		<name>Nintendo - Game Boy Advance</name>
 		<description>Nintendo - Game Boy Advance</description>
-		<version>20261122-113507</version>
+		<version>20261129-051312</version>
 		<author>1988reload, aci68, Arctic Circle System, Aringon, Bent, BigFred, bikerspade, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, DeadSkullzJr, Densetsu, DeriLoko3, einstein95, ElBarto, Enker, FakeShemp, Flashfire42, fuzzball, Gefflon, Goratrix, Hiccup, hking0036, hydr0x, InternalLoss, Jack, jimmsu, Just001Kim, kaos, kazumi213, Larsenv, Lesserkuma, Madeline, MeguCocoa, Money_114, NESBrew12, niemand, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Prominos, Psychofox11, psykopat, rarenight, relax, RetroGamer, Rifu, root, sCZther, ShiroeNL, smesgr, SonGoku, Tauwasser, Tescu, togemet2, ufocrossing, UnlockerPT, Vallaine01, Whovian9369, xprism, xuom2, zg</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -6392,7 +6392,7 @@
 	</game>
 	<game name="Harvest Moon - Friends of Mineral Town (Europe)" id="1412">
 		<description>Harvest Moon - Friends of Mineral Town (Europe)</description>
-		<rom name="Harvest Moon - Friends of Mineral Town (Europe).gba" size="8388608" crc="f50f82ad" md5="02a9fddd43013966303a043db1c0a479" sha1="7ba1ec1e46ce424e3c6fd72e4e8d5e9eb5ede247" serial="A4NP"/>
+		<rom name="Harvest Moon - Friends of Mineral Town (Europe).gba" size="8388608" crc="f50f82ad" md5="02a9fddd43013966303a043db1c0a479" sha1="7ba1ec1e46ce424e3c6fd72e4e8d5e9eb5ede247" sha256="cfe6ec353fce12d8e36737bcc6e065120f808496fef5d3f8911a581a0850f97e" serial="A4NP"/>
 	</game>
 	<game name="Harvest Moon - More Friends of Mineral Town (USA)" id="2041">
 		<description>Harvest Moon - More Friends of Mineral Town (USA)</description>
