@@ -4,7 +4,7 @@
 		<id>64</id>
 		<name>Nintendo - Nintendo 3DS (Decrypted)</name>
 		<description>Nintendo - Nintendo 3DS (Decrypted)</description>
-		<version>20261125-054755</version>
+		<version>20261129-135441</version>
 		<author>1988reload, aci68, ajax16384, ajshell1, Arctic Circle System, Aringon, b2071988, Bent, bikerspade, buckwheat, Bumpfi, C. V. Reynolds, Connie, coraz, Datman, DeadSkullzJr, Densetsu, EggmanPEI, einstein95, Fonix, Gefflon, Hiccup, InternalLoss, Jack, jimmsu, Just001Kim, kaos, Larsenv, MeguCocoa, MisterSheeple, Money_114, NESBrew12, nnssxx, NovaAurora, number, PPLToast, psykopat, rarenight, relax, Rifu, scorp256, SonGoku, Tauwasser, TBemme, togemet2, u53r123, Xenirina, xprism, xuom2, ZeroSkill, zg, Zora</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -5036,6 +5036,12 @@
 		<game_id>0004000000154100</game_id>
 		<rom name="LEGO Movie Videogame, The (Japan).3ds" size="536870912" crc="beb6bd62" md5="1e1e248f389c7f5fff0a53e3301d8298" sha1="800cccad1df9cc15bf93c111c6137c0094cb1851" serial="CTR-P-AFJJ"/>
 	</game>
+	<game name="LEGO Movie Videogame, The (Europe) (Beta)" id="z237" cloneofid="0861">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>LEGO Movie Videogame, The (Europe) (Beta)</description>
+		<rom name="LEGO Movie Videogame, The (Europe) (Beta).3ds" size="536870912" crc="2abca0db" md5="141a4509bf993c4f9d7a2fa50e7a67a3" sha1="c8d615750d5ddc1731c47abf5d5d29eb13f5a347" sha256="812064b61243b984ca095cbd8e0579aabf11e9dcf8ecb78decd7b525d48c096c" serial="CTR-P-AFJP"/>
+	</game>
 	<game name="LEGO Ninjago - L'Ombre de Ronin (France) (En,Fr,De,Es,It,Nl,Da)" id="1223" cloneofid="z210">
 		<category>Games</category>
 		<description>LEGO Ninjago - L'Ombre de Ronin (France) (En,Fr,De,Es,It,Nl,Da)</description>
@@ -5625,6 +5631,12 @@
 		<description>Mario &amp; Sonic at the London 2012 Olympic Games (USA) (En,Fr,Es) (Rev 1)</description>
 		<game_id>0004000000054800</game_id>
 		<rom name="Mario &amp; Sonic at the London 2012 Olympic Games (USA) (En,Fr,Es) (Rev 1).3ds" size="536870912" crc="71ce15c3" md5="dedad847bf6b79cc710ea07dfe2ec696" sha1="7dce286c7394495d5dd447112c84e51b877c20b9" serial="CTR-P-ACME"/>
+	</game>
+	<game name="Mario &amp; Sonic at the London 2012 Olympic Games (Europe) (Beta) (2011-09-29)" id="z235" cloneofid="0109">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Mario &amp; Sonic at the London 2012 Olympic Games (Europe) (Beta) (2011-09-29)</description>
+		<rom name="Mario &amp; Sonic at the London 2012 Olympic Games (Europe) (Beta) (2011-09-29).3ds" size="536870912" crc="496995ae" md5="c02fd8b5737be135918337cabc93e221" sha1="c3e4849191a037c431255aa7dc52d3f936dace0d" sha256="f5398777228de562a15b965c9631a6bedfe133bbbb73bbbcfe6ddd88fdb4807d" serial="CTR-P-ACMP"/>
 	</game>
 	<game name="Mario &amp; Sonic at the Rio 2016 Olympic Games (USA) (En,Fr,Es)" id="1468" cloneofid="1473">
 		<description>Mario &amp; Sonic at the Rio 2016 Olympic Games (USA) (En,Fr,Es)</description>
@@ -10602,6 +10614,12 @@
 		<description>Thor - God of Thunder (USA) (En,Fr,Es)</description>
 		<game_id>0004000000040500</game_id>
 		<rom name="Thor - God of Thunder (USA) (En,Fr,Es).3ds" size="2147483648" crc="90ad27ba" md5="774094314cd8669ae1c5947213659203" sha1="1d00c72decf4e53e1c17b9970618e2c573bb4fd1" serial="CTR-P-AGTE"/>
+	</game>
+	<game name="Thor - God of Thunder (USA) (Beta) (2011-05-31)" id="z236" cloneofid="0029">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Thor - God of Thunder (USA) (Beta) (2011-05-31)</description>
+		<rom name="Thor - God of Thunder (USA) (Beta) (2011-05-31).3ds" size="2147483648" crc="7813d288" md5="1cbb698563c62ee505606d972d324edc" sha1="7129c4b9c5e08ccf6cc74978224f938f8593656b" sha256="68fc6582fa6a26390dd14089667c60f32e1363467c8cbd2cb3e335029584f187"/>
 	</game>
 	<game name="Time Travelers (Japan)" id="0396">
 		<description>Time Travelers (Japan)</description>

@@ -4,7 +4,7 @@
 		<id>32</id>
 		<name>Sega - Mega Drive - Genesis</name>
 		<description>Sega - Mega Drive - Genesis</description>
-		<version>20261127-004902</version>
+		<version>20261129-212532</version>
 		<author>1988reload, Arctic Circle System, Aringon, baldjared, BigFred, bikerspade, BitLooter, BlueMoon, buckwheat, C. V. Reynolds, coraz, dead_screem, DeadSkullzJr, Densetsu, DeriLoko3, EggmanPEI, einstein95, ElBarto, Flashfire42, Gefflon, gigadeath, Goratrix, Hiccup, Jack, Madeline, MeguCocoa, Money_114, niemand, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, Prominos, Psychofox11, psykopat, rarenight, relax, RetroUprising, Rifu, root, sCZther, ShiroeNL, smesgr, SonGoku, Special T, sunbeam, Tauwasser, TeamEurope, Vigi, xNo, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -2985,6 +2985,11 @@
 		<description>Cave Story - Doukutsu Monogatari (World) (Es) (v0.8.8) (Aftermarket) (Unl)</description>
 		<rom name="Cave Story - Doukutsu Monogatari (World) (Es) (v0.8.8) (Aftermarket) (Unl).md" size="4194304" crc="5c2e57ee" md5="331849f186cbbb9cfea69979d2a04796" sha1="dca233cee535e25189700b4e13c7f3f223ffc188" sha256="f0d53f67f9d87db70f1db8e72c34afc4e37390096ad6a2b92e502d4ba568935b" serial="ANDYG002-B1"/>
 	</game>
+	<game name="Caveman Panic (World) (v1.2) (Aftermarket) (Unl)" id="4112">
+		<category>Games</category>
+		<description>Caveman Panic (World) (v1.2) (Aftermarket) (Unl)</description>
+		<rom name="Caveman Panic (World) (v1.2) (Aftermarket) (Unl).md" size="393216" crc="90675d09" md5="61fb63f415f291584f810897f578934f" sha1="5f485a01844178e11c7bdc88ceea51d7c1a1b23e" sha256="7fdb9eb2b4f9ebdeb7a4c2ace0ece76972252e42382cda9a2827b8291d410db2" serial="CAVEPANC-03"/>
+	</game>
 	<game name="Cells &amp; Bombs (World) (Aftermarket) (Unl)" id="3654">
 		<category>Games</category>
 		<description>Cells &amp; Bombs (World) (Aftermarket) (Unl)</description>
@@ -4085,6 +4090,16 @@
 		<category>Preproduction</category>
 		<description>Dan Marino's Power Play Football (USA) (Proto)</description>
 		<rom name="Dan Marino's Power Play Football (USA) (Proto).md" size="2097152" crc="05fcb837" md5="0f88746b92a77cf44c7f4855a2d0aab3" sha1="8285d49093f183002bc760f5cdd4b256871862ab" sha256="12c063dc77865ba193e966fdb669300492f4ead5e9e8a2a5212891e7b8732a81" serial="T-XXXXX-XX"/>
+	</game>
+	<game name="Dance 2000 Volume 1 (China) (Unl)" id="4119">
+		<category>Audio</category>
+		<description>Dance 2000 Volume 1 (China) (Unl)</description>
+		<rom name="Dance 2000 Volume 1 (China) (Unl).bin" size="2097152" crc="558edc40" md5="bc1d2f2fb2f8ba3e6f884650d13d017d" sha1="f1d3b78acd2da699503e9fb0b44190e8d175d9f4" sha256="961304bbec9ed2bc14627489b17d1aea30b03a4b460b4de06cf5def0fa9e443b"/>
+	</game>
+	<game name="Dance 2000 Volume 4 (China) (Unl)" id="4118">
+		<category>Audio</category>
+		<description>Dance 2000 Volume 4 (China) (Unl)</description>
+		<rom name="Dance 2000 Volume 4 (China) (Unl).bin" size="2097152" crc="f61ee354" md5="94242765a2ea885b3f0acd9b2126e21a" sha1="326a66cbea1033ecd78b821af66748dbb39d35e1" sha256="753d4deaa3c9ae324138d892f10b9325af575a8681b5ea73a61485e5b075a721"/>
 	</game>
 	<game name="Dangerous Seed (Japan) (En)" id="0339">
 		<category>Games</category>
@@ -6102,6 +6117,21 @@
 		<description>Flashback - The Quest for Identity (USA) (En,Fr)</description>
 		<rom name="Flashback - The Quest for Identity (USA) (En,Fr).md" size="2097152" crc="9fefb1ab" md5="385e4e66174a76fd4a05639f24b54562" sha1="1a44eb9606088692b8559852e8f7b7c1a1472b6e" sha256="2fe54a4d562b6b8d469faddbc775cb7de88a2ec9c30b7143a491fba5aa5fe8b5" status="verified" serial="T-79066"/>
 	</game>
+	<game name="Flashgal (World) (v1.2) (Aftermarket) (Pirate)" id="4107">
+		<category>Games</category>
+		<description>Flashgal (World) (v1.2) (Aftermarket) (Pirate)</description>
+		<rom name="Flashgal (World) (v1.2) (Aftermarket) (Pirate).md" size="2097152" crc="4419d008" md5="a79af8a6bb27c8095f66aca7035d22e1" sha1="ad0d84bad2ceefda8a8868e534fe4bbe09854071" sha256="3d7879ebef684f7b336d6e5798ab3082607cde397f1d00a09268421043add087" serial="00000000-02"/>
+	</game>
+	<game name="Flashgal (World) (v1.1) (Aftermarket) (Pirate)" id="4108" cloneofid="4107">
+		<category>Games</category>
+		<description>Flashgal (World) (v1.1) (Aftermarket) (Pirate)</description>
+		<rom name="Flashgal (World) (v1.1) (Aftermarket) (Pirate).md" size="2097152" crc="5d3106c9" md5="175a267208719279e7aa316c375805d7" sha1="8a0ea4c3d96e6642466c424a12c55c8d6cbd7795" sha256="ffaaf058b63dd44e539d7d3a22cf47beb93324aaabbef253c848b22cdb75fcbb" serial="00000000-01"/>
+	</game>
+	<game name="Flashgal (World) (Aftermarket) (Pirate)" id="4109" cloneofid="4107">
+		<category>Games</category>
+		<description>Flashgal (World) (Aftermarket) (Pirate)</description>
+		<rom name="Flashgal (World) (Aftermarket) (Pirate).md" size="2097152" crc="1b672315" md5="3d615825eb9ab3e766d759cb685e9ffd" sha1="9da0167755171ceb48c0f6803e0c258db58039e8" sha256="28f448c3b172ac4debc59cabfb11728e58936b367d921de688045c38e2e1b368" serial="00000000-00"/>
+	</game>
 	<game name="Flicky (USA, Europe)" id="0506">
 		<category>Games</category>
 		<description>Flicky (USA, Europe)</description>
@@ -6959,17 +6989,23 @@
 		<description>Guerra dos Monstros (Brazil) (Mega Drive 4)</description>
 		<rom name="Guerra dos Monstros (Brazil) (Mega Drive 4).md" size="156588" crc="38f51f5a" md5="0a84f1db0a564785f737ff528d172cff" sha1="6ae7639c506ad457dbeed970c5b88bd963426799" sha256="8c388071195b7a64529c47b2dc9af34ef30d3a692a159bab2cbbe9f145c85728" serial="00000000-00"/>
 	</game>
-	<game name="Gun.Smoke MD (World) (Proto 1) (Aftermarket) (Pirate)" id="4056" cloneofid="4066">
+	<game name="Gun.Smoke MD (World) (Proto 1) (Aftermarket) (Pirate)" id="4056" cloneofid="4106">
 		<category>Games</category>
 		<category>Preproduction</category>
 		<description>Gun.Smoke MD (World) (Proto 1) (Aftermarket) (Pirate)</description>
 		<rom name="Gun.Smoke MD (World) (Proto 1) (Aftermarket) (Pirate).md" size="4063232" crc="d6f7f72d" md5="3e924566026f8175d3053229cb464331" sha1="07ff39ea8b992ae87f5c04ac5399aec57f8cd157" sha256="bfd93b9d65dc995ad155af612a194c939d0550b49b0961060775002fe18b974b" serial="00000000-00"/>
 	</game>
-	<game name="Gun.Smoke MD (World) (Proto 2) (Aftermarket) (Pirate)" id="4066">
+	<game name="Gun.Smoke MD (World) (Proto 2) (Aftermarket) (Pirate)" id="4066" cloneofid="4106">
 		<category>Games</category>
 		<category>Preproduction</category>
 		<description>Gun.Smoke MD (World) (Proto 2) (Aftermarket) (Pirate)</description>
 		<rom name="Gun.Smoke MD (World) (Proto 2) (Aftermarket) (Pirate).md" size="4063232" crc="8652e1e3" md5="316b49e9c46d99c3ce71a641f32073e4" sha1="9730941e4d9ba8f3f572f9d333f26f053559d2a7" sha256="b2e0e85f4fe8c3e6023fefaa3a70360d2ab0dd3a81887f6eb3264f06f41b5295" serial="00000000-00"/>
+	</game>
+	<game name="Gun.Smoke MD (World) (Proto 3) (Aftermarket) (Pirate)" id="4106">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Gun.Smoke MD (World) (Proto 3) (Aftermarket) (Pirate)</description>
+		<rom name="Gun.Smoke MD (World) (Proto 3) (Aftermarket) (Pirate).md" size="4194304" crc="c7ad35ee" md5="c0c33d616ba6e4083c486e9b239895c0" sha1="a6b5b9a92af2da45c9cb55ee6b9ea5c1ff104bac" sha256="6506662b80abec3b428c73dcff6486dbd619cbe5f11d6476fe829e9f9add7be5" serial="00000000-00"/>
 	</game>
 	<game name="Gunfight 3 in 1 (Taiwan) (En) (Unl)" id="1700">
 		<category>Games</category>
@@ -7185,6 +7221,12 @@
 		<category>Games</category>
 		<description>Headship MD - With Lasers (World) (Aftermarket) (Unl)</description>
 		<rom name="Headship MD - With Lasers (World) (Aftermarket) (Unl).md" size="722176" crc="f72f3705" md5="d4b6c938fc9cfc1cb65268f5621cb04b" sha1="4a57b920aa162317fe3531361049520c6e04a24e" sha256="b5f009b24edc99fa121b66646c0814c99313fad07af577e8ec96ba1c30ddb1a9"/>
+	</game>
+	<game name="Heavy Metal (World) (Proto) (Aftermarket) (Pirate)" id="4110">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Heavy Metal (World) (Proto) (Aftermarket) (Pirate)</description>
+		<rom name="Heavy Metal (World) (Proto) (Aftermarket) (Pirate).md" size="4194304" crc="f88a1cb2" md5="d441426117998a84038e34a704737e6f" sha1="44b5f7683cbf096815b4dab89c7fabac29e52c11" sha256="d2725c167c811145b0d75127200d4e13b341a5d390a6691ec3e42d3ec5540be1" serial="00000000-00"/>
 	</game>
 	<game name="Heavy Nova (USA)" id="0590">
 		<category>Games</category>
@@ -7712,25 +7754,30 @@
 		<description>Iron Man (World) (Aftermarket) (Unl)</description>
 		<rom name="Iron Man (World) (Aftermarket) (Unl).md" size="917504" crc="d9117899" md5="2241d93fbd9cd19fd41ebb20d769224e" sha1="9ed5d4571e37fe4401b376c40ecfdd80db19ef99" sha256="5be7886c667be2b821b770a577810073e88aa979c355aa5274af663ffda16b6b" serial="00000000-00"/>
 	</game>
-	<game name="Iron Sector (World) (v1.1) (Aftermarket) (Unl)" id="4090" cloneofid="4102">
+	<game name="Iron Sector (World) (v1.1) (Aftermarket) (Unl)" id="4090" cloneofid="4105">
 		<category>Games</category>
 		<description>Iron Sector (World) (v1.1) (Aftermarket) (Unl)</description>
 		<rom name="Iron Sector (World) (v1.1) (Aftermarket) (Unl).md" size="1048576" crc="1c5d8822" md5="8b96a9a28cb6cde640eb0c83926c50de" sha1="6d63b37b94c1f7da267cb3d9b13395683fd4908e" sha256="84772bd273acf75cb0feaaaccb1fbf54b3c300ac44274d512d46dae2df768b8c" serial="00001984-00"/>
 	</game>
-	<game name="Iron Sector (World) (Aftermarket) (Unl)" id="4091" cloneofid="4102">
+	<game name="Iron Sector (World) (Aftermarket) (Unl)" id="4091" cloneofid="4105">
 		<category>Games</category>
 		<description>Iron Sector (World) (Aftermarket) (Unl)</description>
 		<rom name="Iron Sector (World) (Aftermarket) (Unl).md" size="524288" crc="c2b8c06f" md5="36c40c6894e1acba05f618b57b1e16de" sha1="6c6d99a8eb3347677d8c040f00bca24ab0e47db4" sha256="dba7bcf5a2d469d94930b125a9766fefe14eb342accfd23c4fd1ba62c900ea9b" serial="00001984-00"/>
 	</game>
-	<game name="Iron Sector (World) (v1.4.5b) (Aftermarket) (Unl)" id="4102">
+	<game name="Iron Sector (World) (v1.4.5b) (Aftermarket) (Unl)" id="4102" cloneofid="4105">
 		<category>Games</category>
 		<description>Iron Sector (World) (v1.4.5b) (Aftermarket) (Unl)</description>
 		<rom name="Iron Sector (World) (v1.4.5b) (Aftermarket) (Unl).md" size="2097152" crc="e44e0762" md5="ce295cdd62d2807fa3575aeed55fdce7" sha1="20db61e20a0653b127fb57c47de6d0481314f741" sha256="990c3cb8d00cfe5772d21ad91fea1ce56611e6549b95b41b6e1561c263e1d874" serial="00001984-45"/>
 	</game>
-	<game name="Iron Sector (World) (v1.4) (Aftermarket) (Unl)" id="4103" cloneofid="4102">
+	<game name="Iron Sector (World) (v1.4) (Aftermarket) (Unl)" id="4103" cloneofid="4105">
 		<category>Games</category>
 		<description>Iron Sector (World) (v1.4) (Aftermarket) (Unl)</description>
 		<rom name="Iron Sector (World) (v1.4) (Aftermarket) (Unl).md" size="1048576" crc="9983a894" md5="af720b10dcc614994e2a8db8b8e87360" sha1="7d059c25dbc6b73a95680b7d5c0401ba14737215" sha256="320f0a37596a90019bc01d731cfe20f6be29ce6027f4b7d9bf72c433ae113dcc" serial="00001984-00"/>
+	</game>
+	<game name="Iron Sector (World) (v1.4.5c) (Aftermarket) (Unl)" id="4105">
+		<category>Games</category>
+		<description>Iron Sector (World) (v1.4.5c) (Aftermarket) (Unl)</description>
+		<rom name="Iron Sector (World) (v1.4.5c) (Aftermarket) (Unl).md" size="2097152" crc="d58e6215" md5="264e09e347cee948a1c34c5878baa273" sha1="6dd8fbe952b84698bf41389c603074b2cbe36428" sha256="b29d570480fab9576acccb6e71a99ad891871b8b40446ff9cbf0872ec263a505" serial="00001984-45"/>
 	</game>
 	<game name="Ishido - The Way of Stones (USA) (Unl)" id="0627">
 		<category>Games</category>
@@ -10925,6 +10972,16 @@
 		<description>Newman Haas IndyCar Featuring Nigel Mansell (World)</description>
 		<rom name="Newman Haas IndyCar Featuring Nigel Mansell (World).md" size="2097152" crc="1233a229" md5="659f0fa8470088c56cd19ccb1946e31d" sha1="e7083aaa4a4f6539b10b054aa4ecdcee52f3f8cc" sha256="61b5230ffaa51fec4f5a0f4a508b6ae2fd41518b4eb7b80f1dbe5111114931e8" status="verified" serial="T-081366-00"/>
 	</game>
+	<game name="Newstar Basic (China) (Unl)" id="4120">
+		<category>Applications</category>
+		<description>Newstar Basic (China) (Unl)</description>
+		<rom name="Newstar Basic (China) (Unl).bin" size="524288" crc="1b72118d" md5="6744a73d34ea8fe70dbfef7a6b93c693" sha1="f096e1c6191c04cf89a48c0a2be932206e2ca52b" sha256="0a6921a07f7535ed6ec434676f0fc265feb3f6ecd98148d32ee0105ae7380283" serial="GTX420-8M05"/>
+	</game>
+	<game name="Newstar English Professor (China) (Unl)" id="4121">
+		<category>Applications</category>
+		<description>Newstar English Professor (China) (Unl)</description>
+		<rom name="Newstar English Professor (China) (Unl).bin" size="1048576" crc="20d6c2a6" md5="756439eab0c2deb8d7f3ce7986d71617" sha1="49bfe7fdebbf3cd277f4ed3cd67fab426323e1e3" sha256="cfa9ac792c1533d2c976986859e88f1cafa90dbcd3fc3873c98340a377ec827f" serial="GTX420-8M05"/>
+	</game>
 	<game name="NewZealand Story, The (Japan) (En)" id="0910">
 		<category>Games</category>
 		<description>NewZealand Story, The (Japan) (En)</description>
@@ -11777,6 +11834,16 @@
 		<category>Preproduction</category>
 		<description>Pac-Attack (USA) (Beta)</description>
 		<rom name="Pac-Attack (USA) (Beta).md" size="262144" crc="a00b4a02" md5="6776367e596a2bff63c44c7c7e2b8956" sha1="577f85fade0ff87e7c8faea7d9cddd1383653717" sha256="c4017960e4e5ac2de4c08312bfef935933ac0ce21a2def8e85179667df679088" serial="T-14116-00"/>
+	</game>
+	<game name="Pac-Land (World) (Aftermarket) (Pirate)" id="4116" cloneofid="4125">
+		<category>Games</category>
+		<description>Pac-Land (World) (Aftermarket) (Pirate)</description>
+		<rom name="Pac-Land (World) (Aftermarket) (Pirate).md" size="4194304" crc="61462a50" md5="a04234cc51b0b9f92c24845d08701008" sha1="7ccb5e4fbbd0537ffa1cc13e2709f859db05cfb9" sha256="10edbb61cfe55bb2713fd55c74c02631bdc254574608a42893937f8c8bdea7a0" serial="PACLAND1-00"/>
+	</game>
+	<game name="Pac-Land (World) (v1.1) (Aftermarket) (Pirate)" id="4125">
+		<category>Games</category>
+		<description>Pac-Land (World) (v1.1) (Aftermarket) (Pirate)</description>
+		<rom name="Pac-Land (World) (v1.1) (Aftermarket) (Pirate).md" size="4194304" crc="a1983d3c" md5="79cc0ec512291d044c32a682d1ded48a" sha1="f208072565f944d379a45c8c41e4907eebfc0acb" sha256="064ec3a0c9db9859f32c3cb1aa4d2de4535db0392f81872d0c85d7cc850eba61" serial="PACLAND1-00"/>
 	</game>
 	<game name="Pac-Man 2 - The New Adventures (USA)" id="0966">
 		<category>Games</category>
@@ -13326,6 +13393,11 @@
 		<description>Rainbow Islands Extra (Japan) (En)</description>
 		<rom name="Rainbow Islands Extra (Japan) (En).md" size="524288" crc="c74dcb35" md5="30682a233a4afba0b0065d0e98b5c6cc" sha1="e35fcc88e37d1691cd2572967e1ae193fcd303eb" sha256="da764729a95bc31f2e580d8f4222aeec9d7d0e2accece10e02405a02a581d302" serial="T-11073-00"/>
 	</game>
+	<game name="Rally-X (World) (Aftermarket) (Pirate)" id="4117">
+		<category>Games</category>
+		<description>Rally-X (World) (Aftermarket) (Pirate)</description>
+		<rom name="Rally-X (World) (Aftermarket) (Pirate).md" size="2097152" crc="7b724f30" md5="4dc84d482c845d7ee1fdb16651757b65" sha1="ddbbb65ac82ff715dc91a1c5249d4576d5151522" sha256="274e5af8a7df87342b43634f942653b0e9f441d0595ea31c83dd6845d0cc27dd" serial="00000000-01"/>
+	</game>
 	<game name="Ralph (Russia) (Aftermarket) (Pirate)" id="2884" cloneofid="2882">
 		<description>Ralph (Russia) (Aftermarket) (Pirate)</description>
 		<rom name="Ralph (Russia) (Aftermarket) (Pirate).md" size="601870" crc="ac8e0de5" md5="07769f7b3f6cfa14cc9e992f0278928e" sha1="68d1908926c39c336340300742086d5e17bf9806" sha256="c6dd39c08c46a153cb2405ab0ae508745cf6bad0563e0c2220b1856f4ddd59d7" serial="MK-1000-12"/>
@@ -13836,10 +13908,15 @@
 		<description>Rockman - Mega World (Japan) (Mega Drive Mini, Genesis Mini)</description>
 		<rom name="Rockman - Mega World (Japan) (Mega Drive Mini, Genesis Mini).md" size="2097152" crc="e8f5668e" md5="f36771942c483192c6f4c3e1127888b1" sha1="77de1a2bdc359044e8aec5a3bcd6a5d878d23837" sha256="2db2c7f80c9dd9186cb992ca76701e9aac32d832e055d6055395f18c03a573b4" serial="T-12053-00"/>
 	</game>
-	<game name="Rockman X3 (Taiwan) (En) (Unl)" id="1804">
+	<game name="Rockman X3 (Taiwan) (En) (Extract) (Unl)" id="1804" cloneofid="4122">
+		<category>Games</category>
+		<description>Rockman X3 (Taiwan) (En) (Extract) (Unl)</description>
+		<rom name="Rockman X3 (Taiwan) (En) (Extract) (Unl).md" size="2097152" crc="3ee639f0" md5="182898fb5913e2c4397a12008637dcea" sha1="37024d0088fab1d76c082014663c58921cdf33df" sha256="ef432b9a283b9c7b6d8e51711d3803728ecd6658b98205fd17331cd71b0e6600"/>
+	</game>
+	<game name="Rockman X3 (Taiwan) (En) (Unl)" id="4122">
 		<category>Games</category>
 		<description>Rockman X3 (Taiwan) (En) (Unl)</description>
-		<rom name="Rockman X3 (Taiwan) (En) (Unl).md" size="2097152" crc="3ee639f0" md5="182898fb5913e2c4397a12008637dcea" sha1="37024d0088fab1d76c082014663c58921cdf33df" sha256="ef432b9a283b9c7b6d8e51711d3803728ecd6658b98205fd17331cd71b0e6600"/>
+		<rom name="Rockman X3 (Taiwan) (En) (Unl).bin" size="2097152" crc="188da9f0" md5="b0bb53272343651cdf177e140baeca04" sha1="808d29751b572ada0780dc35d587d99c08ba95b0" sha256="2c09199ea44a29823020f7382275360339d9bfd912f1a3482cda10061e013fef"/>
 	</game>
 	<game name="Rockworld (Asia) (Ja) (Pirate)" id="3085" cloneofid="1511">
 		<category>Games</category>
@@ -13877,35 +13954,41 @@
 		<description>Rolling Thunder 3 (USA)</description>
 		<rom name="Rolling Thunder 3 (USA).md" size="1572864" crc="64fb13aa" md5="a1e062e71e091793ebb09edd4511da77" sha1="34c2b5df456a1f8ff35963ca737372e221e89ef6" sha256="0102007dd32af00e956d9e413fe674db5a8848da09d3d4900b106a17331ce658" status="verified" serial="T-14096-00"/>
 	</game>
-	<game name="Rolling Thunder MD (World) (Proto 1) (Aftermarket) (Pirate)" id="3883" cloneofid="4065">
+	<game name="Rolling Thunder MD (World) (Proto 1) (Aftermarket) (Pirate)" id="3883" cloneofid="4114">
 		<category>Games</category>
 		<category>Preproduction</category>
 		<description>Rolling Thunder MD (World) (Proto 1) (Aftermarket) (Pirate)</description>
 		<rom name="Rolling Thunder MD (World) (Proto 1) (Aftermarket) (Pirate).md" size="4194304" crc="7d13dd68" md5="c514a6f3ea37482f885632ab0fcac4c1" sha1="7835fc6e74dae7e303ee3f11f17cb5bf092a9ffd" sha256="ded14ecffd08d6b3cb97240a04bfbd80e75a3aebe1e7ffec58ed80eabbabca1c" serial="00000000-00"/>
 	</game>
-	<game name="Rolling Thunder MD (World) (Proto 2) (Aftermarket) (Pirate)" id="3885" cloneofid="4065">
+	<game name="Rolling Thunder MD (World) (Proto 2) (Aftermarket) (Pirate)" id="3885" cloneofid="4114">
 		<category>Games</category>
 		<category>Preproduction</category>
 		<description>Rolling Thunder MD (World) (Proto 2) (Aftermarket) (Pirate)</description>
 		<rom name="Rolling Thunder MD (World) (Proto 2) (Aftermarket) (Pirate).md" size="4194304" crc="51f1f60d" md5="7b5fd4c63117a86a9fc782499f438316" sha1="b17ff3ec9e0e3bf54c23a9f008b32bfe7137e7b3" sha256="89426496a610acda19c455d9ffa6b2526ad06044d974cd9eb87df0a518e56853" serial="00000000-00"/>
 	</game>
-	<game name="Rolling Thunder MD (World) (Proto 3) (Aftermarket) (Pirate)" id="3930" cloneofid="4065">
+	<game name="Rolling Thunder MD (World) (Proto 3) (Aftermarket) (Pirate)" id="3930" cloneofid="4114">
 		<category>Games</category>
 		<category>Preproduction</category>
 		<description>Rolling Thunder MD (World) (Proto 3) (Aftermarket) (Pirate)</description>
 		<rom name="Rolling Thunder MD (World) (Proto 3) (Aftermarket) (Pirate).md" size="4194304" crc="fec7358d" md5="c44c4c9bfd741bad54365cf8ab9c7071" sha1="37721bfa710f8bdc4b8729876e6d620aac62757b" sha256="b50e548c41972be76daab4278bdafb6a71d77d990b7c0be7334a47cd7320805c" serial="00000000-00"/>
 	</game>
-	<game name="Rolling Thunder MD (World) (Proto 4) (Aftermarket) (Pirate)" id="4055" cloneofid="4065">
+	<game name="Rolling Thunder MD (World) (Proto 4) (Aftermarket) (Pirate)" id="4055" cloneofid="4114">
 		<category>Games</category>
 		<category>Preproduction</category>
 		<description>Rolling Thunder MD (World) (Proto 4) (Aftermarket) (Pirate)</description>
 		<rom name="Rolling Thunder MD (World) (Proto 4) (Aftermarket) (Pirate).md" size="4194304" crc="3dc4b1d4" md5="331f46042e513cb7fa0c1868225ee320" sha1="5ef5fb928a85235b3cf364e2ee2559312ee4cfdb" sha256="5016396a3a4fa46aeae50fdbcc35b612d97de17bcbbf4fba0c02edde2a746498" serial="00000000-00"/>
 	</game>
-	<game name="Rolling Thunder MD (World) (Proto 5) (Aftermarket) (Pirate)" id="4065">
+	<game name="Rolling Thunder MD (World) (Proto 5) (Aftermarket) (Pirate)" id="4065" cloneofid="4114">
 		<category>Games</category>
 		<category>Preproduction</category>
 		<description>Rolling Thunder MD (World) (Proto 5) (Aftermarket) (Pirate)</description>
 		<rom name="Rolling Thunder MD (World) (Proto 5) (Aftermarket) (Pirate).md" size="4194304" crc="4a2b8c12" md5="181070a16b33da2dc466d50bcf8d8be1" sha1="2d64112da1986979abe132b979f83c70393be5aa" sha256="8fab3b0f4b8e1186f0f6cbbaec32659b2ac739996a9c8088a99df1d68916c4df" serial="00000000-00"/>
+	</game>
+	<game name="Rolling Thunder MD (World) (Proto 6) (Aftermarket) (Pirate)" id="4114">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Rolling Thunder MD (World) (Proto 6) (Aftermarket) (Pirate)</description>
+		<rom name="Rolling Thunder MD (World) (Proto 6) (Aftermarket) (Pirate).md" size="4194304" crc="86d4cf08" md5="4050c39f7b3c65c6d680c24c18d920a1" sha1="874c31e850dc0cd56811e4b12637ba80e7b76913" sha256="a97d6bea955515dd7cf3085b751fa860c9794f5ebe5a5d772effe031e2f3f90f" serial="00000000-00"/>
 	</game>
 	<game name="Rolo to the Rescue (USA, Europe)" id="1123">
 		<category>Games</category>
@@ -14124,6 +14207,11 @@
 		<category>Games</category>
 		<description>Sansan (Japan)</description>
 		<rom name="Sansan (Japan).md" size="1048576" crc="5b85deed" md5="13d52a1991a6569edb71cfb939318949" sha1="e882c3af57884862bafc764226c88c287752e9d6" sha256="158745b4116169f8c1bbeb43752296046b596e12bff3829bf76befb66776d0db" status="verified" serial="T-147013-00"/>
+	</game>
+	<game name="Santa's Christmas Panic (World) (v1.1) (Aftermarket) (Unl)" id="4111">
+		<category>Games</category>
+		<description>Santa's Christmas Panic (World) (v1.1) (Aftermarket) (Unl)</description>
+		<rom name="Santa's Christmas Panic (World) (v1.1) (Aftermarket) (Unl).md" size="262144" crc="8014116e" md5="1b1025587ebce43e0525310e71ac65ec" sha1="2123028f3d051e25cf82ced3e5caacb9f25da0e8" sha256="c2349025a4ea97024eeef5bb331d74a5c8384b6af0a8b2b9a23dea49916c6753" serial="XMASPANC-11"/>
 	</game>
 	<game name="Satan Claus (World) (Aftermarket) (Unl)" id="3665">
 		<category>Games</category>
@@ -14744,6 +14832,11 @@
 		<description>Shylax (World) (Proto) (Aftermarket) (Unl)</description>
 		<rom name="Shylax (World) (Proto) (Aftermarket) (Unl).md" size="1310720" crc="b29cf25d" md5="4d7ad7abc38a9dd2fd1ef6f4d4b62799" sha1="ab6888852ae6efb7dbc34c23fbfa75d50329c191" sha256="6b109c01233f41afbb06a9738b40807ca84d316ac0b1b9e7603098a7b63d8af6" serial="00000000-00"/>
 	</game>
+	<game name="Sichuan Sheng Majiang Mei Shaonu Pian (Taiwan) (Unl)" id="4123">
+		<category>Games</category>
+		<description>Sichuan Sheng Majiang Mei Shaonu Pian (Taiwan) (Unl)</description>
+		<rom name="Sichuan Sheng Majiang Mei Shaonu Pian (Taiwan) (Unl).bin" size="1048576" crc="9a100fa6" md5="8895eda4e13723f8c8f63e0a478ce840" sha1="33b8278864bc5fc1c9472aacdc2cdf104222cfa3" sha256="89c562445c3abaf02c4693528d14d7cd86ba76e3d83c9c745f00af18386bedb2"/>
+	</game>
 	<game name="Side Arms MD (World) (v2.2) (Aftermarket) (Pirate)" id="3879">
 		<category>Games</category>
 		<description>Side Arms MD (World) (v2.2) (Aftermarket) (Pirate)</description>
@@ -15075,10 +15168,10 @@
 		<description>Sonic &amp; Knuckles + Sonic The Hedgehog (Japan, Europe, Korea) (En) (Rev A) (Lock-On)</description>
 		<rom name="Sonic &amp; Knuckles + Sonic The Hedgehog (Japan, Europe, Korea) (En) (Rev A) (Lock-On).md" size="2621440" crc="b6c67eac" md5="7bd6d3708af3a36983107249a3ab5505" sha1="252fdd1e3f1dc630e13a5ff51162bb454e6fed34" sha256="8615d48501d214b4cfb5be88867236115518791eba896f458d84e4ef32a90b9f" serial="MK-1563-00"/>
 	</game>
-	<game name="Sonic &amp; Knuckles + Sonic The Hedgehog (USA) (Sega Channel) (Lock-On)" id="4104" cloneofid="1217">
+	<game name="Sonic &amp; Knuckles + Sonic The Hedgehog (USA, Europe) (Sega Channel) (Lock-On)" id="4104" cloneofid="1217">
 		<category>Games</category>
-		<description>Sonic &amp; Knuckles + Sonic The Hedgehog (USA) (Sega Channel) (Lock-On)</description>
-		<rom name="Sonic &amp; Knuckles + Sonic The Hedgehog (USA) (Sega Channel) (Lock-On).md" size="2147008" crc="db0c9f46" md5="b30abeb35055760027fd228f8f5df63d" sha1="eef4ed357a730c09debcc9abc38e4a60c26fabdd" sha256="45f6e3c5280b5acc558a9ea0ace86752021fe0e0f847d735288c94fe38998f81" serial="MK-1563-00"/>
+		<description>Sonic &amp; Knuckles + Sonic The Hedgehog (USA, Europe) (Sega Channel) (Lock-On)</description>
+		<rom name="Sonic &amp; Knuckles + Sonic The Hedgehog (USA, Europe) (Sega Channel) (Lock-On).md" size="2621440" crc="3976c770" md5="1504ec4f47a70e135fb9bfc265adb209" sha1="251218fcb8442a01a839d7c0ce81f19b298b001a" sha256="91ac880801aad0e87e1430c8a156dbbb86a30b62633cef707d887cddfa04d8be" serial="MK-1563-00"/>
 	</game>
 	<game name="Sonic &amp; Knuckles + Sonic The Hedgehog 2 (World) (Beta)" id="2122" cloneofid="2848">
 		<category>Games</category>
@@ -17352,15 +17445,20 @@
 		<description>Thunder Force II (USA, Europe)</description>
 		<rom name="Thunder Force II (USA, Europe).md" size="524288" crc="9b1561b3" md5="2cd56a01eef20b74ab7ea532f9b25a94" sha1="b81e7ebc4ceb6c1ae2975d27e0a78ba1e8546b5f" sha256="18f3de9df459b0b1e398f373c00d3004b4b247a2e683ff5577bf4cc30a732a39" status="verified" serial="M--8010-00"/>
 	</game>
-	<game name="Thunder Force II Deluxe (World) (Aftermarket) (Pirate)" id="4092" cloneofid="4099">
+	<game name="Thunder Force II Deluxe (World) (Aftermarket) (Pirate)" id="4092" cloneofid="4115">
 		<category>Games</category>
 		<description>Thunder Force II Deluxe (World) (Aftermarket) (Pirate)</description>
 		<rom name="Thunder Force II Deluxe (World) (Aftermarket) (Pirate).md" size="9437184" crc="3b18693a" md5="60f72d5180ad5bece40ea9446737afa3" sha1="8c4093c0e8c4dca31e69f619224e6986fe0bc037" sha256="9a66c19f6d33bb8f5a45c27613679672b0bf165a4855ff7618a2e144fa339b2c" serial="00000000-00"/>
 	</game>
-	<game name="Thunder Force II Deluxe (World) (v1.1) (Aftermarket) (Pirate)" id="4099">
+	<game name="Thunder Force II Deluxe (World) (v1.1) (Aftermarket) (Pirate)" id="4099" cloneofid="4115">
 		<category>Games</category>
 		<description>Thunder Force II Deluxe (World) (v1.1) (Aftermarket) (Pirate)</description>
 		<rom name="Thunder Force II Deluxe (World) (v1.1) (Aftermarket) (Pirate).md" size="9437184" crc="d02f32ba" md5="a15e1cef5ad7784fb2bc17170265122a" sha1="aa04438b2bc07fc03971eaebee3ebc2c202ae177" sha256="09d0565e631241c9ee4271a274dc81539689e38942b1e603d00b165cc405d1a5" serial="00000000-00"/>
+	</game>
+	<game name="Thunder Force II Deluxe (World) (v1.2) (Aftermarket) (Pirate)" id="4115">
+		<category>Games</category>
+		<description>Thunder Force II Deluxe (World) (v1.2) (Aftermarket) (Pirate)</description>
+		<rom name="Thunder Force II Deluxe (World) (v1.2) (Aftermarket) (Pirate).md" size="9437184" crc="e6523121" md5="bae438b507181caf47a76312e167176a" sha1="bbfe7a556d7f80f26bd2374ee096e5d6fe78eaf7" sha256="115020f10839c95bc0e7d1a6fa4ba94d6a5e774e67918467f54377f1b1dd81ba" serial="00000000-00"/>
 	</game>
 	<game name="Thunder Force II MD (Japan) (En)" id="1414" cloneofid="1413">
 		<category>Games</category>
@@ -17746,6 +17844,11 @@
 		<category>Games</category>
 		<description>Top Gear 2 (USA)</description>
 		<rom name="Top Gear 2 (USA).md" size="1048576" crc="bd3074d2" md5="c1d154862f292bd48114b2b6c3265d7a" sha1="e548e2ed4f69c32dd601a2b90bcf4eeb34d36c49" sha256="b41909d53090e28c1d1e50941dad01676dd3d19caf26c75f66aac6a3ad689ba6" serial="T-23066-00"/>
+	</game>
+	<game name="Top Gear 2 (China) (En) (Unl)" id="4124" cloneofid="1445">
+		<category>Games</category>
+		<description>Top Gear 2 (China) (En) (Unl)</description>
+		<rom name="Top Gear 2 (China) (En) (Unl).bin" size="1048576" crc="892417eb" md5="903faac61ace8d481fb2f8b5e6bdcf3a" sha1="790bd9d99b663dc6c7644a3fc7e7e342b044dc92" sha256="c0fd66b300f4a524ee6288ed7074c160589717d2d9457fa295d39242990e0c8d"/>
 	</game>
 	<game name="Top Pro Golf (Japan) (En)" id="1446">
 		<category>Games</category>
@@ -18394,6 +18497,12 @@
 		<category>Preproduction</category>
 		<description>Vectorman 2 (USA) (Beta 6)</description>
 		<rom name="Vectorman 2 (USA) (Beta 6).md" size="3145728" crc="6333d89a" md5="b95705a2b30070467b929dc80afe319d" sha1="d142ce853becc6450c7a3e8b7fe65839e5b68521" sha256="a09b4469a580bc2257d949ae8414ea37c394ae7f84050136b2fea24ee8fb4fb0" serial="MK-1843-00"/>
+	</game>
+	<game name="Veil of Veles (World) (Demo) (Aftermarket) (Unl)" id="4113">
+		<category>Demos</category>
+		<category>Games</category>
+		<description>Veil of Veles (World) (Demo) (Aftermarket) (Unl)</description>
+		<rom name="Veil of Veles (World) (Demo) (Aftermarket) (Unl).md" size="1048576" crc="76c5627d" md5="affc6b49f87a7c81d0144b8f7ea9a9c2" sha1="d7a788a1e57480f994a493b1db1bdf2791e7612b" sha256="6767912730c19e672c33167bdc20ea11be0dc65c720d46c07fc640f814f0b884" serial="00000000-00"/>
 	</game>
 	<game name="Venom - Spider-Man - Separation Anxiety (USA, Europe)" id="1257">
 		<category>Games</category>
@@ -19828,10 +19937,15 @@
 		<description>X-Perts (USA) (Beta)</description>
 		<rom name="X-Perts (USA) (Beta).md" size="4194304" crc="9d067249" md5="6fe621a37629a0f41d1f4c032a0843a2" sha1="97a2fef09c0a43a46d7f4b4c7b7291d87474dcf0" sha256="b3b8c878fc5301ee54659df5d14bfede7c342f69261f8e0a811e0b111fe34c11" serial="SEGA000-00"/>
 	</game>
-	<game name="Xain'd Sleena (World) (v1.1) (Aftermarket) (Pirate)" id="4095">
+	<game name="Xain'd Sleena (World) (v1.1) (made-with-ai) (Aftermarket) (Pirate)" id="4095">
 		<category>Games</category>
-		<description>Xain'd Sleena (World) (v1.1) (Aftermarket) (Pirate)</description>
-		<rom name="Xain'd Sleena (World) (v1.1) (Aftermarket) (Pirate).md" size="2097152" crc="7d0c70a9" md5="b6aef0671ad5760cf819b4ee0d81a593" sha1="ce0155f75a2cd2306f940860677f50f9b09c6a14" sha256="e05f77a7a162c3ea2e42cf2a64c674733e244fc1390f011f5f85e0ad9214aeb5" serial="00000000-00"/>
+		<description>Xain'd Sleena (World) (v1.1) (made-with-ai) (Aftermarket) (Pirate)</description>
+		<rom name="Xain'd Sleena (World) (v1.1) (made-with-ai) (Aftermarket) (Pirate).md" size="2097152" crc="7d0c70a9" md5="b6aef0671ad5760cf819b4ee0d81a593" sha1="ce0155f75a2cd2306f940860677f50f9b09c6a14" sha256="e05f77a7a162c3ea2e42cf2a64c674733e244fc1390f011f5f85e0ad9214aeb5" serial="00000000-00"/>
+	</game>
+	<game name="Xain'd Sleena (World) (ShinobiZ) (Aftermarket) (Pirate)" id="4126">
+		<category>Games</category>
+		<description>Xain'd Sleena (World) (ShinobiZ) (Aftermarket) (Pirate)</description>
+		<rom name="Xain'd Sleena (World) (ShinobiZ) (Aftermarket) (Pirate).md" size="4163584" crc="94005402" md5="ef67378595abc333fb623767d795cb6f" sha1="c0e17723e5cc2f3916d5ae36fe7632104932d675" sha256="148108979714237fdee1f021858087825771a45c0d1ce87db607f1082dcd93f6" serial="00000000-00"/>
 	</game>
 	<game name="XBAND (USA)" id="3851">
 		<category>Miscellaneous</category>
