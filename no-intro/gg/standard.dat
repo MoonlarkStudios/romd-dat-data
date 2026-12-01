@@ -4,7 +4,7 @@
 		<id>25</id>
 		<name>Sega - Game Gear</name>
 		<description>Sega - Game Gear</description>
-		<version>20261107-104734</version>
+		<version>20261201-111354</version>
 		<author>1988reload, Arctic Circle System, Aringon, BigFred, BitLooter, BlueMoon, C. V. Reynolds, fuzzball, Gefflon, Hiccup, jimmsu, kazumi213, nnssxx, omonim2007, Powerpuff, Psychofox11, psykopat, rarenight, relax, Rifu, root, sCZther, ShiroeNL, SonGoku, TeamEurope, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -298,7 +298,7 @@
 	<game name="Baku Baku (USA)" id="0025" cloneofid="0024">
 		<category>Games</category>
 		<description>Baku Baku (USA)</description>
-		<rom name="Baku Baku (USA).gg" size="262144" crc="8d8bfdc4" md5="3ff5a4888076e7a5905bc565563c3692" sha1="f4f31d08e17b9936dea621fef9b38e1cd067bef2" sha256="d5d08aecf88d14bf95048c6ecd00985a5f1b40c9d981250297036fe1af633767"/>
+		<rom name="Baku Baku (USA).gg" size="262144" crc="8d8bfdc4" md5="3ff5a4888076e7a5905bc565563c3692" sha1="f4f31d08e17b9936dea621fef9b38e1cd067bef2" sha256="d5d08aecf88d14bf95048c6ecd00985a5f1b40c9d981250297036fe1af633767" status="verified"/>
 	</game>
 	<game name="Baku Baku Animal - Sekai Shiikugakari Senshu-ken (Japan)" id="0482" cloneofid="0024">
 		<category>Games</category>

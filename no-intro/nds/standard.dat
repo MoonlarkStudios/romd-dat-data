@@ -4,7 +4,7 @@
 		<id>28</id>
 		<name>Nintendo - Nintendo DS (Decrypted)</name>
 		<description>Nintendo - Nintendo DS (Decrypted)</description>
-		<version>20261129-050709</version>
+		<version>20261130-091448</version>
 		<author>1988reload, aci68, ajshell1, Arctic Circle System, Aringon, asapy, Baronluigi, Bent, buckwheat, C. V. Reynolds, chillerecke, Connie, coraz, darthcloud, Datman, DeadSkullzJr, Densetsu, DeriLoko3, diego-rbb, DirkDagger, einstein95, Flashfire42, Fonix, fuzzball, Gefflon, Hiccup, hydr0x, iAmGhost, Icyelut, InternalLoss, Jhon591, jimmsu, Just001Kim, kaos, kazumi213, Kirtai, leekindo, Lesserkuma, Liam, MaxG, MeguCocoa, michal99, MisterSheeple, Money_114, Mr.K, NGEfreak, nhlay, niemand, nnssxx, NovaAurora, number, NWPlayer123, omonim2007, Powerpuff, PPLToast, Prominos, Psychofox11, psykopat, rarenight, relax, RetroGamer, Rifu, root, scorp256, Sir VG, smesgr, SonGoku, Tauwasser, TBemme, Tescu, ToeKnee, togemet2, Tori, u53r123, ufocrossing, UnlockerPT, Vallaine01, Vigi, Whovian9369, Xenirina, xprism, xuom2, zg</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -3123,6 +3123,21 @@
 		<category>Applications</category>
 		<description>Board Pre-Inspection CTR (World) (v0.17.5) (ntrboot) (Program)</description>
 		<rom name="Board Pre-Inspection CTR (World) (v0.17.5) (ntrboot) (Program).nds" size="268435456" crc="5d3c27d4" md5="fb651872f8eaac309e4623420996ee88" sha1="403d6c810514db88ca936209e9a40deee166c9db" sha256="6b61732c4bb92fee33795ddac3c0d480bb07559d3feef39450118c3a4be30bda" serial="NGCJ"/>
+	</game>
+	<game name="Board Pre-Inspection CTR (World) (v0.20.51) (ntrboot) (Program)" id="z694" cloneofid="z691">
+		<category>Applications</category>
+		<description>Board Pre-Inspection CTR (World) (v0.20.51) (ntrboot) (Program)</description>
+		<rom name="Board Pre-Inspection CTR (World) (v0.20.51) (ntrboot) (Program).nds" size="268435456" crc="c7f28b5f" md5="3bff1fd0bf8597101357ec41639971e0" sha1="5ac04ff23aba546257e6e96eab39d16ff7210fc3" sha256="98e32371aa36e57701b92c7b1c9409f0b2a566b01cb7c05f41062a683f052276" serial="NGCJ"/>
+	</game>
+	<game name="Board Pre-Inspection CTR (World) (v0.22.38) (ntrboot) (Program)" id="z695" cloneofid="z691">
+		<category>Applications</category>
+		<description>Board Pre-Inspection CTR (World) (v0.22.38) (ntrboot) (Program)</description>
+		<rom name="Board Pre-Inspection CTR (World) (v0.22.38) (ntrboot) (Program).nds" size="268435456" crc="96dd074c" md5="6c6f0a1ca8836469282ec42d600c5fd8" sha1="48d90d3af8ba5d13be0ce54885f8a601781a38ac" sha256="1235529cd4266f07de844a8f9688cf4ac5fa6be6eb7a873890ca7b20261c6e9f" serial="NGCJ"/>
+	</game>
+	<game name="Board Pre-Inspection CTR (World) (v0.24.37) (ntrboot) (Program)" id="z696" cloneofid="z691">
+		<category>Applications</category>
+		<description>Board Pre-Inspection CTR (World) (v0.24.37) (ntrboot) (Program)</description>
+		<rom name="Board Pre-Inspection CTR (World) (v0.24.37) (ntrboot) (Program).nds" size="268435456" crc="bbf9aa2e" md5="a7b71f77be8d5f49b8046fd7f5b2989a" sha1="071c12cf3e7c7cb8adec4c0ccf4e8aed992c2640" sha256="13d2651d83513562e634adfa3977d08b161dfc4123c98086605c61f8685ed4d4" serial="NGCJ"/>
 	</game>
 	<game name="Bob Esponja - Atrapados en el Congelador (Spain)" id="5944" cloneofid="4453">
 		<description>Bob Esponja - Atrapados en el Congelador (Spain)</description>
@@ -20492,7 +20507,7 @@
 	<game name="Nitro EVA. TP ACCURACY (USG) (World) (Ver9.0) (2007-04-09) (Program)" id="z524" cloneofid="z526">
 		<category>Applications</category>
 		<description>Nitro EVA. TP ACCURACY (USG) (World) (Ver9.0) (2007-04-09) (Program)</description>
-		<rom name="Nitro EVA. TP ACCURACY (USG) (World) (Ver9.0) (2007-04-09) (Program).nds" size="8388608" crc="c0afbf26" md5="f66b3bd8a3b43070b932d9bb93d21ade" sha1="1ec5dd5d892f6ad86bbc13847a0d99948e3b9158" sha256="b3bfbb5df58ef50eb6938824e6d688a26f2b94e8d70642a978069921807e1511" serial="AAAA"/>
+		<rom name="Nitro EVA. TP ACCURACY (USG) (World) (Ver9.0) (2007-04-09) (Program).nds" size="8388608" crc="3c673a86" md5="b2f4a8895fb8ed9253279ee42ac42f69" sha1="785f9c3d4dc186cee535a9b4fb4c30a561d2bacd" sha256="642c409ef929849d96a9bee61114f57ec794ba7f7adee7ed0a08f8024ae0ac8a" serial="AAAA"/>
 	</game>
 	<game name="Nitro EVA. TP CALIBRATION (USG) (World) (Ver6.0) (2005-11-11) (Program)" id="z658">
 		<category>Applications</category>

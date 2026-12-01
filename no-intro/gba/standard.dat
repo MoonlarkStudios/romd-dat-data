@@ -4,7 +4,7 @@
 		<id>23</id>
 		<name>Nintendo - Game Boy Advance</name>
 		<description>Nintendo - Game Boy Advance</description>
-		<version>20261129-051312</version>
+		<version>20261201-110808</version>
 		<author>1988reload, aci68, Arctic Circle System, Aringon, Bent, BigFred, bikerspade, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, DeadSkullzJr, Densetsu, DeriLoko3, einstein95, ElBarto, Enker, FakeShemp, Flashfire42, fuzzball, Gefflon, Goratrix, Hiccup, hking0036, hydr0x, InternalLoss, Jack, jimmsu, Just001Kim, kaos, kazumi213, Larsenv, Lesserkuma, Madeline, MeguCocoa, Money_114, NESBrew12, niemand, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Prominos, Psychofox11, psykopat, rarenight, relax, RetroGamer, Rifu, root, sCZther, ShiroeNL, smesgr, SonGoku, Tauwasser, Tescu, togemet2, ufocrossing, UnlockerPT, Vallaine01, Whovian9369, xprism, xuom2, zg</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -6915,7 +6915,7 @@
 	</game>
 	<game name="It's Mr. Pants (USA, Europe)" id="1796">
 		<description>It's Mr. Pants (USA, Europe)</description>
-		<rom name="It's Mr. Pants (USA, Europe).gba" size="4194304" crc="757a4efb" md5="86f3a374af80e633531c538d9aeaf396" sha1="c49742f964a698ccce0520e24368a9d425a29b4d" status="verified" serial="BPIE"/>
+		<rom name="It's Mr. Pants (USA, Europe).gba" size="4194304" crc="757a4efb" md5="86f3a374af80e633531c538d9aeaf396" sha1="c49742f964a698ccce0520e24368a9d425a29b4d" sha256="359823f0b3884fe8e30025443ed04265417f9350acc303affeb4900adc5b4c7e" status="verified" serial="BPIE"/>
 	</game>
 	<game name="J.League Pocket (Japan)" id="0022" cloneofid="2874">
 		<description>J.League Pocket (Japan)</description>

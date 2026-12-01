@@ -4,7 +4,7 @@
 		<id>64</id>
 		<name>Nintendo - Nintendo 3DS (Decrypted)</name>
 		<description>Nintendo - Nintendo 3DS (Decrypted)</description>
-		<version>20261129-135441</version>
+		<version>20261201-102615</version>
 		<author>1988reload, aci68, ajax16384, ajshell1, Arctic Circle System, Aringon, b2071988, Bent, bikerspade, buckwheat, Bumpfi, C. V. Reynolds, Connie, coraz, Datman, DeadSkullzJr, Densetsu, EggmanPEI, einstein95, Fonix, Gefflon, Hiccup, InternalLoss, Jack, jimmsu, Just001Kim, kaos, Larsenv, MeguCocoa, MisterSheeple, Money_114, NESBrew12, nnssxx, NovaAurora, number, PPLToast, psykopat, rarenight, relax, Rifu, scorp256, SonGoku, Tauwasser, TBemme, togemet2, u53r123, Xenirina, xprism, xuom2, ZeroSkill, zg, Zora</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -1045,6 +1045,12 @@
 		<game_id>00040000001C2F00</game_id>
 		<rom name="Cake-ya San Monogatari - Oishii Sweets o Tsukurou! (Japan).3ds" size="536870912" crc="e0e9db2d" md5="a04fe9ccc458241d84c5434d3f2f3e91" sha1="3f4875c3e1e4229bc3bf259e76d99abc0161b234" serial="CTR-P-BC8J"/>
 	</game>
+	<game name="Cake-ya San Monogatari - Oishii Sweets o Tsukurou! (Japan) (Beta)" id="z240" cloneofid="1798">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Cake-ya San Monogatari - Oishii Sweets o Tsukurou! (Japan) (Beta)</description>
+		<rom name="Cake-ya San Monogatari - Oishii Sweets o Tsukurou! (Japan) (Beta).3ds" size="536870912" crc="8828e95d" md5="2ba29298b7115322eeacdeab4afc699a" sha1="8b88466f0e6fe92d081656eebc649d0890fde37c" sha256="bd691cc66f56a810fa0d99b51abcbb851fb199e6ccb371b596e1740f5df6dacf" serial="CTR-P-BC8J"/>
+	</game>
 	<game name="Candy Match 3 (Europe) (En,Fr,De,Es,It,Nl)" id="0928">
 		<description>Candy Match 3 (Europe) (En,Fr,De,Es,It,Nl)</description>
 		<game_id>0004000000109100</game_id>
@@ -1501,6 +1507,12 @@
 		<game_id>000400000F980000</game_id>
 		<rom name="CTR Eva - AgingImport (World) (v5.70) (2014-11-21) (Program).3ds" size="2147483648" crc="5a4623e1" md5="63ae07bd91c2d6d9897ad3327d6b7054" sha1="618b100692ad051fc5f8c90bbcff1fb9ab73f6a3" sha256="8564c2405ae10e8bf7763086fa96e2cb14dbfd96662cc3a290b06376f7be106f" serial="CTR-P-3S00"/>
 	</game>
+	<game name="CTR Eva - AgingImport (World) (v5.80) (2016-12-14) (Program)" id="z239" cloneofid="z228">
+		<category>Applications</category>
+		<description>CTR Eva - AgingImport (World) (v5.80) (2016-12-14) (Program)</description>
+		<game_id>000400000F980000</game_id>
+		<rom name="CTR Eva - AgingImport (World) (v5.80) (2016-12-14) (Program).3ds" size="2147483648" crc="82cdd373" md5="81fc34a9954ac54937222e50c05dd93d" sha1="14aad702d92362c3d658db74b20a586eb936e85c" sha256="da05faf039d694669fe19a5b8e0d5b938ef221cd53c5827cd0a2e57d9b607007" serial="CTR-P-3S00"/>
+	</game>
 	<game name="CTR Eva - AppImport (World) (v1.00) (2014-12-03) (Program)" id="z195">
 		<category>Applications</category>
 		<description>CTR Eva - AppImport (World) (v1.00) (2014-12-03) (Program)</description>
@@ -1614,6 +1626,12 @@
 		<description>CTR Eva - LcdAndKey (World) (v1.09) (2014-10-29) (Program)</description>
 		<game_id>000400000F980000</game_id>
 		<rom name="CTR Eva - LcdAndKey (World) (v1.09) (2014-10-29) (Program).3ds" size="2147483648" crc="72c41a80" md5="cb369056095d79afe67bfa3a0dfafc00" sha1="4c92aa41c7dcacc2050a580a4753dc1ceda8143d" sha256="8289420e8777554b23b2a9c9f77b49c1a958716f99cc16fdac09934ffe4291af" serial="CTR-P-3S00"/>
+	</game>
+	<game name="CTR Eva - LcdAndKey (World) (v5.30) (2014-07-04) (Program)" id="z238" cloneofid="z203">
+		<category>Applications</category>
+		<description>CTR Eva - LcdAndKey (World) (v5.30) (2014-07-04) (Program)</description>
+		<game_id>000400000F980000</game_id>
+		<rom name="CTR Eva - LcdAndKey (World) (v5.30) (2014-07-04) (Program).3ds" size="536870912" crc="b7de7296" md5="8d1f21dbd31b4fdb1ebefe46e6997ade" sha1="d8ae42416a529f496827d67b9d01af3d04446114" sha256="9975d5153d65ed2849ab2737c8aeaad103deada95a3e903f1033de4bed4a55c8" serial="CTR-P-3S00"/>
 	</game>
 	<game name="CTR Eva - ProcCheck (World) (v5.22) (2013-07-26) (Program)" id="z167">
 		<category>Applications</category>
@@ -6200,10 +6218,29 @@
 		<game_id>000400000016E500</game_id>
 		<rom name="Monster High - New Ghoul in School (Europe) (En,Fr,De,Es,It).3ds" size="268435456" crc="09906294" md5="b8bb88048ce7f512aee7e1e094b37b04" sha1="ab50e084fcc2b58496f71186bada0aa1ea551fa8" sha256="a1ffa8f00ca6a51e1fa977b7f097e19a97a06e254a89038895bbf49cc81d2eac" status="verified" serial="CTR-P-BMSP"/>
 	</game>
-	<game name="Monster High - New Ghoul in School (USA)" id="1406" cloneofid="1402">
-		<description>Monster High - New Ghoul in School (USA)</description>
+	<game name="Monster High - New Ghoul in School (USA) (En,Fr,Es)" id="1406" cloneofid="1402">
+		<category>Games</category>
+		<description>Monster High - New Ghoul in School (USA) (En,Fr,Es)</description>
 		<game_id>000400000016DA00</game_id>
-		<rom name="Monster High - New Ghoul in School (USA).3ds" size="268435456" crc="968dbe0f" md5="278b43b48609e469d7017e7e7d18c08a" sha1="1132669662463572466f1278d1c2c0e40b28ec09" sha256="7d1e2aa231f2c5b4ad42b0025edaa83c54252d515c232b05488d89f7f299a8b5" serial="CTR-P-BMSE"/>
+		<rom name="Monster High - New Ghoul in School (USA) (En,Fr,Es).3ds" size="268435456" crc="968dbe0f" md5="278b43b48609e469d7017e7e7d18c08a" sha1="1132669662463572466f1278d1c2c0e40b28ec09" sha256="7d1e2aa231f2c5b4ad42b0025edaa83c54252d515c232b05488d89f7f299a8b5" serial="CTR-P-BMSE"/>
+	</game>
+	<game name="Monster High - New Ghoul in School (USA) (En,Fr,Es) (Beta) (2015-09-14)" id="z241" cloneofid="1402">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Monster High - New Ghoul in School (USA) (En,Fr,Es) (Beta) (2015-09-14)</description>
+		<rom name="Monster High - New Ghoul in School (USA) (En,Fr,Es) (Beta) (2015-09-14).3ds" size="268435456" crc="8d6b107a" md5="ae5b7d8cc95b59dfa109ceb72db3fc5a" sha1="38a3b99191b6b4ee9189aaca2e428c9973b4905e" sha256="3503179815b5a7f66a27eb96f3c36de2fb7400d60ae765c1d83fd029a2922de6" serial="CTR-P-BMSE"/>
+	</game>
+	<game name="Monster High - New Ghoul in School (Europe) (En,Fr,De,Es,It) (Beta 1)" id="z242" cloneofid="1402">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Monster High - New Ghoul in School (Europe) (En,Fr,De,Es,It) (Beta 1)</description>
+		<rom name="Monster High - New Ghoul in School (Europe) (En,Fr,De,Es,It) (Beta 1).3ds" size="268435456" crc="b18efbaa" md5="1e33dfe8d4f3476af46357ab27479be9" sha1="42ac79b8654dfc75fd43b3b8890e782bbd69f1da" sha256="e84b5fc5932849cc0a9d8aca243319e9eff09339659993798523d4a138f648fb" serial="CTR-P-BMSP"/>
+	</game>
+	<game name="Monster High - New Ghoul in School (Europe) (En,Fr,De,Es,It) (Beta 2)" id="z243" cloneofid="1402">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Monster High - New Ghoul in School (Europe) (En,Fr,De,Es,It) (Beta 2)</description>
+		<rom name="Monster High - New Ghoul in School (Europe) (En,Fr,De,Es,It) (Beta 2).3ds" size="268435456" crc="2c755715" md5="923a82dc6ac898cf39275efca696bb1c" sha1="4ca338a251321a0155dd21d4f6aff7024fa72ae9" sha256="d0c84140038716154a6b33f5468132ce52e7912229554c97708f9ad63ea100c7" serial="CTR-P-BMSP"/>
 	</game>
 	<game name="Monster High - Skultimate Roller Maze (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)" id="0306" cloneofid="1341">
 		<category>Games</category>
@@ -6437,12 +6474,12 @@
 		<game_id>0004000000181000</game_id>
 		<rom name="My Melody - Negai ga Kanau Fushigi na Hako (Japan).3ds" size="134217728" crc="77ff1f5f" md5="236e0b6491f8eb327e4c78928114a2d3" sha1="710b3bf33f072e9bd7ca6cbec94fc54fd8caca3e" serial="CTR-P-BM7J"/>
 	</game>
-	<game name="My Melody - Negai ga Kanau Fushigi na Hako (Japan) (Proto)" id="1871" cloneofid="1430">
+	<game name="My Melody - Negai ga Kanau Fushigi na Hako (Japan) (Beta)" id="1871" cloneofid="1430">
 		<category>Games</category>
 		<category>Preproduction</category>
-		<description>My Melody - Negai ga Kanau Fushigi na Hako (Japan) (Proto)</description>
+		<description>My Melody - Negai ga Kanau Fushigi na Hako (Japan) (Beta)</description>
 		<game_id>0004000000181000</game_id>
-		<rom name="My Melody - Negai ga Kanau Fushigi na Hako (Japan) (Proto).3ds" size="134217728" crc="5f7c299e" md5="9a7faede745477847bd326a33665d78a" sha1="443b6ed12f355edc7c0ef4fb4b7339921cf285ad" sha256="abf1e4c4f9511c5c76861e7bcad5058f0744782830b38af3776a30660c27635a" serial="CTR-P-BM7J"/>
+		<rom name="My Melody - Negai ga Kanau Fushigi na Hako (Japan) (Beta).3ds" size="134217728" crc="5f7c299e" md5="9a7faede745477847bd326a33665d78a" sha1="443b6ed12f355edc7c0ef4fb4b7339921cf285ad" sha256="abf1e4c4f9511c5c76861e7bcad5058f0744782830b38af3776a30660c27635a" serial="CTR-P-BM7J"/>
 	</game>
 	<game name="My Pet Puppy 3D (USA)" id="0432">
 		<description>My Pet Puppy 3D (USA)</description>

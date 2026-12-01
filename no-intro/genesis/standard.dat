@@ -4,7 +4,7 @@
 		<id>32</id>
 		<name>Sega - Mega Drive - Genesis</name>
 		<description>Sega - Mega Drive - Genesis</description>
-		<version>20261129-212532</version>
+		<version>20261130-200837</version>
 		<author>1988reload, Arctic Circle System, Aringon, baldjared, BigFred, bikerspade, BitLooter, BlueMoon, buckwheat, C. V. Reynolds, coraz, dead_screem, DeadSkullzJr, Densetsu, DeriLoko3, EggmanPEI, einstein95, ElBarto, Flashfire42, Gefflon, gigadeath, Goratrix, Hiccup, Jack, Madeline, MeguCocoa, Money_114, niemand, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, Prominos, Psychofox11, psykopat, rarenight, relax, RetroUprising, Rifu, root, sCZther, ShiroeNL, smesgr, SonGoku, Special T, sunbeam, Tauwasser, TeamEurope, Vigi, xNo, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -17445,20 +17445,25 @@
 		<description>Thunder Force II (USA, Europe)</description>
 		<rom name="Thunder Force II (USA, Europe).md" size="524288" crc="9b1561b3" md5="2cd56a01eef20b74ab7ea532f9b25a94" sha1="b81e7ebc4ceb6c1ae2975d27e0a78ba1e8546b5f" sha256="18f3de9df459b0b1e398f373c00d3004b4b247a2e683ff5577bf4cc30a732a39" status="verified" serial="M--8010-00"/>
 	</game>
-	<game name="Thunder Force II Deluxe (World) (Aftermarket) (Pirate)" id="4092" cloneofid="4115">
+	<game name="Thunder Force II Deluxe (World) (Aftermarket) (Pirate)" id="4092" cloneofid="4127">
 		<category>Games</category>
 		<description>Thunder Force II Deluxe (World) (Aftermarket) (Pirate)</description>
 		<rom name="Thunder Force II Deluxe (World) (Aftermarket) (Pirate).md" size="9437184" crc="3b18693a" md5="60f72d5180ad5bece40ea9446737afa3" sha1="8c4093c0e8c4dca31e69f619224e6986fe0bc037" sha256="9a66c19f6d33bb8f5a45c27613679672b0bf165a4855ff7618a2e144fa339b2c" serial="00000000-00"/>
 	</game>
-	<game name="Thunder Force II Deluxe (World) (v1.1) (Aftermarket) (Pirate)" id="4099" cloneofid="4115">
+	<game name="Thunder Force II Deluxe (World) (v1.1) (Aftermarket) (Pirate)" id="4099" cloneofid="4127">
 		<category>Games</category>
 		<description>Thunder Force II Deluxe (World) (v1.1) (Aftermarket) (Pirate)</description>
 		<rom name="Thunder Force II Deluxe (World) (v1.1) (Aftermarket) (Pirate).md" size="9437184" crc="d02f32ba" md5="a15e1cef5ad7784fb2bc17170265122a" sha1="aa04438b2bc07fc03971eaebee3ebc2c202ae177" sha256="09d0565e631241c9ee4271a274dc81539689e38942b1e603d00b165cc405d1a5" serial="00000000-00"/>
 	</game>
-	<game name="Thunder Force II Deluxe (World) (v1.2) (Aftermarket) (Pirate)" id="4115">
+	<game name="Thunder Force II Deluxe (World) (v1.2) (Aftermarket) (Pirate)" id="4115" cloneofid="4127">
 		<category>Games</category>
 		<description>Thunder Force II Deluxe (World) (v1.2) (Aftermarket) (Pirate)</description>
 		<rom name="Thunder Force II Deluxe (World) (v1.2) (Aftermarket) (Pirate).md" size="9437184" crc="e6523121" md5="bae438b507181caf47a76312e167176a" sha1="bbfe7a556d7f80f26bd2374ee096e5d6fe78eaf7" sha256="115020f10839c95bc0e7d1a6fa4ba94d6a5e774e67918467f54377f1b1dd81ba" serial="00000000-00"/>
+	</game>
+	<game name="Thunder Force II Deluxe (World) (v1.3) (Aftermarket) (Pirate)" id="4127">
+		<category>Games</category>
+		<description>Thunder Force II Deluxe (World) (v1.3) (Aftermarket) (Pirate)</description>
+		<rom name="Thunder Force II Deluxe (World) (v1.3) (Aftermarket) (Pirate).md" size="9437184" crc="623c2b18" md5="a080336e637945ee403591c992ee03c2" sha1="efb78a8496d2922b67fa8cc352cd8a0a0ebcbd18" sha256="ad39cd9c3685b69aa15d305618f0ceaf892f2243e9e6fe2bc2175d73f3fe5d7d" serial="00000000-00"/>
 	</game>
 	<game name="Thunder Force II MD (Japan) (En)" id="1414" cloneofid="1413">
 		<category>Games</category>
