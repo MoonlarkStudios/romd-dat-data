@@ -4,7 +4,7 @@
 		<id>32</id>
 		<name>Sega - Mega Drive - Genesis</name>
 		<description>Sega - Mega Drive - Genesis</description>
-		<version>20261130-200837</version>
+		<version>20261201-204827</version>
 		<author>1988reload, Arctic Circle System, Aringon, baldjared, BigFred, bikerspade, BitLooter, BlueMoon, buckwheat, C. V. Reynolds, coraz, dead_screem, DeadSkullzJr, Densetsu, DeriLoko3, EggmanPEI, einstein95, ElBarto, Flashfire42, Gefflon, gigadeath, Goratrix, Hiccup, Jack, Madeline, MeguCocoa, Money_114, niemand, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, Prominos, Psychofox11, psykopat, rarenight, relax, RetroUprising, Rifu, root, sCZther, ShiroeNL, smesgr, SonGoku, Special T, sunbeam, Tauwasser, TeamEurope, Vigi, xNo, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -2377,6 +2377,11 @@
 		<description>Bonk's Adventure (World) (v1.4) (Aftermarket) (Pirate)</description>
 		<rom name="Bonk's Adventure (World) (v1.4) (Aftermarket) (Pirate).md" size="4194304" crc="a082fbb0" md5="acffe970da0524163fecb73e1b716a39" sha1="e36024face9484b1a485b2b94839eaa0d34a1313" sha256="c116d98fa056967c60c0dbb689fb5e72dbc79be239c15544c1ff49ce36ef7d25" serial="TARABONK-00"/>
 	</game>
+	<game name="Bonk's Revenge (World) (Aftermarket) (Pirate)" id="4130">
+		<category>Games</category>
+		<description>Bonk's Revenge (World) (Aftermarket) (Pirate)</description>
+		<rom name="Bonk's Revenge (World) (Aftermarket) (Pirate).md" size="4187136" crc="f34c9262" md5="48dac11605f30893cf3496c6668837db" sha1="4bc2b0315afcceeafa677171881b69d25ca8933f" sha256="ee28872fb5c852099d2ed3d0ad73f93d81ef8099bc93c88e2937e34b6fed8c03" serial="TARABNK2-00"/>
+	</game>
 	<game name="Bonkers (USA, Europe)" id="0211">
 		<category>Games</category>
 		<description>Bonkers (USA, Europe)</description>
@@ -3977,15 +3982,21 @@
 		<description>CutThroat Island (USA, Europe) (Beta)</description>
 		<rom name="CutThroat Island (USA, Europe) (Beta).md" size="2097152" crc="7f4939f2" md5="8661001147d09a5570796127b4143a78" sha1="63bac68f944214cbab90a61dc8fe78314ba4716e" sha256="f4f03486a1ea8ef40bd66b8e8a75d884f52fd23644fdb16fcd5128334d4ca517" serial="T-81516-00"/>
 	</game>
-	<game name="Cyber Mission (World) (Demo 2) (Aftermarket) (Unl)" id="3306">
+	<game name="Cyber Mission (World) (Demo 3) (Aftermarket) (Unl)" id="3306" cloneofid="3880">
+		<category>Games</category>
+		<description>Cyber Mission (World) (Demo 3) (Aftermarket) (Unl)</description>
+		<rom name="Cyber Mission (World) (Demo 3) (Aftermarket) (Unl).md" size="1572864" crc="b7048b3e" md5="e23b29a1f26d26a5a03a75f5fd7e38b1" sha1="67dd1ac55e3e2a2da17f915787ff439ebe864ea4" sha256="309f0fa9cc79735f881ff1fb73e09a53cb2606e3b1abce64da4c8d494ae228c2" serial="00000000-00"/>
+	</game>
+	<game name="Cyber Mission (World) (Demo 2) (Aftermarket) (Unl)" id="3307" cloneofid="3880">
 		<category>Games</category>
 		<description>Cyber Mission (World) (Demo 2) (Aftermarket) (Unl)</description>
-		<rom name="Cyber Mission (World) (Demo 2) (Aftermarket) (Unl).md" size="1572864" crc="b7048b3e" md5="e23b29a1f26d26a5a03a75f5fd7e38b1" sha1="67dd1ac55e3e2a2da17f915787ff439ebe864ea4" sha256="309f0fa9cc79735f881ff1fb73e09a53cb2606e3b1abce64da4c8d494ae228c2" serial="00000000-00"/>
+		<rom name="Cyber Mission (World) (Demo 2) (Aftermarket) (Unl).md" size="1572864" crc="16ebdc47" md5="a0f68b2ce8627f0d1deb0027b728c11a" sha1="afcccfa1983bcce8a568512308bbf01906250083" sha256="df5198976e5d441464bceee9c967d05a1661a63ceabd6bd5dc8904a71982d9b7" serial="00000000-00"/>
 	</game>
-	<game name="Cyber Mission (World) (Demo 1) (Aftermarket) (Unl)" id="3307" cloneofid="3306">
+	<game name="Cyber Mission (World) (Demo 1) (Aftermarket) (Unl)" id="4128" cloneofid="3880">
+		<category>Demos</category>
 		<category>Games</category>
 		<description>Cyber Mission (World) (Demo 1) (Aftermarket) (Unl)</description>
-		<rom name="Cyber Mission (World) (Demo 1) (Aftermarket) (Unl).md" size="1572864" crc="16ebdc47" md5="a0f68b2ce8627f0d1deb0027b728c11a" sha1="afcccfa1983bcce8a568512308bbf01906250083" sha256="df5198976e5d441464bceee9c967d05a1661a63ceabd6bd5dc8904a71982d9b7" serial="00000000-00"/>
+		<rom name="Cyber Mission (World) (Demo 1) (Aftermarket) (Unl).md" size="917504" crc="0d9fefd8" md5="63ddc7c1f3d3b4260b9e84215a950669" sha1="c4d2b1be14bb631a0016927898f35e5a8898911d" sha256="dbc29708f161c6f87352743477a6738161896136ccccca6e63a925c684f00b95"/>
 	</game>
 	<game name="Cyber Police - ESWAT (Japan) (En)" id="0328" cloneofid="0443">
 		<category>Games</category>
@@ -6601,6 +6612,11 @@
 		<description>Genesis Clicker (World) (Aftermarket) (Unl)</description>
 		<rom name="Genesis Clicker (World) (Aftermarket) (Unl).md" size="262144" crc="5792a5ef" md5="0cbe2062e75f13589935c77a4fe6d77e" sha1="06392a37dd7afc3729afc1e01bb36c2e76d8641a" sha256="44f4cef7e541fa3a233f69bc94738f1edffb6df8f8b4153f65aca60bf0841e63" serial="00000000-00"/>
 	</game>
+	<game name="Genesis Dungeon - The Lost Crown (World) (Aftermarket) (Unl)" id="4131">
+		<category>Games</category>
+		<description>Genesis Dungeon - The Lost Crown (World) (Aftermarket) (Unl)</description>
+		<rom name="Genesis Dungeon - The Lost Crown (World) (Aftermarket) (Unl).md" size="1703936" crc="57e9451f" md5="5b15498b61a10105169b8bb86d1923cd" sha1="1649d27cd62d255fc1393a9c5a43c79e423c7333" sha256="ac965f60e3c0d307f2cb6697ffa537f463c3c5e6667a0691580e81b903971c5b" serial="00000000-00"/>
+	</game>
 	<game name="Genghis Khan II - Clan of the Gray Wolf (USA)" id="0544">
 		<category>Games</category>
 		<description>Genghis Khan II - Clan of the Gray Wolf (USA)</description>
@@ -7423,6 +7439,11 @@
 		<description>Humans, The (USA)</description>
 		<rom name="Humans, The (USA).md" size="1048576" crc="a0cf4366" md5="f9d308023ece50b2776bf5809db1723f" sha1="21ad6238edf0aa0563782ef17439b0c73a668059" sha256="67614a242c9c26f9c8b1fef1883509726d66f5354d2436a5c67f49456ecd002c" serial="T-83046-00"/>
 	</game>
+	<game name="Hungry, Hungry Barbarian (World) (v1.0.1) (Aftermarket) (Unl)" id="4132">
+		<category>Games</category>
+		<description>Hungry, Hungry Barbarian (World) (v1.0.1) (Aftermarket) (Unl)</description>
+		<rom name="Hungry, Hungry Barbarian (World) (v1.0.1) (Aftermarket) (Unl).md" size="786432" crc="75c1c150" md5="0410cac12b47aab7086c52c076c0b8c4" sha1="49191d1d5468679f30c06008d67c8d7760bf8a5a" sha256="8d2680155bbcf8cb9163c18df86aeadce41811240def48f677e1a5274cdbac18" serial="00000000-00"/>
+	</game>
 	<game name="Hunter Girls (World) (Demo) (Aftermarket) (Unl)" id="3143" cloneofid="3658">
 		<category>Demos</category>
 		<category>Games</category>
@@ -7676,6 +7697,11 @@
 		<category>Games</category>
 		<description>International Superstar Soccer Deluxe (Europe, Brazil) (En)</description>
 		<rom name="International Superstar Soccer Deluxe (Europe, Brazil) (En).md" size="2097152" crc="9bb3b180" md5="494d00e7c0a3ee5448e6b82fa091bac8" sha1="ccc60352b43f8c3d536267dd05a8f2c0f3b73df6" sha256="bcbf3bc1fc9f637af86d95b2c1d784de64a7e7cf61050d4029c8642f357df223" status="verified" serial="T-95196-50"/>
+	</game>
+	<game name="Invasion of Veltareum (World) (Aftermarket) (Unl)" id="4133">
+		<category>Games</category>
+		<description>Invasion of Veltareum (World) (Aftermarket) (Unl)</description>
+		<rom name="Invasion of Veltareum (World) (Aftermarket) (Unl).md" size="2097152" crc="f4d9d710" md5="b8991ea73f9ac3fba288abbdbfe2df79" sha1="ce267b24d25ec491d69d8a40cb5184f5c7d66465" sha256="02d8f22b0ce152e48c5c9807b980a40d868398938e21115fa39873afce8da701" serial="00000000-00"/>
 	</game>
 	<game name="Iraq War 2003 (China) (En) (Aftermarket) (Unl)" id="3032">
 		<category>Games</category>
@@ -10305,7 +10331,7 @@
 		<category>Demos</category>
 		<category>Games</category>
 		<description>Mission Cyborg (World) (En,De,Ru) (Demo) (Aftermarket) (Unl)</description>
-		<rom name="Mission Cyborg (World) (En,De,Ru) (Demo) (Aftermarket) (Unl).md" size="2621440" crc="c2dace4a" md5="0b454c2e071c70e613c2ce9473639785" sha1="724876dedc405b3601b46c671acaf887ff0e6939" sha256="120d525cad75b5d930054dfa6b723c9d0568d0681369c4a8db9212d8de6160a6" serial="00000000-02"/>
+		<rom name="Mission Cyborg (World) (En,De,Ru) (Demo) (Aftermarket) (Unl).md" size="2621440" crc="c2dace4a" md5="0b454c2e071c70e613c2ce9473639785" sha1="724876dedc405b3601b46c671acaf887ff0e6939" sha256="120d525cad75b5d930054dfa6b723c9d0568d0681369c4a8db9212d8de6160a6" status="verified" serial="00000000-02"/>
 	</game>
 	<game name="MK5 - Mortal Kombat Mythologies - Sub-Zero (Taiwan) (En) (Unl)" id="1781">
 		<category>Games</category>
@@ -10468,6 +10494,10 @@
 		<category>Games</category>
 		<description>MREGA (World) (Demo) (Aftermarket) (Unl)</description>
 		<rom name="MREGA (World) (Demo) (Aftermarket) (Unl).md" size="393216" crc="9b125190" md5="954b46a84346a2e900213ce714748119" sha1="1d1637df78020aa17a5bf526cef83e3f916f5223" sha256="92cc8e02115ad2733bceb567f203caf70bf1b6abe2d46901b709842a004a3a00" serial="00000000-00"/>
+	</game>
+	<game name="Ms. Bell's Block Puzzle (World) (Aftermarket) (Unl)" id="4134">
+		<description>Ms. Bell's Block Puzzle (World) (Aftermarket) (Unl)</description>
+		<rom name="Ms. Bell's Block Puzzle (World) (Aftermarket) (Unl).md" size="3407872" crc="15959b70" md5="1686e16ae9cb6914b63d5d286180a69c" sha1="a1225f4d46a3e64fde9bbd9a29719b451de3377a" sha256="72988c0a223a7daf16225c30cd09f2496614ab75e41a37269eaf65939d63df17" serial="NK-24E"/>
 	</game>
 	<game name="Ms. Bell's Music Class (World) (En) (Aftermarket) (Unl)" id="3799">
 		<category>Games</category>
@@ -11823,6 +11853,11 @@
 		<category>Games</category>
 		<description>P.T.O. - Pacific Theater of Operations (USA)</description>
 		<rom name="P.T.O. - Pacific Theater of Operations (USA).md" size="1048576" crc="d9d4c6e2" md5="885b907e33244c9b7c72f00e47291812" sha1="41d1d1956104133388b4ea69792fccca8013524a" sha256="83dcc7fe025ef6307293e0ad3d8314ac171e131c9d4f9f428114d085f540197a" serial="T-76056-00"/>
+	</game>
+	<game name="Pac &amp; Pal (World) (Aftermarket) (Pirate)" id="4129">
+		<category>Games</category>
+		<description>Pac &amp; Pal (World) (Aftermarket) (Pirate)</description>
+		<rom name="Pac &amp; Pal (World) (Aftermarket) (Pirate).md" size="4194304" crc="caed8ddc" md5="8f2f0e7bc918f130dba1daa0c7903171" sha1="2353f9361ee13c8fc2d807cc04c48dffce6f1883" sha256="fbb6f36b6263617eeeb081d31d0eeeb9b39388bcfac6b481eddb8e0da52059b2" serial="PACPAL-100"/>
 	</game>
 	<game name="Pac-Attack (USA)" id="0965" cloneofid="1676">
 		<category>Games</category>

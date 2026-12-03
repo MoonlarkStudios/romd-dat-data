@@ -4,7 +4,7 @@
 		<id>23</id>
 		<name>Nintendo - Game Boy Advance</name>
 		<description>Nintendo - Game Boy Advance</description>
-		<version>20261201-110808</version>
+		<version>20261201-230726</version>
 		<author>1988reload, aci68, Arctic Circle System, Aringon, Bent, BigFred, bikerspade, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, DeadSkullzJr, Densetsu, DeriLoko3, einstein95, ElBarto, Enker, FakeShemp, Flashfire42, fuzzball, Gefflon, Goratrix, Hiccup, hking0036, hydr0x, InternalLoss, Jack, jimmsu, Just001Kim, kaos, kazumi213, Larsenv, Lesserkuma, Madeline, MeguCocoa, Money_114, NESBrew12, niemand, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Prominos, Psychofox11, psykopat, rarenight, relax, RetroGamer, Rifu, root, sCZther, ShiroeNL, smesgr, SonGoku, Tauwasser, Tescu, togemet2, ufocrossing, UnlockerPT, Vallaine01, Whovian9369, xprism, xuom2, zg</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -1234,6 +1234,11 @@
 	<game name="Astro Boy - Tetsuwan Atom - Atom Heart no Himitsu (Japan)" id="1313" cloneofid="1876">
 		<description>Astro Boy - Tetsuwan Atom - Atom Heart no Himitsu (Japan)</description>
 		<rom name="Astro Boy - Tetsuwan Atom - Atom Heart no Himitsu (Japan).gba" size="8388608" crc="e2d94b0d" md5="0e24f5e435b0cf651017103de24f4f92" sha1="ca16dc4044b9ae98a26c826bb3cc19a7e8315315" status="verified" serial="BTAJ"/>
+	</game>
+	<game name="Astro Pop (World) (Demo) (Aftermarket) (Unl)" id="3369" cloneofid="3368">
+		<category>Games</category>
+		<description>Astro Pop (World) (Demo) (Aftermarket) (Unl)</description>
+		<rom name="Astro Pop (World) (Demo) (Aftermarket) (Unl).gba" size="87100" crc="ee2334d0" md5="cd0ad79478b3b3021c994633e3e286c6" sha1="9c59f17e555eb97cced024b84d144435116ac03d" sha256="dc1d4da68561e3a7dd1c1c74f00547202fffdb1d54698d76dc8d4d1f4386d03c"/>
 	</game>
 	<game name="Atari Anniversary Advance (USA)" id="0369" cloneofid="1382">
 		<description>Atari Anniversary Advance (USA)</description>
@@ -5848,11 +5853,6 @@
 		<category>Games</category>
 		<description>Goodboy Galaxy (World) (En,Ja,Fr,De,Es,Pt-BR,Zh,Ar) (Evercade) (Aftermarket) (Unl)</description>
 		<rom name="Goodboy Galaxy (World) (En,Ja,Fr,De,Es,Pt-BR,Zh,Ar) (Evercade) (Aftermarket) (Unl).gba" size="32524164" crc="ebb81069" md5="b1ca9871a584ee4da0176e3f43cb9846" sha1="273bae3d794f2b5a6bea637f67f7d5163ae4bb62" sha256="174ca98e8b077c9786f0f2a1bb7643edddd8198b13b015727fdfb6433ffff9a5"/>
-	</game>
-	<game name="Goodboy Galaxy (World) (En,Ja,Fr,De,Es,Pt-BR,Zh,Ko,Ar) (v1.4) (Aftermarket) (Unl)" id="3364" cloneofid="3224">
-		<category>Games</category>
-		<description>Goodboy Galaxy (World) (En,Ja,Fr,De,Es,Pt-BR,Zh,Ko,Ar) (v1.4) (Aftermarket) (Unl)</description>
-		<rom name="Goodboy Galaxy (World) (En,Ja,Fr,De,Es,Pt-BR,Zh,Ko,Ar) (v1.4) (Aftermarket) (Unl).gba" size="33554432" crc="ec2c7f1d" md5="65bbeed7bd71509e7738ce9e00bccdba" sha1="307d28923ebeed4d5f94e7f5837f39c4cb107801" sha256="77f7a762cfbf26f987a14bb20840af0143e2904159dfb33fea79abe9dc68799a"/>
 	</game>
 	<game name="Goodboy Galaxy - Chapter Zero (World) (En) (v1.0.7) (Demo) (Aftermarket) (Unl)" id="3036" cloneofid="3224">
 		<category>Games</category>
@@ -10490,6 +10490,11 @@
 		<description>Pocket Dogs (USA)</description>
 		<rom name="Pocket Dogs (USA).gba" size="8388608" crc="beddc67f" md5="480117b99ff0ce0934d5f4e3b5a952b4" sha1="79a90b119ea84c5812575d20ba6107be7edbfee7" serial="BTDE"/>
 	</game>
+	<game name="Pocket Emperor (World) (Demo) (Aftermarket) (Unl)" id="3372">
+		<category>Games</category>
+		<description>Pocket Emperor (World) (Demo) (Aftermarket) (Unl)</description>
+		<rom name="Pocket Emperor (World) (Demo) (Aftermarket) (Unl).gba" size="197432" crc="4b659c6c" md5="e4da9da0988469a18b1fb113b1be4a11" sha1="9f9ae169f1bb9df0e55e9dbd9135d05c4b8d18aa" sha256="30b3d4e784c7dc2f0901caffbde24060a90b5053b78dbc10532cc49d48a823ef"/>
+	</game>
 	<game name="Pocket Meat (World) (Proto) (Aftermarket) (Unl)" id="3009">
 		<category>Demos</category>
 		<category>Games</category>
@@ -12748,6 +12753,11 @@
 		<category>Games</category>
 		<description>Space Twins (World) (Proto) (Unl)</description>
 		<rom name="Space Twins (World) (Proto) (Unl).gba" size="1350536" crc="0edc97d9" md5="e646a696bc968b5dc7ffab48cf9b3c94" sha1="4a9848cc2262b30aba7e87013c0a197e01cc9617" sha256="ff868c2cef798376cf7e2fa4a5f27ff6b7ec2e00ef50331877306c3326abc13c"/>
+	</game>
+	<game name="SpaceXCross (World) (v1.1) (Demo) (Aftermarket) (Unl)" id="3367" cloneofid="3366">
+		<category>Games</category>
+		<description>SpaceXCross (World) (v1.1) (Demo) (Aftermarket) (Unl)</description>
+		<rom name="SpaceXCross (World) (v1.1) (Demo) (Aftermarket) (Unl).gba" size="95168" crc="81e34ebf" md5="00bb195043f3f6a6369bac0feaf7b175" sha1="e3cb9454887a4a236473b6f6c38316186bb0f62e" sha256="8f4550ba9f6f0d5508bc9e76cc751f4ca17b9a82369f17f5e4cb3cbc27d30568"/>
 	</game>
 	<game name="Speedball 2 (Europe) (En,Fr,De,Es,It)" id="0572">
 		<description>Speedball 2 (Europe) (En,Fr,De,Es,It)</description>
@@ -15909,6 +15919,11 @@
 	<game name="Zoku Bokura no Taiyou - Taiyou Shounen Django (Japan) (Rev 1)" id="2365" cloneofid="1988">
 		<description>Zoku Bokura no Taiyou - Taiyou Shounen Django (Japan) (Rev 1)</description>
 		<rom name="Zoku Bokura no Taiyou - Taiyou Shounen Django (Japan) (Rev 1).gba" size="16777216" crc="71e2cd01" md5="6449dc62cdf67c4d4d293febd38dcfda" sha1="1a81843c3070decea4cbca20c4563541400b2437" serial="U32J"/>
+	</game>
+	<game name="Zombie Nest (World) (v1.1) (Demo) (Aftermarket) (Unl)" id="3371" cloneofid="3370">
+		<category>Games</category>
+		<description>Zombie Nest (World) (v1.1) (Demo) (Aftermarket) (Unl)</description>
+		<rom name="Zombie Nest (World) (v1.1) (Demo) (Aftermarket) (Unl).gba" size="56088" crc="d378d9e0" md5="97bbf5589200ab713473bcea24a237e1" sha1="aa88ea3e8715791abe62a0aaa72dbb297dc5662b" sha256="477f727b5b23f5382e9161d9f9e3ef6bd0fdee29284d8841d0045a25090f40c6"/>
 	</game>
 	<game name="Zone of the Enders - The Fist of Mars (USA)" id="0317" cloneofid="0450">
 		<description>Zone of the Enders - The Fist of Mars (USA)</description>

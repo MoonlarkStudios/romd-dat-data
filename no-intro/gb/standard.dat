@@ -4,7 +4,7 @@
 		<id>46</id>
 		<name>Nintendo - Game Boy</name>
 		<description>Nintendo - Game Boy</description>
-		<version>20261201-133229</version>
+		<version>20261202-074803</version>
 		<author>1988reload, aci68, akubi, Arctic Circle System, Aringon, baldjared, Bent, BigFred, BitLooter, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, darthcloud, DeadSkullzJr, Densetsu, DeriLoko3, ElBarto, foxe, fuzzball, Gefflon, Goratrix, Hiccup, hking0036, InternalLoss, Jack, jimmsu, Just001Kim, kazumi213, leekindo, Lesserkuma, Madeline, NESBrew12, NGEfreak, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Psychofox11, psykopat, rarenight, relax, RetroUprising, rpg2813, sCZther, ShiroeNL, smesgr, SonGoku, Tauwasser, togemet2, UnlockerPT, xNo, xprism, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -1903,7 +1903,7 @@
 	<game name="Deadeus (World) (v1.1.0) (Aftermarket) (Unl)" id="2270" cloneofid="1787">
 		<category>Games</category>
 		<description>Deadeus (World) (v1.1.0) (Aftermarket) (Unl)</description>
-		<rom name="Deadeus (World) (v1.1.0) (Aftermarket) (Unl).gb" size="1048576" crc="818a7db7" md5="b5136b95183959944f06e000f10dde07" sha1="43a93dc6f7bef002271e583edaeaf2e7162b8af4" sha256="4c3350c6dcffb0d3b1047ebb88920a56960c3014cf9b031060eb2970f3ec954d"/>
+		<rom name="Deadeus (World) (v1.1.0) (Aftermarket) (Unl).gb" size="1048576" crc="818a7db7" md5="b5136b95183959944f06e000f10dde07" sha1="43a93dc6f7bef002271e583edaeaf2e7162b8af4" sha256="4c3350c6dcffb0d3b1047ebb88920a56960c3014cf9b031060eb2970f3ec954d" status="verified"/>
 	</game>
 	<game name="Death of Me, The (World) (v1.0.1) (Aftermarket) (Unl)" id="2638">
 		<category>Games</category>
@@ -8053,7 +8053,7 @@
 	<game name="Solution, A (World) (v1.0.4) (Aftermarket) (Unl)" id="2478">
 		<category>Games</category>
 		<description>Solution, A (World) (v1.0.4) (Aftermarket) (Unl)</description>
-		<rom name="Solution, A (World) (v1.0.4) (Aftermarket) (Unl).gb" size="524288" crc="892ee36f" md5="e055af485eb24ff178c766f5ba2f8299" sha1="eac62471644b0f06872c960cb2e3225a145b3451" sha256="2b090311523c5ad278a3a09c1af6921757ba46af2715c3487b04acc74c055691"/>
+		<rom name="Solution, A (World) (v1.0.4) (Aftermarket) (Unl).gb" size="524288" crc="892ee36f" md5="e055af485eb24ff178c766f5ba2f8299" sha1="eac62471644b0f06872c960cb2e3225a145b3451" sha256="2b090311523c5ad278a3a09c1af6921757ba46af2715c3487b04acc74c055691" status="verified"/>
 	</game>
 	<game name="Solution, A (World) (v1.0.5) (Aftermarket) (Unl)" id="2508" cloneofid="2478">
 		<category>Games</category>
