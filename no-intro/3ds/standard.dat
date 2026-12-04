@@ -4,7 +4,7 @@
 		<id>64</id>
 		<name>Nintendo - Nintendo 3DS (Decrypted)</name>
 		<description>Nintendo - Nintendo 3DS (Decrypted)</description>
-		<version>20261202-064339</version>
+		<version>20261203-133359</version>
 		<author>1988reload, aci68, ajax16384, ajshell1, Arctic Circle System, Aringon, b2071988, Bent, bikerspade, buckwheat, Bumpfi, C. V. Reynolds, Connie, coraz, Datman, DeadSkullzJr, Densetsu, EggmanPEI, einstein95, Fonix, Gefflon, Hiccup, InternalLoss, Jack, jimmsu, Just001Kim, kaos, Larsenv, MeguCocoa, MisterSheeple, Money_114, NESBrew12, nnssxx, NovaAurora, number, PPLToast, psykopat, rarenight, relax, Rifu, scorp256, SonGoku, Tauwasser, TBemme, togemet2, u53r123, Xenirina, xprism, xuom2, ZeroSkill, zg, Zora</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -691,11 +691,11 @@
 		<game_id>00040000000F1B00</game_id>
 		<rom name="Ben 10 - Omniverse 2 (Europe) (En,Fr,De,Es,It).3ds" size="134217728" crc="051baf61" md5="66c50b0ca51f5cacbb3820d64a506161" sha1="130027fac8d83a50ce7ba9b61f6573a408da030f" status="verified" serial="CTR-P-AEQP"/>
 	</game>
-	<game name="Best Friends My Horse 3D (Europe) (En,De,It)" id="1205">
+	<game name="Best Friends - My Horse 3D (Europe) (En,De,It)" id="1205">
 		<category>Games</category>
-		<description>Best Friends My Horse 3D (Europe) (En,De,It)</description>
+		<description>Best Friends - My Horse 3D (Europe) (En,De,It)</description>
 		<game_id>000400000015B700</game_id>
-		<rom name="Best Friends My Horse 3D (Europe) (En,De,It).3ds" size="134217728" crc="cbbe48f2" md5="68b17de488dfc2ffdea7161364c16775" sha1="c28e87cd2b4e61bf957d1d92bee75a49a13d0fe2" serial="CTR-P-BMEP"/>
+		<rom name="Best Friends - My Horse 3D (Europe) (En,De,It).3ds" size="134217728" crc="cbbe48f2" md5="68b17de488dfc2ffdea7161364c16775" sha1="c28e87cd2b4e61bf957d1d92bee75a49a13d0fe2" serial="CTR-P-BMEP"/>
 	</game>
 	<game name="Best of Arcade Games (Europe) (En,Fr,De,Es,It,Nl)" id="0896">
 		<description>Best of Arcade Games (Europe) (En,Fr,De,Es,It,Nl)</description>
@@ -2570,9 +2570,10 @@
 		<rom name="FabStyle (Japan).3ds" size="2147483648" crc="c2de91c7" md5="b39b4586dba1ab4a1d67f7b86775ac02" sha1="7bb4f7faa08574bfbe05f62dccd67548d05eb8b7" serial="CTR-P-AFVJ"/>
 	</game>
 	<game name="Face Racers - Photo Finish (USA)" id="0150">
+		<category>Games</category>
 		<description>Face Racers - Photo Finish (USA)</description>
 		<game_id>0004000000037200</game_id>
-		<rom name="Face Racers - Photo Finish (USA).3ds" size="134217728" crc="d8b1b714" md5="6fbeb8f603140935463d1be9af810a96" sha1="8cff80a4e903d1fb87abc4281c63c29d358d057f" serial="CTR-P-AFCE"/>
+		<rom name="Face Racers - Photo Finish (USA).3ds" size="134217728" crc="d8b1b714" md5="6fbeb8f603140935463d1be9af810a96" sha1="8cff80a4e903d1fb87abc4281c63c29d358d057f" sha256="ff7422c8eda8f85aaaac8245388416dd8be64f1fcf4a22399826c10d399c93a9" serial="CTR-P-AFCE"/>
 	</game>
 	<game name="Famicom Remix Best Choice (Japan)" id="1330" cloneofid="1099">
 		<description>Famicom Remix Best Choice (Japan)</description>
@@ -5295,10 +5296,11 @@
 		<game_id>000400000007AA00</game_id>
 		<rom name="LEGO The Lord of the Rings (Europe) (En,Fr,De,Es,It,Nl,Da).3ds" size="536870912" crc="0b9ad850" md5="75a366b0395804d8f048cca0b85f4159" sha1="674405c6a0da986521683cf74d3aec92dbc05f30" sha256="03744764d96e254b2a61c46ce45f52d8e7fac3ca670f30e298eb68b8a5776ffb" status="verified" serial="CTR-P-ALAP"/>
 	</game>
-	<game name="Let's Ride - Best in Breed 3D (USA)" id="0145">
-		<description>Let's Ride - Best in Breed 3D (USA)</description>
+	<game name="Let's Ride! - Best in Breed 3D (USA)" id="0145" cloneofid="1046">
+		<category>Games</category>
+		<description>Let's Ride! - Best in Breed 3D (USA)</description>
 		<game_id>0004000000062000</game_id>
-		<rom name="Let's Ride - Best in Breed 3D (USA).3ds" size="134217728" crc="4ff36a18" md5="d1116740d786c01b3427190ffdded08b" sha1="5ab6353d50a4c36ab39b208b3da9b8aa775a13b1" serial="CTR-P-ALDE"/>
+		<rom name="Let's Ride! - Best in Breed 3D (USA).3ds" size="134217728" crc="4ff36a18" md5="d1116740d786c01b3427190ffdded08b" sha1="5ab6353d50a4c36ab39b208b3da9b8aa775a13b1" sha256="945de42d041825c8d0f85e8e5884de8800e11bffa0e057d2aaf507d9f33b1d2c" serial="CTR-P-ALDE"/>
 	</game>
 	<game name="Life with Horses 3D (Europe) (En,Fr,De,Es,It,Nl)" id="0649">
 		<description>Life with Horses 3D (Europe) (En,Fr,De,Es,It,Nl)</description>

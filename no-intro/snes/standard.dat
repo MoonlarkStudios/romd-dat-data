@@ -4,7 +4,7 @@
 		<id>49</id>
 		<name>Nintendo - Super Nintendo Entertainment System</name>
 		<description>Nintendo - Super Nintendo Entertainment System</description>
-		<version>20261125-022418</version>
+		<version>20261203-122047</version>
 		<author>1988reload, aci68, alcoatjez, Arctic Circle System, BigFred, bikerspade, Blank, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, coraz, DarkMatterCore, DeadSkullzJr, DeriLoko3, einstein95, Flashfire42, Gefflon, Goratrix, HeroponRIkiBestest, Hiccup, Jack, jimmsu, kazumi213, Madeline, MeguCocoa, MisterSheeple, Money_114, NESBrew12, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Psychofox11, psykopat, rarenight, relax, Rifu, sCZther, ShiroeNL, SonGoku, Special T, Tauwasser, TeamEurope, togemet2, Vigi, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -11240,6 +11240,12 @@
 		<description>NBA Jam (USA) (Rev 1)</description>
 		<rom name="NBA Jam (USA) (Rev 1).sfc" size="2097152" crc="8f42cae7" md5="6ee56e3fdfa9543ef7755a08897767ec" sha1="62acc93fa1e3009b3a2e92d11aaf612848c1e7ff" sha256="3ef9d4b537ea83c8ba9ec8be7aba37ddac22a71c73d0aec46fe8e5a8f5b34a7c"/>
 	</game>
+	<game name="NBA Jam (USA) (Demo)" id="3519" cloneofid="1740">
+		<category>Demos</category>
+		<category>Games</category>
+		<description>NBA Jam (USA) (Demo)</description>
+		<rom name="NBA Jam (USA) (Demo).sfc" size="2097152" crc="0318705b" md5="16a0200371580df2204884b35ce1f30d" sha1="e8dc45562febf5f644ba4fb4d8d3fcffffbce38a" sha256="4b37a39d77785626feb68cfd22b8433e77ec36152257df8bc673e90b75df0dbd"/>
+	</game>
 	<game name="NBA Jam (USA) (Sample)" id="3725" cloneofid="1740">
 		<category>Games</category>
 		<category>Preproduction</category>
@@ -11272,12 +11278,6 @@
 		<category>Preproduction</category>
 		<description>NBA Jam - Tournament Edition (USA) (Beta)</description>
 		<rom name="NBA Jam - Tournament Edition (USA) (Beta).sfc" size="3145728" crc="1fe85551" md5="7026b4fb575b014d89e159f7623848ee" sha1="de899cd13130986bf4172347e838248d3039ed8f" sha256="83aa9a45291287c671c151e3f3e39025ab8c2a7da10952f51445122ca7c95f9a"/>
-	</game>
-	<game name="NBA Jam XXX (USA) (Demo)" id="3519" cloneofid="1740">
-		<category>Demos</category>
-		<category>Games</category>
-		<description>NBA Jam XXX (USA) (Demo)</description>
-		<rom name="NBA Jam XXX (USA) (Demo).sfc" size="2097152" crc="0318705b" md5="16a0200371580df2204884b35ce1f30d" sha1="e8dc45562febf5f644ba4fb4d8d3fcffffbce38a" sha256="4b37a39d77785626feb68cfd22b8433e77ec36152257df8bc673e90b75df0dbd"/>
 	</game>
 	<game name="NBA Jikkyou Basket - Winning Dunk (Japan)" id="1748" cloneofid="1735">
 		<category>Games</category>

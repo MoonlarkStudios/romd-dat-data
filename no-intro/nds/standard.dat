@@ -4,7 +4,7 @@
 		<id>28</id>
 		<name>Nintendo - Nintendo DS (Decrypted)</name>
 		<description>Nintendo - Nintendo DS (Decrypted)</description>
-		<version>20261130-091448</version>
+		<version>20261203-141424</version>
 		<author>1988reload, aci68, ajshell1, Arctic Circle System, Aringon, asapy, Baronluigi, Bent, buckwheat, C. V. Reynolds, chillerecke, Connie, coraz, darthcloud, Datman, DeadSkullzJr, Densetsu, DeriLoko3, diego-rbb, DirkDagger, einstein95, Flashfire42, Fonix, fuzzball, Gefflon, Hiccup, hydr0x, iAmGhost, Icyelut, InternalLoss, Jhon591, jimmsu, Just001Kim, kaos, kazumi213, Kirtai, leekindo, Lesserkuma, Liam, MaxG, MeguCocoa, michal99, MisterSheeple, Money_114, Mr.K, NGEfreak, nhlay, niemand, nnssxx, NovaAurora, number, NWPlayer123, omonim2007, Powerpuff, PPLToast, Prominos, Psychofox11, psykopat, rarenight, relax, RetroGamer, Rifu, root, scorp256, Sir VG, smesgr, SonGoku, Tauwasser, TBemme, Tescu, ToeKnee, togemet2, Tori, u53r123, ufocrossing, UnlockerPT, Vallaine01, Vigi, Whovian9369, Xenirina, xprism, xuom2, zg</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -3599,6 +3599,7 @@
 		<rom name="Bridge Training (Europe) (En,Fr,De,Es,It).nds" size="8388608" crc="69727d40" md5="7930193ee86d85c09a90edaf47131953" sha1="37d19c6dceb2ec7e58db437a94a8fea39ad3b51a" sha256="5b99a06342ad1af0d71f6692f638e9fb4c0587ef63dcc3b0fa11616f5d3d58d8" status="verified" serial="C7VP"/>
 	</game>
 	<game name="Brigitte - ErnaehrungsCoach (Germany)" id="5077">
+		<category>Educational</category>
 		<description>Brigitte - ErnaehrungsCoach (Germany)</description>
 		<rom name="Brigitte - ErnaehrungsCoach (Germany).nds" size="67108864" crc="c8acca66" md5="22790132f2ff107b1a0a0870994bebf9" sha1="8fc7afc67aa18f8b23b389029d20650bb1f00f14" sha256="790af56970f19d15bc4e51aeabcb307d563cd2de65dd28eb6186793243d6f42a" serial="CUJD"/>
 	</game>
@@ -6105,7 +6106,7 @@
 	</game>
 	<game name="Despicable Me - Minion Mayhem (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi)" id="5243">
 		<description>Despicable Me - Minion Mayhem (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi)</description>
-		<rom name="Despicable Me - Minion Mayhem (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi).nds" size="33554432" crc="4b95584d" md5="da3f5e0f589317e33c5a1713bf2d88b7" sha1="1912f10414f039bd47b6a69f70e74665ebea1276" sha256="9463491c91c36641480bbafcad38f6ef66743f905a24f7a466dacfd4cfe2e7ba" serial="BDWP"/>
+		<rom name="Despicable Me - Minion Mayhem (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi).nds" size="33554432" crc="4b95584d" md5="da3f5e0f589317e33c5a1713bf2d88b7" sha1="1912f10414f039bd47b6a69f70e74665ebea1276" sha256="9463491c91c36641480bbafcad38f6ef66743f905a24f7a466dacfd4cfe2e7ba" status="verified" serial="BDWP"/>
 	</game>
 	<game name="Despicable Me - Minion Mayhem (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi) (Beta)" id="z297" cloneofid="5243">
 		<description>Despicable Me - Minion Mayhem (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi) (Beta)</description>
@@ -8426,8 +8427,9 @@
 		<rom name="Family Feud - 2010 Edition (USA).nds" size="16777216" crc="8af1c73c" md5="399d62e437c4351b513a1561aaa52027" sha1="f998a6e7a697f0c9a2aef2182521e5205dd5c70e" serial="BFUE"/>
 	</game>
 	<game name="Family Fortunes (Europe)" id="4576">
+		<category>Games</category>
 		<description>Family Fortunes (Europe)</description>
-		<rom name="Family Fortunes (Europe).nds" size="16777216" crc="94b04903" md5="ecbbab9b12fda43f937307425a65f296" sha1="6f326618f014fdb564d4a466c4ba9831478af222" serial="BFTP"/>
+		<rom name="Family Fortunes (Europe).nds" size="16777216" crc="94b04903" md5="ecbbab9b12fda43f937307425a65f296" sha1="6f326618f014fdb564d4a466c4ba9831478af222" sha256="7de9489aa5ae7d32aa6cab185c3720498550fe11ca6c49a06da984bb7da1bcf5" status="verified" serial="BFTP"/>
 	</game>
 	<game name="Family Park Tycoon (Europe) (En,De)" id="3597" cloneofid="5571">
 		<category>Games</category>
@@ -19135,9 +19137,10 @@
 		<description>My Spanish Coach - Learn a New Language (USA)</description>
 		<rom name="My Spanish Coach - Learn a New Language (USA).nds" size="67108864" crc="97821c80" md5="78c9e0df12d22e71e5ef613a6fddc396" sha1="d9cb1bd2f4536d815ebb6230ed535db9776ed7aa" serial="YISE"/>
 	</game>
-	<game name="My Spanish Coach - Level 1 (Europe) (En,Es)" id="5946">
-		<description>My Spanish Coach - Level 1 (Europe) (En,Es)</description>
-		<rom name="My Spanish Coach - Level 1 (Europe) (En,Es).nds" size="67108864" crc="c301b360" md5="a326346df4c9adb0c8f784b46f21e3ca" sha1="b6001526f378e368ec6655b956d6b283ead06484" sha256="14c2fd2fc64261b552ab059204199dbb4e79edb8f2be3dd65fe8851f00c45af9" serial="YISP"/>
+	<game name="My Spanish Coach - Level 1 (Europe)" id="5946">
+		<category>Educational</category>
+		<description>My Spanish Coach - Level 1 (Europe)</description>
+		<rom name="My Spanish Coach - Level 1 (Europe).nds" size="67108864" crc="c301b360" md5="a326346df4c9adb0c8f784b46f21e3ca" sha1="b6001526f378e368ec6655b956d6b283ead06484" sha256="14c2fd2fc64261b552ab059204199dbb4e79edb8f2be3dd65fe8851f00c45af9" status="verified" serial="YISP"/>
 	</game>
 	<game name="My Spanish Coach - Level 2 - Improve Your Spanish (Europe)" id="2314">
 		<description>My Spanish Coach - Level 2 - Improve Your Spanish (Europe)</description>
@@ -29558,8 +29561,9 @@
 		<rom name="Top Trumps - Dogs &amp; Dinosaurs (Europe) (En,Fr,De,Es,It).nds" size="16777216" crc="9927962d" md5="d3e0a53bdcc07fb445d1652f85fc42d6" sha1="0dd72c9ec21fa391ad8408e6dabcfd10238c150a" sha256="cdaeaa1594208d3060bce5e08b865106461e10562ff0c7e492712f60d1df1876" serial="AOQP"/>
 	</game>
 	<game name="Top Trumps - Horror &amp; Predators (Europe) (En,Fr,De,Es,It)" id="1497">
+		<category>Games</category>
 		<description>Top Trumps - Horror &amp; Predators (Europe) (En,Fr,De,Es,It)</description>
-		<rom name="Top Trumps - Horror &amp; Predators (Europe) (En,Fr,De,Es,It).nds" size="16777216" crc="9f86143d" md5="e7db5d1ff9b04423dbf84deeba442f40" sha1="34e2b4e886fa58804b9ecba278c04d676322d17e" serial="AOFP"/>
+		<rom name="Top Trumps - Horror &amp; Predators (Europe) (En,Fr,De,Es,It).nds" size="16777216" crc="9f86143d" md5="e7db5d1ff9b04423dbf84deeba442f40" sha1="34e2b4e886fa58804b9ecba278c04d676322d17e" sha256="fb3de105a1997258b2dea3293be5d635d2ec2fd0fc812a9a2831f2f628c9ddea" serial="AOFP"/>
 	</game>
 	<game name="Top Trumps - NBA All Stars (USA)" id="6394">
 		<description>Top Trumps - NBA All Stars (USA)</description>
