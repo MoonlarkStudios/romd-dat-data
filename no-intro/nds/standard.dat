@@ -4,7 +4,7 @@
 		<id>28</id>
 		<name>Nintendo - Nintendo DS (Decrypted)</name>
 		<description>Nintendo - Nintendo DS (Decrypted)</description>
-		<version>20261203-141424</version>
+		<version>20261203-220449</version>
 		<author>1988reload, aci68, ajshell1, Arctic Circle System, Aringon, asapy, Baronluigi, Bent, buckwheat, C. V. Reynolds, chillerecke, Connie, coraz, darthcloud, Datman, DeadSkullzJr, Densetsu, DeriLoko3, diego-rbb, DirkDagger, einstein95, Flashfire42, Fonix, fuzzball, Gefflon, Hiccup, hydr0x, iAmGhost, Icyelut, InternalLoss, Jhon591, jimmsu, Just001Kim, kaos, kazumi213, Kirtai, leekindo, Lesserkuma, Liam, MaxG, MeguCocoa, michal99, MisterSheeple, Money_114, Mr.K, NGEfreak, nhlay, niemand, nnssxx, NovaAurora, number, NWPlayer123, omonim2007, Powerpuff, PPLToast, Prominos, Psychofox11, psykopat, rarenight, relax, RetroGamer, Rifu, root, scorp256, Sir VG, smesgr, SonGoku, Tauwasser, TBemme, Tescu, ToeKnee, togemet2, Tori, u53r123, ufocrossing, UnlockerPT, Vallaine01, Vigi, Whovian9369, Xenirina, xprism, xuom2, zg</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -25370,10 +25370,12 @@
 		<rom name="Secret Key Distribution 2009 (USA) (Wi-Fi Kiosk) (Save Data).nds" size="8388608" crc="b9966cab" md5="40006d08f37ca8d4feea8511c32b9848" sha1="1d2d616be29506799c91c9f4e43776ba04b64c49" status="verified" serial="Y58E"/>
 	</game>
 	<game name="Secret Saturdays, The - Beasts of the 5th Sun (Europe) (En,Fr,De,Es,It)" id="4480">
+		<category>Games</category>
 		<description>Secret Saturdays, The - Beasts of the 5th Sun (Europe) (En,Fr,De,Es,It)</description>
 		<rom name="Secret Saturdays, The - Beasts of the 5th Sun (Europe) (En,Fr,De,Es,It).nds" size="33554432" crc="cf2b59d2" md5="668d9cc433ef657bf22499662eea48b7" sha1="534d46fbd89b9930b098532e7193f90b8ff1641a" sha256="547ff6a4c4ac0450e194c2edd3667e9e2b0112f625027db2b206d01ee8761d52" status="verified" serial="BSYP"/>
 	</game>
 	<game name="Secret Saturdays, The - Beasts of the 5th Sun (USA) (En,Fr,Es)" id="4595" cloneofid="4480">
+		<category>Games</category>
 		<description>Secret Saturdays, The - Beasts of the 5th Sun (USA) (En,Fr,Es)</description>
 		<rom name="Secret Saturdays, The - Beasts of the 5th Sun (USA) (En,Fr,Es).nds" size="33554432" crc="a3d01c84" md5="dfd0b378d7c6f5f673f2edac225912da" sha1="f28973648ac05c8e01942ea4d722754a6fd3c706" serial="BSYE"/>
 	</game>

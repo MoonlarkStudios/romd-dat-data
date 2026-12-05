@@ -4,7 +4,7 @@
 		<id>23</id>
 		<name>Nintendo - Game Boy Advance</name>
 		<description>Nintendo - Game Boy Advance</description>
-		<version>20261201-230726</version>
+		<version>20261204-235427</version>
 		<author>1988reload, aci68, Arctic Circle System, Aringon, Bent, BigFred, bikerspade, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, DeadSkullzJr, Densetsu, DeriLoko3, einstein95, ElBarto, Enker, FakeShemp, Flashfire42, fuzzball, Gefflon, Goratrix, Hiccup, hking0036, hydr0x, InternalLoss, Jack, jimmsu, Just001Kim, kaos, kazumi213, Larsenv, Lesserkuma, Madeline, MeguCocoa, Money_114, NESBrew12, niemand, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Prominos, Psychofox11, psykopat, rarenight, relax, RetroGamer, Rifu, root, sCZther, ShiroeNL, smesgr, SonGoku, Tauwasser, Tescu, togemet2, ufocrossing, UnlockerPT, Vallaine01, Whovian9369, xprism, xuom2, zg</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -2231,7 +2231,7 @@
 	</game>
 	<game name="Buffy the Vampire Slayer - Wrath of the Darkhul King (USA, Europe)" id="1067">
 		<description>Buffy the Vampire Slayer - Wrath of the Darkhul King (USA, Europe)</description>
-		<rom name="Buffy the Vampire Slayer - Wrath of the Darkhul King (USA, Europe).gba" size="4194304" crc="f5c85beb" md5="e8fe8458edbf341e9d7eba0cbec95d46" sha1="fb52e2d91850fa222187e5cd839bd6405ab90f25" sha256="7c41ec9557f97ee126222c0d45a3541b10fc7561d9e524139e954c1e904254f5" serial="AVYE"/>
+		<rom name="Buffy the Vampire Slayer - Wrath of the Darkhul King (USA, Europe).gba" size="4194304" crc="f5c85beb" md5="e8fe8458edbf341e9d7eba0cbec95d46" sha1="fb52e2d91850fa222187e5cd839bd6405ab90f25" sha256="7c41ec9557f97ee126222c0d45a3541b10fc7561d9e524139e954c1e904254f5" status="verified" serial="AVYE"/>
 	</game>
 	<game name="Building Bomber (World) (Aftermarket) (Unl)" id="3194">
 		<category>Games</category>
@@ -3745,10 +3745,10 @@
 		<description>Donald Duck Advance (USA)</description>
 		<rom name="Donald Duck Advance (USA).gba" size="8388608" crc="936daab2" md5="8384aa8735b5a036fdddb5da430cb25b" sha1="020081ad9dda023adf604b790ddfc95fcf2a7835" serial="ADKE"/>
 	</game>
-	<game name="Donkey Kong 2 (USA) (Unl)" id="2944">
-		<description>Donkey Kong 2 (USA) (Unl)</description>
-		<rom name="Donkey Kong 2 (USA) (Unl).gba" size="33554432" crc="006a6afa" md5="e52615a42936f73a8e8d0853e582a2f7" sha1="b62e1625416f67981cb834c8428603f7800fee5b" sha256="6744d162f57dbc3aca3cd9dbddb857925114221aa177b5a47058ad9207b57c50" status="verified"/>
-		<rom name="Donkey Kong 2 (USA) (Unl).unl" size="120072" crc="beff35ab" md5="76411fd1fbc4f0bcd9ce0e7772d37036" sha1="eab454998934260f7b76fb6595543ea114339505" sha256="16b461936d79bfe2bd1c57a4c0ee896a99c6e5b1991c8e4b2d8ce66fe1d34125" status="verified"/>
+	<game name="Donkey Kong 2 (USA) (Pirate)" id="2944">
+		<description>Donkey Kong 2 (USA) (Pirate)</description>
+		<rom name="Donkey Kong 2 (USA) (Pirate).gba" size="33554432" crc="006a6afa" md5="e52615a42936f73a8e8d0853e582a2f7" sha1="b62e1625416f67981cb834c8428603f7800fee5b" sha256="6744d162f57dbc3aca3cd9dbddb857925114221aa177b5a47058ad9207b57c50" status="verified"/>
+		<rom name="Donkey Kong 2 (USA) (Pirate).unl" size="120072" crc="beff35ab" md5="76411fd1fbc4f0bcd9ce0e7772d37036" sha1="eab454998934260f7b76fb6595543ea114339505" sha256="16b461936d79bfe2bd1c57a4c0ee896a99c6e5b1991c8e4b2d8ce66fe1d34125" status="verified"/>
 	</game>
 	<game name="Donkey Kong Country (Europe) (En,Fr,De,Es,It)" id="0997">
 		<description>Donkey Kong Country (Europe) (En,Fr,De,Es,It)</description>
@@ -4776,7 +4776,7 @@
 	</game>
 	<game name="Famicom Mini 14 - Wrecking Crew (Japan)" id="1479">
 		<description>Famicom Mini 14 - Wrecking Crew (Japan)</description>
-		<rom name="Famicom Mini 14 - Wrecking Crew (Japan).gba" size="1048576" crc="adac99bd" md5="24b65c43b58646c0b6450090c0dea44f" sha1="5606f9effd2d39efaca739bd2b8f736d529191a6" serial="FWCJ"/>
+		<rom name="Famicom Mini 14 - Wrecking Crew (Japan).gba" size="1048576" crc="adac99bd" md5="24b65c43b58646c0b6450090c0dea44f" sha1="5606f9effd2d39efaca739bd2b8f736d529191a6" status="verified" serial="FWCJ"/>
 	</game>
 	<game name="Famicom Mini 15 - Dr. Mario (Japan)" id="1480" cloneofid="1723">
 		<description>Famicom Mini 15 - Dr. Mario (Japan)</description>
@@ -10107,7 +10107,7 @@
 	</game>
 	<game name="Oshare Princess 3 (Japan)" id="1139">
 		<description>Oshare Princess 3 (Japan)</description>
-		<rom name="Oshare Princess 3 (Japan).gba" size="8388608" crc="f1e8a261" md5="cd26ad539926810e5812ccc1105732cc" sha1="923e4b22c5a9de6c95a02a4b948a962b09dbe8c3" serial="BO3J"/>
+		<rom name="Oshare Princess 3 (Japan).gba" size="8388608" crc="f1e8a261" md5="cd26ad539926810e5812ccc1105732cc" sha1="923e4b22c5a9de6c95a02a4b948a962b09dbe8c3" status="verified" serial="BO3J"/>
 	</game>
 	<game name="Oshare Princess 5 (Japan)" id="2024">
 		<description>Oshare Princess 5 (Japan)</description>
@@ -10905,7 +10905,7 @@
 	</game>
 	<game name="Power Pro Kun Pocket 1, 2 (Japan)" id="1575">
 		<description>Power Pro Kun Pocket 1, 2 (Japan)</description>
-		<rom name="Power Pro Kun Pocket 1, 2 (Japan).gba" size="8388608" crc="a84032aa" md5="1c71095f65234ad3649e6c685b1e61f4" sha1="844512db89fca8476c0c585d8699b3446495eabc" serial="B8PJ"/>
+		<rom name="Power Pro Kun Pocket 1, 2 (Japan).gba" size="8388608" crc="a84032aa" md5="1c71095f65234ad3649e6c685b1e61f4" sha1="844512db89fca8476c0c585d8699b3446495eabc" status="verified" serial="B8PJ"/>
 	</game>
 	<game name="Power Pro Kun Pocket 3 (Japan)" id="0012" cloneofid="2807">
 		<description>Power Pro Kun Pocket 3 (Japan)</description>
