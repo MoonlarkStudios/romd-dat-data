@@ -4,7 +4,7 @@
 		<id>28</id>
 		<name>Nintendo - Nintendo DS (Decrypted)</name>
 		<description>Nintendo - Nintendo DS (Decrypted)</description>
-		<version>20261205-195737</version>
+		<version>20261207-014139</version>
 		<author>1988reload, aci68, ajshell1, Arctic Circle System, Aringon, asapy, Baronluigi, Bent, buckwheat, C. V. Reynolds, chillerecke, Connie, coraz, darthcloud, Datman, DeadSkullzJr, Densetsu, DeriLoko3, diego-rbb, DirkDagger, einstein95, Flashfire42, Fonix, fuzzball, Gefflon, Hiccup, hydr0x, iAmGhost, Icyelut, InternalLoss, Jhon591, jimmsu, Just001Kim, kaos, kazumi213, Kirtai, leekindo, Lesserkuma, Liam, MaxG, MeguCocoa, michal99, MisterSheeple, Money_114, Mr.K, NGEfreak, nhlay, niemand, nnssxx, NovaAurora, number, NWPlayer123, omonim2007, Powerpuff, PPLToast, Prominos, Psychofox11, psykopat, rarenight, relax, RetroGamer, Rifu, root, scorp256, Sir VG, smesgr, SonGoku, Tauwasser, TBemme, Tescu, ToeKnee, togemet2, Tori, u53r123, ufocrossing, UnlockerPT, Vallaine01, Vigi, Whovian9369, Xenirina, xprism, xuom2, zg</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -8979,9 +8979,10 @@
 		<description>Football Academy - Build and Prove Your Football Knowledge (Europe) (En,Fr,De,Es,It)</description>
 		<rom name="Football Academy - Build and Prove Your Football Knowledge (Europe) (En,Fr,De,Es,It).nds" size="67108864" crc="e9461eb7" md5="2ff14c1c0d49d9215268b144fd092b2d" sha1="417828fc04b2bf1b7ceee2331eeaaa7975f3226c" sha256="0c083f62e8c23f54607ab22003b1bc01d8c7cda00ce5fb4bf4e09001b8ddbc1c" status="verified" serial="CFHP"/>
 	</game>
-	<game name="Football Director DS (Europe)" id="3094">
-		<description>Football Director DS (Europe)</description>
-		<rom name="Football Director DS (Europe).nds" size="8388608" crc="f2dbbdb2" md5="0a22b01230fe545792dcc6d5e810da35" sha1="edabecbe674bdb5a0afd4ed0823704ca87cd4a50" serial="CFFP"/>
+	<game name="Football Director DS (United Kingdom)" id="3094">
+		<category>Games</category>
+		<description>Football Director DS (United Kingdom)</description>
+		<rom name="Football Director DS (United Kingdom).nds" size="8388608" crc="f2dbbdb2" md5="0a22b01230fe545792dcc6d5e810da35" sha1="edabecbe674bdb5a0afd4ed0823704ca87cd4a50" sha256="80bb0cacb7156b318fbca7d8ac59cfc348154c2e838568294263e5e167783370" serial="CFFP"/>
 	</game>
 	<game name="Ford Racing 3 (USA)" id="0215" cloneofid="0236">
 		<description>Ford Racing 3 (USA)</description>
@@ -17238,13 +17239,15 @@
 		<description>Max Media Player (World) (v1.22) (Unl)</description>
 		<rom name="Max Media Player (World) (v1.22) (Unl).nds" size="16777216" crc="5f0ef374" md5="1f4fb74bd09984b41f75c4a3a9574cbc" sha1="36e18a7155adcb18f3f7a6ff86fb8c4d8d010daa" sha256="46481873693ba0d33fb8d97cc59f0818bb7d494d1e39c0d0a85cc3e3382102ec" serial="ASMA"/>
 	</game>
-	<game name="May's Mysteries - The Secret of Dragonville (Europe) (B8HP)" id="5819">
-		<description>May's Mysteries - The Secret of Dragonville (Europe) (B8HP)</description>
-		<rom name="May's Mysteries - The Secret of Dragonville (Europe) (B8HP).nds" size="67108864" crc="033587f8" md5="9f9980d3c68a84d6e9c2bd9c34536d2b" sha1="a196300c389dd1b8cc5fc3a9383080c78af36144" sha256="a4a98cbc80206f70f056ffffc1a5ed5dbb734412ae11f34e878227cde3d36414" serial="B8HP"/>
+	<game name="May's Mysteries - The Secret of Dragonville (United Kingdom)" id="5819">
+		<category>Games</category>
+		<description>May's Mysteries - The Secret of Dragonville (United Kingdom)</description>
+		<rom name="May's Mysteries - The Secret of Dragonville (United Kingdom).nds" size="67108864" crc="033587f8" md5="9f9980d3c68a84d6e9c2bd9c34536d2b" sha1="a196300c389dd1b8cc5fc3a9383080c78af36144" sha256="a4a98cbc80206f70f056ffffc1a5ed5dbb734412ae11f34e878227cde3d36414" status="verified" serial="B8HP"/>
 	</game>
-	<game name="May's Mysteries - The Secret of Dragonville (Europe) (B8HX)" id="6057" cloneofid="5819">
-		<description>May's Mysteries - The Secret of Dragonville (Europe) (B8HX)</description>
-		<rom name="May's Mysteries - The Secret of Dragonville (Europe) (B8HX).nds" size="67108864" crc="68c2131a" md5="9e74dd2eb6280323237a42382be311c6" sha1="5348bd1a6cefec4c438af0c07577acdffcb531bd" sha256="78a5c2cbd04d1ea7a844c8f04c1d50232664004432ed924e36c67c24811b687b" status="verified" serial="B8HX"/>
+	<game name="May's Mysteries - The Secret of Dragonville (Europe)" id="6057" cloneofid="5819">
+		<category>Games</category>
+		<description>May's Mysteries - The Secret of Dragonville (Europe)</description>
+		<rom name="May's Mysteries - The Secret of Dragonville (Europe).nds" size="67108864" crc="68c2131a" md5="9e74dd2eb6280323237a42382be311c6" sha1="5348bd1a6cefec4c438af0c07577acdffcb531bd" sha256="78a5c2cbd04d1ea7a844c8f04c1d50232664004432ed924e36c67c24811b687b" status="verified" serial="B8HX"/>
 	</game>
 	<game name="May's Mystery - Forbidden Memories (USA)" id="5856" cloneofid="5819">
 		<description>May's Mystery - Forbidden Memories (USA)</description>
@@ -22007,9 +22010,10 @@
 		<description>Ping Pals (USA)</description>
 		<rom name="Ping Pals (USA).nds" size="16777216" crc="7bbbabee" md5="02efd75c97fd030d35c49b753f661e6f" sha1="69f3527f81b77e780c47a921296a1832a7895404" sha256="2ba7b4e4e759fcc7601b29956bb4818c8622f5839c24a9ac6f59240ba5da4434" status="verified" serial="APPE"/>
 	</game>
-	<game name="Ping Pals (United Kingdom)" id="0134">
-		<description>Ping Pals (United Kingdom)</description>
-		<rom name="Ping Pals (United Kingdom).nds" size="16777216" crc="e7326834" md5="b349fb1412c5ded63697b55f222b0aa8" sha1="44714f34d3930473d16412cb8f5974b5a61ef4a2" serial="APPP"/>
+	<game name="Ping Pals (Europe)" id="0134">
+		<category>Games</category>
+		<description>Ping Pals (Europe)</description>
+		<rom name="Ping Pals (Europe).nds" size="16777216" crc="e7326834" md5="b349fb1412c5ded63697b55f222b0aa8" sha1="44714f34d3930473d16412cb8f5974b5a61ef4a2" sha256="43ff344ac121737dde8c34244c83835597a410792229604a7b8c25f1bef3112c" status="verified" serial="APPP"/>
 	</game>
 	<game name="Ping Pals (Germany)" id="0191" cloneofid="0134">
 		<description>Ping Pals (Germany)</description>
@@ -25290,6 +25294,7 @@
 		<rom name="Scribblenauts (Europe) (En,Sv,No,Da,Fi).nds" size="33554432" crc="81bc0f3c" md5="3153a0ef4cb7c8f6b169ac2ea89895da" sha1="fdd52a363567a9690a9b1407267233ddc6daedad" sha256="8acb842bd38db87e053475f337d7a9ba34fc3d5c2c3587f82444c2edc01a9361" status="verified" serial="BSLX"/>
 	</game>
 	<game name="Scribblenauts (Europe) (En,Fr,De,Es,It,Nl)" id="4282">
+		<category>Games</category>
 		<description>Scribblenauts (Europe) (En,Fr,De,Es,It,Nl)</description>
 		<rom name="Scribblenauts (Europe) (En,Fr,De,Es,It,Nl).nds" size="33554432" crc="e88e631e" md5="133fa1d7623a7380d45aa43b820cb183" sha1="bc44dafd0940a1e9f9ad0ef2e8c2458c39e2e1c8" sha256="5775a60b4e4ba2af5765e55551ea7467c183e46423871c36c2e75ad244abaae5" status="verified" serial="BSLP"/>
 	</game>

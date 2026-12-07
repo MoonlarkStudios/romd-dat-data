@@ -4,7 +4,7 @@
 		<id>32</id>
 		<name>Sega - Mega Drive - Genesis</name>
 		<description>Sega - Mega Drive - Genesis</description>
-		<version>20261204-202516</version>
+		<version>20261206-191803</version>
 		<author>1988reload, Arctic Circle System, Aringon, baldjared, BigFred, bikerspade, BitLooter, BlueMoon, buckwheat, C. V. Reynolds, coraz, dead_screem, DeadSkullzJr, Densetsu, DeriLoko3, EggmanPEI, einstein95, ElBarto, Flashfire42, Gefflon, gigadeath, Goratrix, Hiccup, Jack, Madeline, MeguCocoa, Money_114, niemand, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, Prominos, Psychofox11, psykopat, rarenight, relax, RetroUprising, Rifu, root, sCZther, ShiroeNL, smesgr, SonGoku, Special T, sunbeam, Tauwasser, TeamEurope, Vigi, xNo, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -1516,25 +1516,35 @@
 		<description>Ballz 3D - The Battle of the Ballz (USA, Europe)</description>
 		<rom name="Ballz 3D - The Battle of the Ballz (USA, Europe).md" size="2097152" crc="b362b705" md5="339a8c9a96fcdedb2922b04bcc34f0d2" sha1="4825cb9245a701cc59900c57a7a5fa70edc160f0" sha256="7a303995125b6c301bce4f9b8ffbce3afb2548537e65559e8f667b93483770a6" status="verified" serial="T-119126-00"/>
 	</game>
-	<game name="Bank Panic (World) (PAL) (Aftermarket) (Pirate)" id="4025" cloneofid="4139">
+	<game name="Bank Panic (World) (PAL) (Aftermarket) (Pirate)" id="4025" cloneofid="4142">
 		<category>Games</category>
 		<description>Bank Panic (World) (PAL) (Aftermarket) (Pirate)</description>
 		<rom name="Bank Panic (World) (PAL) (Aftermarket) (Pirate).md" size="1116736" crc="e32926bf" md5="f7421d5e401d3d43eaf6c5c19799ccf4" sha1="29a8563475a6893afa0aaf0efabba394d531d8d9" sha256="980e9e32074dc4b56cb3e7c08a669107f0d5a8155569696f3566e2f408dadb41" serial="00000000-00"/>
 	</game>
-	<game name="Bank Panic (World) (NTSC) (Aftermarket) (Pirate)" id="4026" cloneofid="4139">
+	<game name="Bank Panic (World) (NTSC) (Aftermarket) (Pirate)" id="4026" cloneofid="4142">
 		<category>Games</category>
 		<description>Bank Panic (World) (NTSC) (Aftermarket) (Pirate)</description>
 		<rom name="Bank Panic (World) (NTSC) (Aftermarket) (Pirate).md" size="1116736" crc="fa4da134" md5="53e544303b16a8b3bc5d82a713080596" sha1="98cd15f46d9a5ab8367bdbcb110269afa774020f" sha256="bb1b3729ee151393e8f0858ca7f5f0f7a23c2812d57715bebacd9374c366f856" serial="00000000-00"/>
 	</game>
-	<game name="Bank Panic (World) (v1.1) (PAL) (Aftermarket) (Pirate)" id="4139">
+	<game name="Bank Panic (World) (v1.1) (PAL) (Aftermarket) (Pirate)" id="4139" cloneofid="4142">
 		<category>Games</category>
 		<description>Bank Panic (World) (v1.1) (PAL) (Aftermarket) (Pirate)</description>
 		<rom name="Bank Panic (World) (v1.1) (PAL) (Aftermarket) (Pirate).md" size="1119168" crc="4e2064c7" md5="912e99e1e3850839b121edbd910fe7b2" sha1="ddf3d12a32de6f7c5662a7e76965910a474c4b5c" sha256="dfbecf4d99f20f17b103b44c5abda6030dff6bd3f73b7c82ed5f6c86560be6d8" serial="00000000-00"/>
 	</game>
-	<game name="Bank Panic (World) (v1.1) (NTSC) (Aftermarket) (Unl)" id="4140" cloneofid="4139">
+	<game name="Bank Panic (World) (v1.1) (NTSC) (Aftermarket) (Unl)" id="4140" cloneofid="4142">
 		<category>Games</category>
 		<description>Bank Panic (World) (v1.1) (NTSC) (Aftermarket) (Unl)</description>
 		<rom name="Bank Panic (World) (v1.1) (NTSC) (Aftermarket) (Unl).md" size="1119168" crc="87741ce4" md5="a63446d8e36a98192ec07b27eabbe480" sha1="10795670cff5dfe77dd79956bd97584fc8e760da" sha256="de9149bd01d8704ead7d5c2176471717db0cfb5ae2f2e6b65e3c439c8303f9f0" serial="00000000-00"/>
+	</game>
+	<game name="Bank Panic (World) (v1.2) (Aftermarket) (Pirate)" id="4141" cloneofid="4142">
+		<category>Games</category>
+		<description>Bank Panic (World) (v1.2) (Aftermarket) (Pirate)</description>
+		<rom name="Bank Panic (World) (v1.2) (Aftermarket) (Pirate).md" size="1609408" crc="fbbbf164" md5="35a1800c8690089811815a31360752f0" sha1="40166004c6d2c363e14adc73ee33e31979dab7ea" sha256="772a639bca453abbad82a59ae8378873323e9e6149272b77d57575583279f7e4" serial="00000000-00"/>
+	</game>
+	<game name="Bank Panic (World) (v1.3) (Aftermarket) (Pirate)" id="4142">
+		<category>Games</category>
+		<description>Bank Panic (World) (v1.3) (Aftermarket) (Pirate)</description>
+		<rom name="Bank Panic (World) (v1.3) (Aftermarket) (Pirate).md" size="1609920" crc="a9ecdf6a" md5="29216b2d12c0ce9e427a89fa1fddf01f" sha1="423d1ae96c09120a030754add691d917034095a3" sha256="bac6958e3958cfeb16388745a8efac360aea0228dcf839feca9c3d55dd6e1ab1" serial="00000000-00"/>
 	</game>
 	<game name="Bao Long Tu - Violent Dragon Rabbit (World) (Proto) (Aftermarket) (Unl)" id="3193">
 		<category>Games</category>
@@ -11349,12 +11359,12 @@
 		<description>NHL All-Star Hockey 95 (USA) (Beta 16)</description>
 		<rom name="NHL All-Star Hockey 95 (USA) (Beta 16).md" size="2097146" crc="01d6a6c7" md5="e29406f3a2008556fb612faca3b42da5" sha1="130f95bccd159234c117890b0412b415b43161a9" sha256="bc7943ae751ebfa6fd0401c1f7f39ae014a1fe8316edb7425e8f702ff9b32d39" serial="MK-1230-00"/>
 	</game>
-	<game name="NHL Hockey (USA)" id="0925">
+	<game name="NHL Hockey (USA)" id="0925" cloneofid="0411">
 		<category>Games</category>
 		<description>NHL Hockey (USA)</description>
 		<rom name="NHL Hockey (USA).md" size="524288" crc="2641653f" md5="1eb65c531d702935d7d70e070ad2df18" sha1="2337ad3c065f46edccf19007d7a5be80a97520d5" sha256="6ca62e176425cf27ed4b4b0dcfe0a8813fe994120c88ca803fc8be061e0505ba" serial="T-50236-00"/>
 	</game>
-	<game name="NHL Hockey (USA) (Rev 1) (Beta)" id="3437" cloneofid="0925">
+	<game name="NHL Hockey (USA) (Rev 1) (Beta)" id="3437" cloneofid="0411">
 		<category>Games</category>
 		<category>Preproduction</category>
 		<description>NHL Hockey (USA) (Rev 1) (Beta)</description>
@@ -18138,10 +18148,15 @@
 		<description>Turrican (USA, Europe) (Unl)</description>
 		<rom name="Turrican (USA, Europe) (Unl).md" size="524288" crc="634d67a6" md5="ca0e4bd18f573d4f1166c5067c47594a" sha1="5a471a276909dcc428cd66c51047aa8a142c76a8" sha256="090233a259b96c34cddbf823b9b4343f52673f91cc9b458694612d696e2a21ef" serial="ACLD004-00"/>
 	</game>
-	<game name="Turtles (World) (Aftermarket) (Pirate)" id="4137">
+	<game name="Turtles (World) (Aftermarket) (Pirate)" id="4137" cloneofid="4143">
 		<category>Games</category>
 		<description>Turtles (World) (Aftermarket) (Pirate)</description>
 		<rom name="Turtles (World) (Aftermarket) (Pirate).md" size="4194304" crc="07f4ce36" md5="e78a0e972af9482fc2ebba34b7700b6c" sha1="90aaa20fb6f0826cbd83c912dd28eb2d3578425d" sha256="f3a0b8705c53ea0d12253cb4b20b309dabeca1d649208550017a28e5e9c3e574" serial="00000000-00"/>
+	</game>
+	<game name="Turtles (World) (v1.0.1) (Aftermarket) (Pirate)" id="4143">
+		<category>Games</category>
+		<description>Turtles (World) (v1.0.1) (Aftermarket) (Pirate)</description>
+		<rom name="Turtles (World) (v1.0.1) (Aftermarket) (Pirate).md" size="4194304" crc="1a7c2a74" md5="768c26b5e745521895d70e75e84ee5f7" sha1="de29c6f08b9d210d16ffb3851801fcbd3c6404fd" sha256="e874aa426feee3b40330383a896306f2d4daeba5a545ce3b5d5758306ad3f7c2" serial="00000000-00"/>
 	</game>
 	<game name="Tutankham (World) (v1.0.1) (Aftermarket) (Pirate)" id="4023">
 		<category>Games</category>

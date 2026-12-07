@@ -4,7 +4,7 @@
 		<id>64</id>
 		<name>Nintendo - Nintendo 3DS (Decrypted)</name>
 		<description>Nintendo - Nintendo 3DS (Decrypted)</description>
-		<version>20261203-133359</version>
+		<version>20261207-014650</version>
 		<author>1988reload, aci68, ajax16384, ajshell1, Arctic Circle System, Aringon, b2071988, Bent, bikerspade, buckwheat, Bumpfi, C. V. Reynolds, Connie, coraz, Datman, DeadSkullzJr, Densetsu, EggmanPEI, einstein95, Fonix, Gefflon, Hiccup, InternalLoss, Jack, jimmsu, Just001Kim, kaos, Larsenv, MeguCocoa, MisterSheeple, Money_114, NESBrew12, nnssxx, NovaAurora, number, PPLToast, psykopat, rarenight, relax, Rifu, scorp256, SonGoku, Tauwasser, TBemme, togemet2, u53r123, Xenirina, xprism, xuom2, ZeroSkill, zg, Zora</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -4485,10 +4485,64 @@
 		<game_id>000400000015D400</game_id>
 		<rom name="Kung Fu Panda - Showdown of Legendary Legends (Europe) (En,Fr,De,Es,It).3ds" size="268435456" crc="892aab64" md5="71bf9b1da2bf1696a6fe6317c58b9660" sha1="b48697f4a534600aec42aa4e7f4104297faeaa68" sha256="098fedd26100ea2a149d33377f8a79168f1c4d3063331683a85e4f24a1fc2d19" status="verified" serial="CTR-P-BKFP"/>
 	</game>
-	<game name="Kung Fu Panda - Showdown of Legendary Legends (USA)" id="1413" cloneofid="1403">
-		<description>Kung Fu Panda - Showdown of Legendary Legends (USA)</description>
+	<game name="Kung Fu Panda - Showdown of Legendary Legends (USA) (En,Fr,Es)" id="1413" cloneofid="1403">
+		<description>Kung Fu Panda - Showdown of Legendary Legends (USA) (En,Fr,Es)</description>
 		<game_id>000400000015B300</game_id>
-		<rom name="Kung Fu Panda - Showdown of Legendary Legends (USA).3ds" size="268435456" crc="303ebe20" md5="56cd69de2eb8ded2ecf19418284e5da4" sha1="a546c6fc9c2712cd36933d6755a32f2db5ebc8c3" serial="CTR-P-BKFE"/>
+		<rom name="Kung Fu Panda - Showdown of Legendary Legends (USA) (En,Fr,Es).3ds" size="268435456" crc="303ebe20" md5="56cd69de2eb8ded2ecf19418284e5da4" sha1="a546c6fc9c2712cd36933d6755a32f2db5ebc8c3" serial="CTR-P-BKFE"/>
+	</game>
+	<game name="Kung Fu Panda - Showdown of Legendary Legends (USA) (Beta) (2015-03-24) (Cart 1)" id="z244" cloneofid="1403">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Kung Fu Panda - Showdown of Legendary Legends (USA) (Beta) (2015-03-24) (Cart 1)</description>
+		<rom name="Kung Fu Panda - Showdown of Legendary Legends (USA) (Beta) (2015-03-24) (Cart 1).3ds" size="536870912" crc="b21573a7" md5="7f58465ac288a384a5a6c5ae171eb1f9" sha1="a49ea6e28c4b6fbcb1bfd786fbb23661aad4ceee" sha256="cfd6c5a07a385298cee7334231105c42b9d6a5c3054d12390f8ffc9a16aadbd0" serial="CTR-P-BPME"/>
+	</game>
+	<game name="Kung Fu Panda - Showdown of Legendary Legends (USA) (Beta) (2015-03-24) (Cart 2)" id="z245" cloneofid="1403">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Kung Fu Panda - Showdown of Legendary Legends (USA) (Beta) (2015-03-24) (Cart 2)</description>
+		<rom name="Kung Fu Panda - Showdown of Legendary Legends (USA) (Beta) (2015-03-24) (Cart 2).3ds" size="536870912" crc="4d247bc2" md5="c0022e0116add9c7ca9db82134bdde21" sha1="135e4d23e9ffa4f0821d9b868c04f2295ba8ca52" sha256="94ef7b0a74be52f051e83c8f6c80e1a576633cf11d2af301261959b9fc7cfc2c" serial="CTR-P-BPME"/>
+	</game>
+	<game name="Kung Fu Panda - Showdown of Legendary Legends (Europe) (En,Fr,De,Es,It) (Beta) (2015-09-23) (Cart 1)" id="z246" cloneofid="1403">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Kung Fu Panda - Showdown of Legendary Legends (Europe) (En,Fr,De,Es,It) (Beta) (2015-09-23) (Cart 1)</description>
+		<rom name="Kung Fu Panda - Showdown of Legendary Legends (Europe) (En,Fr,De,Es,It) (Beta) (2015-09-23) (Cart 1).3ds" size="268435456" crc="b3985d74" md5="bd969f35229885c29f7601dfcb9310eb" sha1="4cf79ac4061e3d8a69cf641e9002cb0f9bc3ba80" sha256="bd4eb5b1fbdf2292876386d424347841f17016071a2b945959ea5228497547a0" serial="CTR-P-BKFP"/>
+	</game>
+	<game name="Kung Fu Panda - Showdown of Legendary Legends (Europe) (En,Fr,De,Es,It) (Beta) (2015-09-23) (Cart 2)" id="z247" cloneofid="1403">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Kung Fu Panda - Showdown of Legendary Legends (Europe) (En,Fr,De,Es,It) (Beta) (2015-09-23) (Cart 2)</description>
+		<rom name="Kung Fu Panda - Showdown of Legendary Legends (Europe) (En,Fr,De,Es,It) (Beta) (2015-09-23) (Cart 2).3ds" size="268435456" crc="b1bdbd37" md5="e4b98e1a91897d1f7ce08788546d59b3" sha1="1b3965b854f1d26ef381f68ebfb59b7145ef9d46" sha256="ae4b3e49e2d8174e8f2ccb205128a36eaf5cd027cb63deadf32ff17c5f0ecfd1" serial="CTR-P-BKFP"/>
+	</game>
+	<game name="Kung Fu Panda - Showdown of Legendary Legends (Europe) (En,Fr,De,Es,It) (Beta) (2015-10-06) (Cart 1)" id="z248" cloneofid="1403">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Kung Fu Panda - Showdown of Legendary Legends (Europe) (En,Fr,De,Es,It) (Beta) (2015-10-06) (Cart 1)</description>
+		<rom name="Kung Fu Panda - Showdown of Legendary Legends (Europe) (En,Fr,De,Es,It) (Beta) (2015-10-06) (Cart 1).3ds" size="268435456" crc="ef62d5bc" md5="7a65e565dad8b9371e724f2ee3cfaa36" sha1="04afedad437ec5574d575bbb780c25e21d5e1dbd" sha256="be4ae661cc1059be76be57a47e36092ab26a2f080c14a3865565421588216475" serial="CTR-P-BKFP"/>
+	</game>
+	<game name="Kung Fu Panda - Showdown of Legendary Legends (Europe) (En,Fr,De,Es,It) (Beta) (2015-10-06) (Cart 2)" id="z249" cloneofid="1403">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Kung Fu Panda - Showdown of Legendary Legends (Europe) (En,Fr,De,Es,It) (Beta) (2015-10-06) (Cart 2)</description>
+		<rom name="Kung Fu Panda - Showdown of Legendary Legends (Europe) (En,Fr,De,Es,It) (Beta) (2015-10-06) (Cart 2).3ds" size="268435456" crc="e3600295" md5="1a882056e021119c6306bed825e48921" sha1="829c4e89288c94c775088c608f9155f1c7dc7e66" sha256="235e76c3905daa61587c2ed78e7fcf40c1013f5246ce0f754bdf213356480fb4" serial="CTR-P-BKFP"/>
+	</game>
+	<game name="Kung Fu Panda - Showdown of Legendary Legends (Europe) (En,Fr,De,Es,It) (Beta) (2015-10-06) (Cart 3)" id="z250" cloneofid="1403">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Kung Fu Panda - Showdown of Legendary Legends (Europe) (En,Fr,De,Es,It) (Beta) (2015-10-06) (Cart 3)</description>
+		<rom name="Kung Fu Panda - Showdown of Legendary Legends (Europe) (En,Fr,De,Es,It) (Beta) (2015-10-06) (Cart 3).3ds" size="268435456" crc="8dfaefab" md5="3d517940e50ea73699aea10cefa111d2" sha1="85036d5a85a21d523c3abe18a68dc4f4c25e18a0" sha256="08d1bfe2374cfc3fa0bb32a00ae228fbe2426627616ae6c7962c35202b07f526" serial="CTR-P-BKFP"/>
+	</game>
+	<game name="Kung Fu Panda - Showdown of Legendary Legends (USA) (En,Fr,Es) (Beta) (2015-10-06) (Cart 1)" id="z251" cloneofid="1403">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Kung Fu Panda - Showdown of Legendary Legends (USA) (En,Fr,Es) (Beta) (2015-10-06) (Cart 1)</description>
+		<rom name="Kung Fu Panda - Showdown of Legendary Legends (USA) (En,Fr,Es) (Beta) (2015-10-06) (Cart 1).3ds" size="268435456" crc="40654a1e" md5="ded4aa0ecaac03f2b6e92ba20f7cb8bc" sha1="bd0d47e7d3595bc27d6e818e880159e6755fadab" sha256="a34ddbd62e017fade2d728e84bcc98320e04dfc70425dfd40e5bfb72af11eef0" serial="CTR-P-BKFE"/>
+	</game>
+	<game name="Kung Fu Panda - Showdown of Legendary Legends (USA) (En,Fr,Es) (Beta) (2015-10-06) (Cart 2)" id="z252" cloneofid="1403">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Kung Fu Panda - Showdown of Legendary Legends (USA) (En,Fr,Es) (Beta) (2015-10-06) (Cart 2)</description>
+		<rom name="Kung Fu Panda - Showdown of Legendary Legends (USA) (En,Fr,Es) (Beta) (2015-10-06) (Cart 2).3ds" size="268435456" crc="9b27b1b9" md5="197a9f056d5eaeff856e70c1a96618c8" sha1="c25b43be47cfdaff05ccc1677458e83f04e4e072" sha256="072ebc3e7033c67e00a742ccfc866fa25b79065cbd5547fe447c10d2b490fb94" serial="CTR-P-BKFE"/>
 	</game>
 	<game name="Kunio-kun Nekketsu Complete - Famicom-Hen (Japan)" id="1635">
 		<description>Kunio-kun Nekketsu Complete - Famicom-Hen (Japan)</description>
@@ -6189,6 +6243,7 @@
 		<rom name="MonHun Nikki - Poka Poka Ailu Mura DX (Japan).3ds" size="1073741824" crc="d6898797" md5="ac49405c814014aa44b495af1b12963e" sha1="39ff2c54a5c2884cd60a14b4e92b99759171ca29" serial="CTR-P-BARJ"/>
 	</game>
 	<game name="Monster 4x4 3D (Europe) (En,Fr,De,Es,It)" id="0279">
+		<category>Games</category>
 		<description>Monster 4x4 3D (Europe) (En,Fr,De,Es,It)</description>
 		<game_id>0004000000057000</game_id>
 		<rom name="Monster 4x4 3D (Europe) (En,Fr,De,Es,It).3ds" size="134217728" crc="2c005034" md5="60a55193ac9a22a521978a40496805fd" sha1="399081048f6f8b72f118f7628531e39347d271a8" sha256="4b93bcba32c6cdb77d36f1e729898ae714dac0c9d3067ea0168141e2b99200e2" status="verified" serial="CTR-P-AM4P"/>
@@ -6199,6 +6254,7 @@
 		<rom name="Monster 4x4 3D (USA) (En,Fr,Es).3ds" size="134217728" crc="c2b80d01" md5="9ffe56b708783333342145fa8efd9713" sha1="27f7f1598a04f5ba28e4d968ab073a070e9ea1c7" serial="CTR-P-AM4E"/>
 	</game>
 	<game name="Monster High - 13 Wishes (USA) (En,Fr,Es)" id="0479" cloneofid="0580">
+		<category>Games</category>
 		<description>Monster High - 13 Wishes (USA) (En,Fr,Es)</description>
 		<game_id>00040000000F0B00</game_id>
 		<rom name="Monster High - 13 Wishes (USA) (En,Fr,Es).3ds" size="268435456" crc="c1adc013" md5="b8efb9d73fa13b3ca3fd45dc697d45c6" sha1="aade4087834e837559e7b8da952419208b851e2b" serial="CTR-P-AEFE"/>
@@ -6670,6 +6726,7 @@
 		<rom name="NCIS 3D (USA) (En,Fr,Es).3ds" size="134217728" crc="3b8ccf8f" md5="583b70b20402f53574862114c5aaa855" sha1="322e88600de9af3f0c92ddb48a86392ab88a5cd7" serial="CTR-P-ANCE"/>
 	</game>
 	<game name="Need for Speed - The Run (Europe) (En,Fr,De,Es,It,Nl)" id="0117">
+		<category>Games</category>
 		<description>Need for Speed - The Run (Europe) (En,Fr,De,Es,It,Nl)</description>
 		<game_id>0004000000051500</game_id>
 		<rom name="Need for Speed - The Run (Europe) (En,Fr,De,Es,It,Nl).3ds" size="1073741824" crc="5d8f935a" md5="939ba6f08c4a5aeb65154ad3ba4936a6" sha1="fa6f812bed3d1e12d7e709e30a802b2588748bd5" sha256="941c130b6dfcd5a92ff321bc7da0d534d29d5934c5b507806300fec7ba4204ca" status="verified" serial="CTR-P-ANSP"/>
@@ -10801,6 +10858,7 @@
 		<rom name="Tongari Boushi to Mahou no Machi (Japan).3ds" size="268435456" crc="ea6dfbb5" md5="343ea3fceb37e6c690b0e2e815a40a7b" sha1="55dd4435cd694c8eec13f31a1157b41575d6e0fd" serial="CTR-P-AVCJ"/>
 	</game>
 	<game name="Top Model 3D (Europe) (En,Fr,De,Es,It,Nl)" id="1090">
+		<category>Games</category>
 		<description>Top Model 3D (Europe) (En,Fr,De,Es,It,Nl)</description>
 		<game_id>0004000000148200</game_id>
 		<rom name="Top Model 3D (Europe) (En,Fr,De,Es,It,Nl).3ds" size="134217728" crc="971c235d" md5="0675214aa85bdd604b2cfef4fd4c0ffb" sha1="4f394648b094ba492dbc9426ca7abf8782a11fd1" sha256="7a31e0f1eff1e7b0f44f19fd06685d80667973d735c0ac8685ae00c4b84d89be" status="verified" serial="CTR-P-BT2P"/>
@@ -11121,6 +11179,7 @@
 		<rom name="World Soccer Winning Eleven 2014 - Aoki Samurai no Chousen (Japan).3ds" size="1073741824" crc="8fc43121" md5="cff62197f8c00b1d0ad2b6b78695f393" sha1="46def07842d6fd8d40631299b6416848e7d24a28" serial="CTR-P-BSBJ"/>
 	</game>
 	<game name="WRC - FIA World Rally Championship (Europe) (En,Fr,De,Es,It)" id="1148">
+		<category>Games</category>
 		<description>WRC - FIA World Rally Championship (Europe) (En,Fr,De,Es,It)</description>
 		<game_id>0004000000149300</game_id>
 		<rom name="WRC - FIA World Rally Championship (Europe) (En,Fr,De,Es,It).3ds" size="268435456" crc="c68388f5" md5="5acf533f7cd62a340b435d696c50e969" sha1="7587ecfb07fa602b4c4ffc324eb4d3ececcff271" sha256="7a554143accb1618a0ea20c30ae063db84c5abc8cacd7d74193b6f57078fecac" status="verified" serial="CTR-P-BWRP"/>
