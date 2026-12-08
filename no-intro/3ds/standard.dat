@@ -4,7 +4,7 @@
 		<id>64</id>
 		<name>Nintendo - Nintendo 3DS (Decrypted)</name>
 		<description>Nintendo - Nintendo 3DS (Decrypted)</description>
-		<version>20261207-014650</version>
+		<version>20261207-153719</version>
 		<author>1988reload, aci68, ajax16384, ajshell1, Arctic Circle System, Aringon, b2071988, Bent, bikerspade, buckwheat, Bumpfi, C. V. Reynolds, Connie, coraz, Datman, DeadSkullzJr, Densetsu, EggmanPEI, einstein95, Fonix, Gefflon, Hiccup, InternalLoss, Jack, jimmsu, Just001Kim, kaos, Larsenv, MeguCocoa, MisterSheeple, Money_114, NESBrew12, nnssxx, NovaAurora, number, PPLToast, psykopat, rarenight, relax, Rifu, scorp256, SonGoku, Tauwasser, TBemme, togemet2, u53r123, Xenirina, xprism, xuom2, ZeroSkill, zg, Zora</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -165,7 +165,7 @@
 		<category>Games</category>
 		<description>Ace Combat - Assault Horizon Legacy (Europe) (En,Fr,De,Es,It)</description>
 		<game_id>000400000006CC00</game_id>
-		<rom name="Ace Combat - Assault Horizon Legacy (Europe) (En,Fr,De,Es,It).3ds" size="1073741824" crc="278770ae" md5="a59eaced050a96955be27c8d664aab63" sha1="ea7274aded41994f9746a1dd047106bac9f3c9fe" serial="CTR-P-AC3P"/>
+		<rom name="Ace Combat - Assault Horizon Legacy (Europe) (En,Fr,De,Es,It).3ds" size="1073741824" crc="278770ae" md5="a59eaced050a96955be27c8d664aab63" sha1="ea7274aded41994f9746a1dd047106bac9f3c9fe" sha256="2176456b5475997521f0a1fc02a852cd894bf5cc60687151d411b5d1f9c2930f" status="verified" serial="CTR-P-AC3P"/>
 	</game>
 	<game name="Ace Combat - Assault Horizon Legacy+ (Europe) (En,Fr,De,Es,It)" id="1187">
 		<description>Ace Combat - Assault Horizon Legacy+ (Europe) (En,Fr,De,Es,It)</description>
@@ -11154,6 +11154,7 @@
 		<rom name="Wipeout 3 (USA).3ds" size="536870912" crc="c0d6c23f" md5="f865c379aada4314c61f20dd2caf7237" sha1="99ec601db0cbb204b7b952d60b4b2abec9e7799e" serial="CTR-P-AW3E"/>
 	</game>
 	<game name="Word Wizard 3D (Europe) (En,Fr,De,Es,It,Nl)" id="0287">
+		<category>Games</category>
 		<description>Word Wizard 3D (Europe) (En,Fr,De,Es,It,Nl)</description>
 		<game_id>000400000006A900</game_id>
 		<rom name="Word Wizard 3D (Europe) (En,Fr,De,Es,It,Nl).3ds" size="134217728" crc="c0b66862" md5="5305467f16875a09fead8835438261d0" sha1="28022a61955d39220d67a0e111324d685ef2eb6e" sha256="78aab8b62f79b6b05dda89c9f29cf87e5e158654277a69df91e8847673554c2b" status="verified" serial="CTR-P-AWWP"/>

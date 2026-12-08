@@ -4,7 +4,7 @@
 		<id>28</id>
 		<name>Nintendo - Nintendo DS (Decrypted)</name>
 		<description>Nintendo - Nintendo DS (Decrypted)</description>
-		<version>20261207-014139</version>
+		<version>20261207-210240</version>
 		<author>1988reload, aci68, ajshell1, Arctic Circle System, Aringon, asapy, Baronluigi, Bent, buckwheat, C. V. Reynolds, chillerecke, Connie, coraz, darthcloud, Datman, DeadSkullzJr, Densetsu, DeriLoko3, diego-rbb, DirkDagger, einstein95, Flashfire42, Fonix, fuzzball, Gefflon, Hiccup, hydr0x, iAmGhost, Icyelut, InternalLoss, Jhon591, jimmsu, Just001Kim, kaos, kazumi213, Kirtai, leekindo, Lesserkuma, Liam, MaxG, MeguCocoa, michal99, MisterSheeple, Money_114, Mr.K, NGEfreak, nhlay, niemand, nnssxx, NovaAurora, number, NWPlayer123, omonim2007, Powerpuff, PPLToast, Prominos, Psychofox11, psykopat, rarenight, relax, RetroGamer, Rifu, root, scorp256, Sir VG, smesgr, SonGoku, Tauwasser, TBemme, Tescu, ToeKnee, togemet2, Tori, u53r123, ufocrossing, UnlockerPT, Vallaine01, Vigi, Whovian9369, Xenirina, xprism, xuom2, zg</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -2449,10 +2449,12 @@
 		<rom name="Bee Game, The (USA).nds" size="8388608" crc="9e1a76c6" md5="741d2e132bc633d41ef78dbb390887fc" sha1="61fc869b8cbc535818091f465b165cdbc326eb0f" serial="AEFE"/>
 	</game>
 	<game name="Bee Movie - Das Game (Germany)" id="1839" cloneofid="1830">
+		<category>Games</category>
 		<description>Bee Movie - Das Game (Germany)</description>
 		<rom name="Bee Movie - Das Game (Germany).nds" size="33554432" crc="8d881d67" md5="14ad7dba313132ef873cb77beb72b2ac" sha1="487426daca3842eab4db07fc27be2283d2ab6031" sha256="afbc8e7fa7d428d8aa7760a9599f87f849083eb45ad82f3bdbeefd4f37014a75" serial="YB4D"/>
 	</game>
 	<game name="Bee Movie - Le Jeu (France)" id="1853" cloneofid="1830">
+		<category>Games</category>
 		<description>Bee Movie - Le Jeu (France)</description>
 		<rom name="Bee Movie - Le Jeu (France).nds" size="33554432" crc="8205f743" md5="556587b9e84bbce29f0bc5bd2bfd6458" sha1="6575550dc570ad69cdd4a3e8b2c79c8a4ee4e8c8" sha256="049376f33038d79ce94549090e45e3781db58928791a72ce0eb3d7e11831855f" serial="YB4F"/>
 	</game>
@@ -2462,18 +2464,22 @@
 		<rom name="Bee Movie Game (Netherlands).nds" size="33554432" crc="902a5b9d" md5="b7ed24bfc0aacc8d9df77790a6167cc4" sha1="a9a39fc198b69582b9f2b5c8889f5ea7a6a00527" serial="YB4H"/>
 	</game>
 	<game name="Bee Movie Game (USA)" id="1793" cloneofid="1830">
+		<category>Games</category>
 		<description>Bee Movie Game (USA)</description>
 		<rom name="Bee Movie Game (USA).nds" size="33554432" crc="6afaa9ad" md5="8ae029b672ff683d27f4ec8839e2e699" sha1="4c7d6bf5d551ccf7e40eef245d863b6b31a40c48" serial="YB4E"/>
 	</game>
 	<game name="Bee Movie Game (Italy)" id="1822" cloneofid="1830">
+		<category>Games</category>
 		<description>Bee Movie Game (Italy)</description>
 		<rom name="Bee Movie Game (Italy).nds" size="33554432" crc="d07bae53" md5="8a0bd19b7275f292f53f8060afa81b01" sha1="d18a95d2d15e2e85794325924149ace9c46c91d0" serial="YB4I"/>
 	</game>
 	<game name="Bee Movie Game (Europe)" id="1830">
+		<category>Games</category>
 		<description>Bee Movie Game (Europe)</description>
-		<rom name="Bee Movie Game (Europe).nds" size="33554432" crc="52bda44b" md5="21ba3d950568394bb21cf892b2f529ce" sha1="d26b4d47da04c6cf83645cf0d6c95c3f848e0e12" status="verified" serial="YB4P"/>
+		<rom name="Bee Movie Game (Europe).nds" size="33554432" crc="52bda44b" md5="21ba3d950568394bb21cf892b2f529ce" sha1="d26b4d47da04c6cf83645cf0d6c95c3f848e0e12" sha256="1cdfd110b18276be083986ebb72340d5a4a1b8df21b59b7dbe0a296f181c600c" status="verified" serial="YB4P"/>
 	</game>
 	<game name="Bee Movie Game (Spain)" id="2084" cloneofid="1830">
+		<category>Games</category>
 		<description>Bee Movie Game (Spain)</description>
 		<rom name="Bee Movie Game (Spain).nds" size="33554432" crc="361d2cf2" md5="98bf2ba968b407da65d2d1c80b2e666f" sha1="b81a62241f352b625e235fc3f3f293bad57cc534" serial="YB4S"/>
 	</game>
@@ -11493,8 +11499,9 @@
 		<rom name="Houkago Shounen (Japan).nds" size="67108864" crc="33456535" md5="63dd7eb2a55496b7bad6b6f076403016" sha1="56e78a9664c8f644630b73d5e1f38fe8b1ddab45" serial="YHGJ"/>
 	</game>
 	<game name="House M.D. - The Official Game (Europe) (En,Fr,De)" id="5410">
+		<category>Games</category>
 		<description>House M.D. - The Official Game (Europe) (En,Fr,De)</description>
-		<rom name="House M.D. - The Official Game (Europe) (En,Fr,De).nds" size="67108864" crc="f1704ca6" md5="3267bf251cef974197ffdf624aeec8fc" sha1="68abce46cd5b77a3b1bcf53d993ca59c03c87bec" sha256="258e8a6f77cd45a00e05fd821d0cd8e569c3ac31053b6ea2f9bfd9b5d1353950" serial="BMHP"/>
+		<rom name="House M.D. - The Official Game (Europe) (En,Fr,De).nds" size="67108864" crc="f1704ca6" md5="3267bf251cef974197ffdf624aeec8fc" sha1="68abce46cd5b77a3b1bcf53d993ca59c03c87bec" sha256="258e8a6f77cd45a00e05fd821d0cd8e569c3ac31053b6ea2f9bfd9b5d1353950" status="verified" serial="BMHP"/>
 	</game>
 	<game name="How to Pass Your Driving Test (Europe)" id="2964">
 		<description>How to Pass Your Driving Test (Europe)</description>
@@ -20168,8 +20175,9 @@
 		<rom name="Night at the Museum - Battle of the Smithsonian - The Video Game (USA).nds" size="67108864" crc="9647ac79" md5="dd4aebb2345f4c632e3081dc1f5839c2" sha1="437e477624b7f2fd6f23e22b7101c35ecc08e149" serial="BNME"/>
 	</game>
 	<game name="Night at the Museum 2 - The Video Game (Europe) (En,Fr,De)" id="3811">
+		<category>Games</category>
 		<description>Night at the Museum 2 - The Video Game (Europe) (En,Fr,De)</description>
-		<rom name="Night at the Museum 2 - The Video Game (Europe) (En,Fr,De).nds" size="67108864" crc="eb4b7b1f" md5="2ed2e632f5544df3f7b22daa981f8fad" sha1="c15e02a4fb3988ad49a206044f7f784580390d01" serial="BNMX"/>
+		<rom name="Night at the Museum 2 - The Video Game (Europe) (En,Fr,De).nds" size="67108864" crc="eb4b7b1f" md5="2ed2e632f5544df3f7b22daa981f8fad" sha1="c15e02a4fb3988ad49a206044f7f784580390d01" sha256="1bfa19be6a551f45eeb83c62f06d1a38557f42c3c0d17e1e1b0d2ed3f289ebfd" serial="BNMX"/>
 	</game>
 	<game name="Nihon Curling Kyoukai Kounin - Minna no DS Curling (Japan)" id="0698" cloneofid="3712">
 		<description>Nihon Curling Kyoukai Kounin - Minna no DS Curling (Japan)</description>
@@ -23966,7 +23974,7 @@
 	<game name="Puzzler World (Europe) (Rev 1)" id="6563">
 		<category>Games</category>
 		<description>Puzzler World (Europe) (Rev 1)</description>
-		<rom name="Puzzler World (Europe) (Rev 1).nds" size="8388608" crc="f90e8c2f" md5="97a47d8b164adc21e8112ba7414bed54" sha1="813edb729eb5ac37672728e54364dfe4318376ee" serial="BPVP"/>
+		<rom name="Puzzler World (Europe) (Rev 1).nds" size="8388608" crc="f90e8c2f" md5="97a47d8b164adc21e8112ba7414bed54" sha1="813edb729eb5ac37672728e54364dfe4318376ee" sha256="1236381aa9cb46fcfdca00a2aa27636f500e329fdadc32c5d8a89b7cea918ea5" serial="BPVP"/>
 	</game>
 	<game name="Puzzler World 2 (USA)" id="5811" cloneofid="5317">
 		<description>Puzzler World 2 (USA)</description>
@@ -25389,10 +25397,12 @@
 		<rom name="Secret Story - Le Jeu Officiel de l'Emission (France).nds" size="8388608" crc="94001371" md5="d6676df133a876e25bc6fc4ca091ae98" sha1="407ad30494cecec5ffcbd8d51381e11905d9ea91" sha256="768d30bb1e6c72b7c2bd5459710e84242873af4fb56eee835badf14ee785ea32" serial="BS9F"/>
 	</game>
 	<game name="Secrets of the Titanic 1912-2012 (Europe) (En,Fr)" id="6060" cloneofid="z381">
+		<category>Games</category>
 		<description>Secrets of the Titanic 1912-2012 (Europe) (En,Fr)</description>
-		<rom name="Secrets of the Titanic 1912-2012 (Europe) (En,Fr).nds" size="33554432" crc="67fee00e" md5="a854a5363c091a96ee993021dfa4603b" sha1="ccbd55ae5916b89c4ad30da7c5ca60761c1debb8" serial="TBBX"/>
+		<rom name="Secrets of the Titanic 1912-2012 (Europe) (En,Fr).nds" size="33554432" crc="67fee00e" md5="a854a5363c091a96ee993021dfa4603b" sha1="ccbd55ae5916b89c4ad30da7c5ca60761c1debb8" sha256="988c001c2fde31c4525c9fbdd1e27c8044c7a11f944950e8f7674669f5ca54b7" serial="TBBX"/>
 	</game>
 	<game name="Secrets of the Titanic 1912-2012 (Europe) (En,Fr) (Rev 1)" id="z381">
+		<category>Games</category>
 		<description>Secrets of the Titanic 1912-2012 (Europe) (En,Fr) (Rev 1)</description>
 		<rom name="Secrets of the Titanic 1912-2012 (Europe) (En,Fr) (Rev 1).nds" size="33554432" crc="b5474fb6" md5="fe17f31f47e9ebfbdc3a01b07087cba0" sha1="d65152f5316f993dceb9b6b879f6e84ba512e338" sha256="e99cef32ce098731bc7f5f73218ed5acbcdc956ac79e02c1246afa60142ad4f6" serial="TBBX"/>
 	</game>
@@ -30063,6 +30073,7 @@
 		<rom name="Transformers - Decepticons (Spain) (Rev 1).nds" size="67108864" crc="99c4eb29" md5="ea2081c53d667355cb801d333770bc79" sha1="511becb964416668bdc4718d8ed91a4bbf184ffa" serial="AFYS"/>
 	</game>
 	<game name="Transformers - Kampf um Cybertron - Autobots (Germany)" id="5151" cloneofid="5224">
+		<category>Games</category>
 		<description>Transformers - Kampf um Cybertron - Autobots (Germany)</description>
 		<rom name="Transformers - Kampf um Cybertron - Autobots (Germany).nds" size="67108864" crc="0ac8b29e" md5="3130f2286ea4d2976a2c7b509b3ba2bb" sha1="bfc66ca31c46ce45241f7273e76db79869f8fc3a" serial="BAOD"/>
 	</game>
@@ -30107,12 +30118,14 @@
 		<rom name="Transformers - War for Cybertron - Autobots (USA) (En,Fr).nds" size="67108864" crc="db2787df" md5="67f41e4fb2ba1a4cbc0bcb449dac5cf1" sha1="3024560d07cd51280782f25313234d7153a09a7e" sha256="1eb24d969099120fe3f4762e0c09abd5d801489b3f20ec678375614fded0b695" serial="BAOE"/>
 	</game>
 	<game name="Transformers - War for Cybertron - Autobots (Europe) (Es,It)" id="5112" cloneofid="5224">
+		<category>Games</category>
 		<description>Transformers - War for Cybertron - Autobots (Europe) (Es,It)</description>
 		<rom name="Transformers - War for Cybertron - Autobots (Europe) (Es,It).nds" size="67108864" crc="d05fef5a" md5="6064f8c254c0196cd9e5b8cd25b60562" sha1="2b59ec437e3efe1dbbf21192b6025b11bf5b395c" serial="BAOX"/>
 	</game>
 	<game name="Transformers - War for Cybertron - Autobots (Europe) (En,Fr)" id="5224">
+		<category>Games</category>
 		<description>Transformers - War for Cybertron - Autobots (Europe) (En,Fr)</description>
-		<rom name="Transformers - War for Cybertron - Autobots (Europe) (En,Fr).nds" size="67108864" crc="493eff97" md5="aea1e0652b1021770da32a4ad3228168" sha1="533be5bdda459f534b2011ed2a8cbfc5cf1e8b94" serial="BAOP"/>
+		<rom name="Transformers - War for Cybertron - Autobots (Europe) (En,Fr).nds" size="67108864" crc="493eff97" md5="aea1e0652b1021770da32a4ad3228168" sha1="533be5bdda459f534b2011ed2a8cbfc5cf1e8b94" sha256="49ce25784efb638a15f0839b66163824155a0f43f9d459ded293cc38e644d3aa" serial="BAOP"/>
 	</game>
 	<game name="Transformers - War for Cybertron - Decepticons (USA) (En,Fr)" id="5020" cloneofid="5025">
 		<description>Transformers - War for Cybertron - Decepticons (USA) (En,Fr)</description>
@@ -32382,7 +32395,7 @@
 	<game name="Zhu Zhu Pets (Europe)" id="5156" cloneofid="5786">
 		<category>Games</category>
 		<description>Zhu Zhu Pets (Europe)</description>
-		<rom name="Zhu Zhu Pets (Europe).nds" size="8388608" crc="82e2c308" md5="8c55d3b2659e68ab75df6abc697c3778" sha1="f8e71c8ce26d7f88d04450bbb5968bf5fb499cde" serial="BZZP"/>
+		<rom name="Zhu Zhu Pets (Europe).nds" size="8388608" crc="82e2c308" md5="8c55d3b2659e68ab75df6abc697c3778" sha1="f8e71c8ce26d7f88d04450bbb5968bf5fb499cde" sha256="6043b4e478d4cdfd445f8bbf869d956bd64657c5587b9fbd04d0587913b696d5" serial="BZZP"/>
 	</game>
 	<game name="Zhu Zhu Pets (Europe) (En,Fr,De,Es,It) (Rev 1)" id="5786">
 		<category>Games</category>

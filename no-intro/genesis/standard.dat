@@ -4,7 +4,7 @@
 		<id>32</id>
 		<name>Sega - Mega Drive - Genesis</name>
 		<description>Sega - Mega Drive - Genesis</description>
-		<version>20261206-191803</version>
+		<version>20261208-044618</version>
 		<author>1988reload, Arctic Circle System, Aringon, baldjared, BigFred, bikerspade, BitLooter, BlueMoon, buckwheat, C. V. Reynolds, coraz, dead_screem, DeadSkullzJr, Densetsu, DeriLoko3, EggmanPEI, einstein95, ElBarto, Flashfire42, Gefflon, gigadeath, Goratrix, Hiccup, Jack, Madeline, MeguCocoa, Money_114, niemand, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, Prominos, Psychofox11, psykopat, rarenight, relax, RetroUprising, Rifu, root, sCZther, ShiroeNL, smesgr, SonGoku, Special T, sunbeam, Tauwasser, TeamEurope, Vigi, xNo, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -1516,35 +1516,40 @@
 		<description>Ballz 3D - The Battle of the Ballz (USA, Europe)</description>
 		<rom name="Ballz 3D - The Battle of the Ballz (USA, Europe).md" size="2097152" crc="b362b705" md5="339a8c9a96fcdedb2922b04bcc34f0d2" sha1="4825cb9245a701cc59900c57a7a5fa70edc160f0" sha256="7a303995125b6c301bce4f9b8ffbce3afb2548537e65559e8f667b93483770a6" status="verified" serial="T-119126-00"/>
 	</game>
-	<game name="Bank Panic (World) (PAL) (Aftermarket) (Pirate)" id="4025" cloneofid="4142">
+	<game name="Bank Panic (World) (PAL) (Aftermarket) (Pirate)" id="4025" cloneofid="4148">
 		<category>Games</category>
 		<description>Bank Panic (World) (PAL) (Aftermarket) (Pirate)</description>
 		<rom name="Bank Panic (World) (PAL) (Aftermarket) (Pirate).md" size="1116736" crc="e32926bf" md5="f7421d5e401d3d43eaf6c5c19799ccf4" sha1="29a8563475a6893afa0aaf0efabba394d531d8d9" sha256="980e9e32074dc4b56cb3e7c08a669107f0d5a8155569696f3566e2f408dadb41" serial="00000000-00"/>
 	</game>
-	<game name="Bank Panic (World) (NTSC) (Aftermarket) (Pirate)" id="4026" cloneofid="4142">
+	<game name="Bank Panic (World) (NTSC) (Aftermarket) (Pirate)" id="4026" cloneofid="4148">
 		<category>Games</category>
 		<description>Bank Panic (World) (NTSC) (Aftermarket) (Pirate)</description>
 		<rom name="Bank Panic (World) (NTSC) (Aftermarket) (Pirate).md" size="1116736" crc="fa4da134" md5="53e544303b16a8b3bc5d82a713080596" sha1="98cd15f46d9a5ab8367bdbcb110269afa774020f" sha256="bb1b3729ee151393e8f0858ca7f5f0f7a23c2812d57715bebacd9374c366f856" serial="00000000-00"/>
 	</game>
-	<game name="Bank Panic (World) (v1.1) (PAL) (Aftermarket) (Pirate)" id="4139" cloneofid="4142">
+	<game name="Bank Panic (World) (v1.1) (PAL) (Aftermarket) (Pirate)" id="4139" cloneofid="4148">
 		<category>Games</category>
 		<description>Bank Panic (World) (v1.1) (PAL) (Aftermarket) (Pirate)</description>
 		<rom name="Bank Panic (World) (v1.1) (PAL) (Aftermarket) (Pirate).md" size="1119168" crc="4e2064c7" md5="912e99e1e3850839b121edbd910fe7b2" sha1="ddf3d12a32de6f7c5662a7e76965910a474c4b5c" sha256="dfbecf4d99f20f17b103b44c5abda6030dff6bd3f73b7c82ed5f6c86560be6d8" serial="00000000-00"/>
 	</game>
-	<game name="Bank Panic (World) (v1.1) (NTSC) (Aftermarket) (Unl)" id="4140" cloneofid="4142">
+	<game name="Bank Panic (World) (v1.1) (NTSC) (Aftermarket) (Unl)" id="4140" cloneofid="4148">
 		<category>Games</category>
 		<description>Bank Panic (World) (v1.1) (NTSC) (Aftermarket) (Unl)</description>
 		<rom name="Bank Panic (World) (v1.1) (NTSC) (Aftermarket) (Unl).md" size="1119168" crc="87741ce4" md5="a63446d8e36a98192ec07b27eabbe480" sha1="10795670cff5dfe77dd79956bd97584fc8e760da" sha256="de9149bd01d8704ead7d5c2176471717db0cfb5ae2f2e6b65e3c439c8303f9f0" serial="00000000-00"/>
 	</game>
-	<game name="Bank Panic (World) (v1.2) (Aftermarket) (Pirate)" id="4141" cloneofid="4142">
+	<game name="Bank Panic (World) (v1.2) (Aftermarket) (Pirate)" id="4141" cloneofid="4148">
 		<category>Games</category>
 		<description>Bank Panic (World) (v1.2) (Aftermarket) (Pirate)</description>
 		<rom name="Bank Panic (World) (v1.2) (Aftermarket) (Pirate).md" size="1609408" crc="fbbbf164" md5="35a1800c8690089811815a31360752f0" sha1="40166004c6d2c363e14adc73ee33e31979dab7ea" sha256="772a639bca453abbad82a59ae8378873323e9e6149272b77d57575583279f7e4" serial="00000000-00"/>
 	</game>
-	<game name="Bank Panic (World) (v1.3) (Aftermarket) (Pirate)" id="4142">
+	<game name="Bank Panic (World) (v1.3) (Earlier) (Aftermarket) (Pirate)" id="4142" cloneofid="4148">
 		<category>Games</category>
-		<description>Bank Panic (World) (v1.3) (Aftermarket) (Pirate)</description>
-		<rom name="Bank Panic (World) (v1.3) (Aftermarket) (Pirate).md" size="1609920" crc="a9ecdf6a" md5="29216b2d12c0ce9e427a89fa1fddf01f" sha1="423d1ae96c09120a030754add691d917034095a3" sha256="bac6958e3958cfeb16388745a8efac360aea0228dcf839feca9c3d55dd6e1ab1" serial="00000000-00"/>
+		<description>Bank Panic (World) (v1.3) (Earlier) (Aftermarket) (Pirate)</description>
+		<rom name="Bank Panic (World) (v1.3) (Earlier) (Aftermarket) (Pirate).md" size="1609920" crc="a9ecdf6a" md5="29216b2d12c0ce9e427a89fa1fddf01f" sha1="423d1ae96c09120a030754add691d917034095a3" sha256="bac6958e3958cfeb16388745a8efac360aea0228dcf839feca9c3d55dd6e1ab1" serial="00000000-00"/>
+	</game>
+	<game name="Bank Panic (World) (v1.3) (Later) (Aftermarket) (Pirate)" id="4148">
+		<category>Games</category>
+		<description>Bank Panic (World) (v1.3) (Later) (Aftermarket) (Pirate)</description>
+		<rom name="Bank Panic (World) (v1.3) (Later) (Aftermarket) (Pirate).md" size="1609920" crc="84331b9c" md5="125ddf35cbbab2bd92550b45a4be0058" sha1="946b7683766db7acf57bde2fa3c64379f6f12130" sha256="b40649abd149c0dfc0c560aa19bddf424fe5e2e285267d7700a12fa9d451a5c4" serial="00000000-00"/>
 	</game>
 	<game name="Bao Long Tu - Violent Dragon Rabbit (World) (Proto) (Aftermarket) (Unl)" id="3193">
 		<category>Games</category>
@@ -2179,25 +2184,35 @@
 		<description>Black Jewel Reborn (World) (Demo 4) (Aftermarket) (Unl)</description>
 		<rom name="Black Jewel Reborn (World) (Demo 4) (Aftermarket) (Unl).md" size="3932160" crc="5b901963" md5="d6483109a30688fa82f3fc9b3a0dc3ea" sha1="53fa63f046adf785c4e5ed1a01df4101b4bfbdc1" sha256="12518c7b1713f6fd3194d7be16a4fa43948f21aa409aebb92f117db46234ef51" serial="00000000-00"/>
 	</game>
-	<game name="Black Tiger MD (World) (v1.9.7) (Aftermarket) (Pirate)" id="3881" cloneofid="4086">
+	<game name="Black Tiger MD (World) (v1.9.7) (Aftermarket) (Pirate)" id="3881" cloneofid="4152">
 		<category>Games</category>
 		<description>Black Tiger MD (World) (v1.9.7) (Aftermarket) (Pirate)</description>
 		<rom name="Black Tiger MD (World) (v1.9.7) (Aftermarket) (Pirate).md" size="4194304" crc="ca39cdfd" md5="33d1aad1421b1e7f7bb4626fe0023578" sha1="03d022c5430f43e0ff89eddd5df93aecc8c7ae1a" sha256="dcd5ea2ff9818927870bd22e553aa752783c729524df52e850f9115f45a34634" serial="00000000-00"/>
 	</game>
-	<game name="Black Tiger MD (World) (v1.9.8) (Aftermarket) (Pirate)" id="3931" cloneofid="4086">
+	<game name="Black Tiger MD (World) (v1.9.8) (Aftermarket) (Pirate)" id="3931" cloneofid="4152">
 		<category>Games</category>
 		<description>Black Tiger MD (World) (v1.9.8) (Aftermarket) (Pirate)</description>
 		<rom name="Black Tiger MD (World) (v1.9.8) (Aftermarket) (Pirate).md" size="4194304" crc="bb873771" md5="34422d20f15b55f4a843361a6bd2c0cb" sha1="3ae9795b6b50f843a73827953f18b41ba155b80e" sha256="b52adfce42978cd1bf0b60e2f2ff85ca10cc9b77d5a22248045980caefcdc949" serial="00000000-00"/>
 	</game>
-	<game name="Black Tiger MD (World) (v2.0) (Aftermarket) (Pirate)" id="4058" cloneofid="4086">
+	<game name="Black Tiger MD (World) (v2.0) (Aftermarket) (Pirate)" id="4058" cloneofid="4152">
 		<category>Games</category>
 		<description>Black Tiger MD (World) (v2.0) (Aftermarket) (Pirate)</description>
 		<rom name="Black Tiger MD (World) (v2.0) (Aftermarket) (Pirate).md" size="4194304" crc="711f73b7" md5="fb286a643468bd63332b65387be047a9" sha1="f3f00073ea2d4b12c50015c98f56a2565e135dc0" sha256="ac55c048744b78a0d26ed0ab871ac1af820f379c49930f9eaf01d14e2439c897" serial="00000000-00"/>
 	</game>
-	<game name="Black Tiger MD (World) (v2.0.1) (Aftermarket) (Pirate)" id="4086">
+	<game name="Black Tiger MD (World) (v2.0.1) (Aftermarket) (Pirate)" id="4086" cloneofid="4152">
 		<category>Games</category>
 		<description>Black Tiger MD (World) (v2.0.1) (Aftermarket) (Pirate)</description>
 		<rom name="Black Tiger MD (World) (v2.0.1) (Aftermarket) (Pirate).md" size="4194304" crc="4268185b" md5="5f8c36e75b398f8ddcaf43ed1a018532" sha1="a6f3158be13bdc2e9c77a2501fccc948e722cf47" sha256="c4e7027bfb719831390eb6646d5214a7aae128df6cb8f21c2e1c2c131fedbd38" serial="00000000-00"/>
+	</game>
+	<game name="Black Tiger MD (World) (v2.1) (Aftermarket) (Pirate)" id="4145" cloneofid="4152">
+		<category>Games</category>
+		<description>Black Tiger MD (World) (v2.1) (Aftermarket) (Pirate)</description>
+		<rom name="Black Tiger MD (World) (v2.1) (Aftermarket) (Pirate).md" size="4194304" crc="689879a0" md5="aaea87e0c3241ad24cebae0744e04788" sha1="2bf8046348976502792ea4a1dda5ef0daca106af" sha256="e6ab1ff9ed06c575c38b6a1ab96a70b7860e22fcb053c52c5dbca3e76a4c7c72" serial="00000000-00"/>
+	</game>
+	<game name="Black Tiger MD (World) (v2.2) (Aftermarket) (Pirate)" id="4152">
+		<category>Games</category>
+		<description>Black Tiger MD (World) (v2.2) (Aftermarket) (Pirate)</description>
+		<rom name="Black Tiger MD (World) (v2.2) (Aftermarket) (Pirate).md" size="4194304" crc="3b65425c" md5="d9ed4c505787db602e1873c76b2e864a" sha1="a8d25c3da57f895f3da97bcd39ebb36772ccb302" sha256="f136bc8e8b930f78128024842de0a02dce2286abf94845c84ee8f972770a956f" serial="00000000-00"/>
 	</game>
 	<game name="Blades of Vengeance (USA, Europe)" id="0199">
 		<category>Games</category>
@@ -2372,40 +2387,50 @@
 		<description>Bone Marrow Rebirth (World) (En,Ru) (Demo) (Aftermarket) (Unl)</description>
 		<rom name="Bone Marrow Rebirth (World) (En,Ru) (Demo) (Aftermarket) (Unl).md" size="1966080" crc="6428449c" md5="f89860750991149d4d9151d04fb75e3a" sha1="1e6a2e526814282eb58b2221570fa3d378fb6d79" sha256="e0db0acb80ff08feb88b50d7968dd998d8c4e32658a88835347906537708d01f" serial="00000000-00"/>
 	</game>
-	<game name="Bonk's Adventure (World) (v1.1) (Aftermarket) (Pirate)" id="3959" cloneofid="4085">
+	<game name="Bonk's Adventure (World) (v1.1) (Aftermarket) (Pirate)" id="3959" cloneofid="4151">
 		<category>Games</category>
 		<description>Bonk's Adventure (World) (v1.1) (Aftermarket) (Pirate)</description>
 		<rom name="Bonk's Adventure (World) (v1.1) (Aftermarket) (Pirate).md" size="4194304" crc="1c11d32b" md5="cf549018e421951c8d075902d22df055" sha1="a05fd0ea1f383d7dff4df252d3ddfc4bba32b72f" sha256="adac605f547639acc940da56b1bd51ff6b05fb8ccf67181c1fc544d4ad786a55" serial="TARABONK-00"/>
 	</game>
-	<game name="Bonk's Adventure (World) (Aftermarket) (Pirate)" id="3960" cloneofid="4085">
+	<game name="Bonk's Adventure (World) (Aftermarket) (Pirate)" id="3960" cloneofid="4151">
 		<category>Games</category>
 		<description>Bonk's Adventure (World) (Aftermarket) (Pirate)</description>
 		<rom name="Bonk's Adventure (World) (Aftermarket) (Pirate).md" size="4194304" crc="013de422" md5="661f0353cb3ff4d9b670d504092af150" sha1="3453e00c33b6aade4154ce1d992014ad3d3c3200" sha256="1b07d333baa7045ce94ebe5235a19539b0be7f38e468fc8d2622b4c023b19482" serial="TARABONK-00"/>
 	</game>
-	<game name="Bonk's Adventure (World) (v1.2) (Aftermarket) (Pirate)" id="4001" cloneofid="4085">
+	<game name="Bonk's Adventure (World) (v1.2) (Aftermarket) (Pirate)" id="4001" cloneofid="4151">
 		<category>Games</category>
 		<description>Bonk's Adventure (World) (v1.2) (Aftermarket) (Pirate)</description>
 		<rom name="Bonk's Adventure (World) (v1.2) (Aftermarket) (Pirate).md" size="4194304" crc="bd390709" md5="4b09d898cc6032438d0602e84e8deb55" sha1="c67b71231cedcbc9da2900d6a6397bf4917cddec" sha256="e483d4112b7b51e4c8fd449bf5e56922fc3f17625e1ca494130c483ee39ed5cd" serial="TARABONK-00"/>
 	</game>
-	<game name="Bonk's Adventure (World) (v1.3) (Aftermarket) (Pirate)" id="4032" cloneofid="4085">
+	<game name="Bonk's Adventure (World) (v1.3) (Aftermarket) (Pirate)" id="4032" cloneofid="4151">
 		<category>Games</category>
 		<description>Bonk's Adventure (World) (v1.3) (Aftermarket) (Pirate)</description>
 		<rom name="Bonk's Adventure (World) (v1.3) (Aftermarket) (Pirate).md" size="4194304" crc="c2c462f0" md5="4b7df44085a88b48dff727093ce83c5a" sha1="430e363edfdfcb5b8d9d5163c99efcdf6e12e730" sha256="de70befc47d8bde1dd335d860fa3965eaf7d2426dc50c459d7720226922fba49" serial="TARABONK-00"/>
 	</game>
-	<game name="Bonk's Adventure (World) (v1.4) (Aftermarket) (Pirate)" id="4085">
+	<game name="Bonk's Adventure (World) (v1.4) (Aftermarket) (Pirate)" id="4085" cloneofid="4151">
 		<category>Games</category>
 		<description>Bonk's Adventure (World) (v1.4) (Aftermarket) (Pirate)</description>
 		<rom name="Bonk's Adventure (World) (v1.4) (Aftermarket) (Pirate).md" size="4194304" crc="a082fbb0" md5="acffe970da0524163fecb73e1b716a39" sha1="e36024face9484b1a485b2b94839eaa0d34a1313" sha256="c116d98fa056967c60c0dbb689fb5e72dbc79be239c15544c1ff49ce36ef7d25" serial="TARABONK-00"/>
 	</game>
-	<game name="Bonk's Revenge (World) (Aftermarket) (Pirate)" id="4130" cloneofid="4135">
+	<game name="Bonk's Adventure (World) (v1.5) (Aftermarket) (Pirate)" id="4151">
+		<category>Games</category>
+		<description>Bonk's Adventure (World) (v1.5) (Aftermarket) (Pirate)</description>
+		<rom name="Bonk's Adventure (World) (v1.5) (Aftermarket) (Pirate).md" size="3801088" crc="b7e0d790" md5="7f84c82e4b8c6b44c469920121f2a069" sha1="a21e0f0ef541ab5e9b757e492a81d8854cc6532b" sha256="2ee24abd3c283e4415466e135646a6a689ff1cd9d93a2388210c5b7e2deba371" serial="TARABONK-00"/>
+	</game>
+	<game name="Bonk's Revenge (World) (Aftermarket) (Pirate)" id="4130" cloneofid="4150">
 		<category>Games</category>
 		<description>Bonk's Revenge (World) (Aftermarket) (Pirate)</description>
 		<rom name="Bonk's Revenge (World) (Aftermarket) (Pirate).md" size="4187136" crc="f34c9262" md5="48dac11605f30893cf3496c6668837db" sha1="4bc2b0315afcceeafa677171881b69d25ca8933f" sha256="ee28872fb5c852099d2ed3d0ad73f93d81ef8099bc93c88e2937e34b6fed8c03" serial="TARABNK2-00"/>
 	</game>
-	<game name="Bonk's Revenge (World) (v1.1) (Aftermarket) (Pirate)" id="4135">
+	<game name="Bonk's Revenge (World) (v1.1) (Aftermarket) (Pirate)" id="4135" cloneofid="4150">
 		<category>Games</category>
 		<description>Bonk's Revenge (World) (v1.1) (Aftermarket) (Pirate)</description>
 		<rom name="Bonk's Revenge (World) (v1.1) (Aftermarket) (Pirate).md" size="4186112" crc="22ce04b6" md5="184952ef4dde2f70c9582ee5420e887e" sha1="11c2ebf75e2071991b79073b89cdf761d179e7d9" sha256="e3ebbd4c4e9f5de4637a19fe497052ee0565de1bb4dea56f6b4a849e8f25d89d" serial="TARABNK2-00"/>
+	</game>
+	<game name="Bonk's Revenge (World) (v1.2) (Aftermarket) (Pirate)" id="4150">
+		<category>Games</category>
+		<description>Bonk's Revenge (World) (v1.2) (Aftermarket) (Pirate)</description>
+		<rom name="Bonk's Revenge (World) (v1.2) (Aftermarket) (Pirate).md" size="4112896" crc="2444a5eb" md5="41f268f84e2589461f8f45eb7ae0a78d" sha1="868b4274a2fb61b0b36989786ae6d2d776b70df2" sha256="35d66dd59d9b42f455e1aa49b5aaad0fb1707642fbaefa1647cf123874d59eb4" serial="TARABNK2-00"/>
 	</game>
 	<game name="Bonkers (USA, Europe)" id="0211">
 		<category>Games</category>
@@ -3202,6 +3227,11 @@
 		<category>Games</category>
 		<description>Chip 'n Dale - Rescue Rangers 2 (Russia) (Aftermarket) (Unl)</description>
 		<rom name="Chip 'n Dale - Rescue Rangers 2 (Russia) (Aftermarket) (Unl).md" size="1048576" crc="4b97c744" md5="7aed4042d5498eaecc0eed94a74e133c" sha1="a8f79bb8a7ac1d10beaf8df60be4b94fb242bd3a" sha256="0d1f92ad034aba87d887c0f95b4a917945be2fe7d46e2e4146f9fce3019575a5" serial="00000000-00"/>
+	</game>
+	<game name="Chip 'n Dale - Rescue Rangers 2 (World) (Aftermarket) (Pirate)" id="4153">
+		<category>Games</category>
+		<description>Chip 'n Dale - Rescue Rangers 2 (World) (Aftermarket) (Pirate)</description>
+		<rom name="Chip 'n Dale - Rescue Rangers 2 (World) (Aftermarket) (Pirate).md" size="1179648" crc="5c00184a" md5="a0bb1b0bfa42b21450a801094436c244" sha1="3de24d988272805728e471c73a4bbaccb9da8229" sha256="6602347b8649b2bdfb8faa4114d2e6d07bbaa8662e80cb2e71ae780dde053216" serial="CD2-MD01-00"/>
 	</game>
 	<game name="Chou Kyuukai Miracle Nine (Japan)" id="0278">
 		<category>Games</category>
@@ -6153,20 +6183,25 @@
 		<description>Flashback - The Quest for Identity (USA) (En,Fr)</description>
 		<rom name="Flashback - The Quest for Identity (USA) (En,Fr).md" size="2097152" crc="9fefb1ab" md5="385e4e66174a76fd4a05639f24b54562" sha1="1a44eb9606088692b8559852e8f7b7c1a1472b6e" sha256="2fe54a4d562b6b8d469faddbc775cb7de88a2ec9c30b7143a491fba5aa5fe8b5" status="verified" serial="T-79066"/>
 	</game>
-	<game name="Flashgal (World) (v1.2) (Aftermarket) (Pirate)" id="4107">
+	<game name="Flashgal (World) (v1.2) (Aftermarket) (Pirate)" id="4107" cloneofid="4146">
 		<category>Games</category>
 		<description>Flashgal (World) (v1.2) (Aftermarket) (Pirate)</description>
 		<rom name="Flashgal (World) (v1.2) (Aftermarket) (Pirate).md" size="2097152" crc="4419d008" md5="a79af8a6bb27c8095f66aca7035d22e1" sha1="ad0d84bad2ceefda8a8868e534fe4bbe09854071" sha256="3d7879ebef684f7b336d6e5798ab3082607cde397f1d00a09268421043add087" serial="00000000-02"/>
 	</game>
-	<game name="Flashgal (World) (v1.1) (Aftermarket) (Pirate)" id="4108" cloneofid="4107">
+	<game name="Flashgal (World) (v1.1) (Aftermarket) (Pirate)" id="4108" cloneofid="4146">
 		<category>Games</category>
 		<description>Flashgal (World) (v1.1) (Aftermarket) (Pirate)</description>
 		<rom name="Flashgal (World) (v1.1) (Aftermarket) (Pirate).md" size="2097152" crc="5d3106c9" md5="175a267208719279e7aa316c375805d7" sha1="8a0ea4c3d96e6642466c424a12c55c8d6cbd7795" sha256="ffaaf058b63dd44e539d7d3a22cf47beb93324aaabbef253c848b22cdb75fcbb" serial="00000000-01"/>
 	</game>
-	<game name="Flashgal (World) (Aftermarket) (Pirate)" id="4109" cloneofid="4107">
+	<game name="Flashgal (World) (Aftermarket) (Pirate)" id="4109" cloneofid="4146">
 		<category>Games</category>
 		<description>Flashgal (World) (Aftermarket) (Pirate)</description>
 		<rom name="Flashgal (World) (Aftermarket) (Pirate).md" size="2097152" crc="1b672315" md5="3d615825eb9ab3e766d759cb685e9ffd" sha1="9da0167755171ceb48c0f6803e0c258db58039e8" sha256="28f448c3b172ac4debc59cabfb11728e58936b367d921de688045c38e2e1b368" serial="00000000-00"/>
+	</game>
+	<game name="Flashgal (World) (v1.3) (Aftermarket) (Pirate)" id="4146">
+		<category>Games</category>
+		<description>Flashgal (World) (v1.3) (Aftermarket) (Pirate)</description>
+		<rom name="Flashgal (World) (v1.3) (Aftermarket) (Pirate).md" size="2097152" crc="7ed0db8d" md5="4653a0c10e5f7ae5d0e177c725ba0da8" sha1="636fff520476b90e45357b3ca4895173a0276a1d" sha256="2d0c6177591553e5ed4fe0a7f8775a3a27751179644a17421d835a8fe70fb9af" serial="00000000-03"/>
 	</game>
 	<game name="Flicky (USA, Europe)" id="0506">
 		<category>Games</category>
@@ -6496,15 +6531,20 @@
 		<description>Gang Du Shaonian (China) (Pirate)</description>
 		<rom name="Gang Du Shaonian (China) (Pirate).md" size="1048576" crc="d320d5d3" md5="17efbb40353e33a550794a994d8ef19b" sha1="5cc758c0fe9867bef13f19baf90d3828f35254c0" sha256="b326654f9b64c80280864223af7c0f13e8299d59bf417db859be54e80713f993" serial="T-49166-00"/>
 	</game>
-	<game name="Gaplus + Galaga 3 (World) (Aftermarket) (Pirate)" id="4027" cloneofid="4037">
+	<game name="Gaplus + Galaga 3 (World) (Aftermarket) (Pirate)" id="4027" cloneofid="4147">
 		<category>Games</category>
 		<description>Gaplus + Galaga 3 (World) (Aftermarket) (Pirate)</description>
 		<rom name="Gaplus + Galaga 3 (World) (Aftermarket) (Pirate).md" size="8126464" crc="e69a0151" md5="d95a839474cca30de0b4ef453abf4601" sha1="9a8502fb13096580adb03dae283ca5d26d49ff77" sha256="1a310339085d88ea19c4c9c866e89a4dc3bd9c206e83dca3c220a0b64ce745af" serial="00000000-00"/>
 	</game>
-	<game name="Gaplus + Galaga 3 (World) (v1.1) (Aftermarket) (Pirate)" id="4037">
+	<game name="Gaplus + Galaga 3 (World) (v1.1) (Aftermarket) (Pirate)" id="4037" cloneofid="4147">
 		<category>Games</category>
 		<description>Gaplus + Galaga 3 (World) (v1.1) (Aftermarket) (Pirate)</description>
 		<rom name="Gaplus + Galaga 3 (World) (v1.1) (Aftermarket) (Pirate).md" size="8126464" crc="1a4b6cb1" md5="47219f359740d494f45354705c9496ae" sha1="cbe7ed913e29052c59e4209076dbbcbee7fc6131" sha256="11fd67b664a22e3c26565ef3a83d03e1650afd6cc62d07277231b22a8ba2c2ba" serial="00000000-00"/>
+	</game>
+	<game name="Gaplus + Galaga 3 (World) (v2.0) (Aftermarket) (Pirate)" id="4147">
+		<category>Games</category>
+		<description>Gaplus + Galaga 3 (World) (v2.0) (Aftermarket) (Pirate)</description>
+		<rom name="Gaplus + Galaga 3 (World) (v2.0) (Aftermarket) (Pirate).md" size="1835008" crc="63bb348b" md5="122b5a0e75420e2ff7b38994cfef6978" sha1="25906c39be77f3e1c367771f557da665f9672305" sha256="7799fdcd1510ec0fc05df250b5dcff6a949f95a62a6dfb47a04322c3fb967da3" serial="00000000-00"/>
 	</game>
 	<game name="Garfield - Caught in the Act (USA, Europe)" id="0533">
 		<category>Games</category>
@@ -9361,7 +9401,7 @@
 		<description>Marble Madness (USA, Europe)</description>
 		<rom name="Marble Madness (USA, Europe).md" size="524288" crc="79eba28a" md5="ab99c73cffd808ddd93c43e2f52cc92d" sha1="059e99fde8726a45a584007186913eb9a01f738e" sha256="370ebb651905220f42fbc7f4f8f15cbe913c1b8f46fa831ae3fb6edfa9c8fce6" status="verified" serial="T-50306-00"/>
 	</game>
-	<game name="Marble Madness (Japan) (En)" id="1689" cloneofid="0779">
+	<game name="Marble Madness (Japan) (En)" id="1689">
 		<category>Games</category>
 		<description>Marble Madness (Japan) (En)</description>
 		<rom name="Marble Madness (Japan) (En).md" size="524288" crc="775bc464" md5="23d2c1d23612890ffd137f56e0d37f30" sha1="ca343f3e4f945b6f58b08e276dff505ea1ace179" sha256="d038a17e7737cf97ef6307a371e07250fda18abc3ffa61a4231cf6de2decebe2" status="verified" serial="T-48113-00"/>
@@ -15544,6 +15584,12 @@
 		<description>Sonic The Hedgehog 3 (USA) (Sonic Classic Collection)</description>
 		<rom name="Sonic The Hedgehog 3 (USA) (Sonic Classic Collection).md" size="2097152" crc="fc0429dd" md5="3af1c74639a2586e103caf3a1dcb1f36" sha1="7ceb83de0871962fa3cd8fdc0ba8b5dec9a32ca9" sha256="471f125ffb940c029100ae8ea0cd80066142e51823dbe7137ceac4647d6f5ed7" serial="MK-1079-00"/>
 	</game>
+	<game name="Sonic The Hedgehog 3 (USA) (Demo) (Winter CES 1994)" id="4144" cloneofid="1235">
+		<category>Demos</category>
+		<category>Games</category>
+		<description>Sonic The Hedgehog 3 (USA) (Demo) (Winter CES 1994)</description>
+		<rom name="Sonic The Hedgehog 3 (USA) (Demo) (Winter CES 1994).md" size="1048576" crc="f3243231" md5="9fb6fbc9911767ca9df4d27cb577530f" sha1="bf762d4cd8af3bf6367f3ff70d93ed235ade8f7d" sha256="5dec3b623ce0171f802c93e5452d237f38aee6f210ae8ac676ece4542a21d731" serial="MK-1079-00"/>
+	</game>
 	<game name="Sonic The Hedgehog 3 Limited Edition (Japan) (En) (Proto 2)" id="1823" cloneofid="1216">
 		<category>Games</category>
 		<category>Preproduction</category>
@@ -20028,10 +20074,15 @@
 		<description>Xain'd Sleena (World) (v1.1) (made-with-ai) (Aftermarket) (Pirate)</description>
 		<rom name="Xain'd Sleena (World) (v1.1) (made-with-ai) (Aftermarket) (Pirate).md" size="2097152" crc="7d0c70a9" md5="b6aef0671ad5760cf819b4ee0d81a593" sha1="ce0155f75a2cd2306f940860677f50f9b09c6a14" sha256="e05f77a7a162c3ea2e42cf2a64c674733e244fc1390f011f5f85e0ad9214aeb5" serial="00000000-00"/>
 	</game>
-	<game name="Xain'd Sleena (World) (ShinobiZ) (Aftermarket) (Pirate)" id="4126">
+	<game name="Xain'd Sleena (World) (ShinobiZ) (Aftermarket) (Pirate)" id="4126" cloneofid="4149">
 		<category>Games</category>
 		<description>Xain'd Sleena (World) (ShinobiZ) (Aftermarket) (Pirate)</description>
 		<rom name="Xain'd Sleena (World) (ShinobiZ) (Aftermarket) (Pirate).md" size="4163584" crc="94005402" md5="ef67378595abc333fb623767d795cb6f" sha1="c0e17723e5cc2f3916d5ae36fe7632104932d675" sha256="148108979714237fdee1f021858087825771a45c0d1ce87db607f1082dcd93f6" serial="00000000-00"/>
+	</game>
+	<game name="Xain'd Sleena (World) (v1.1) (ShinobiZ) (Aftermarket) (Pirate)" id="4149">
+		<category>Games</category>
+		<description>Xain'd Sleena (World) (v1.1) (ShinobiZ) (Aftermarket) (Pirate)</description>
+		<rom name="Xain'd Sleena (World) (v1.1) (ShinobiZ) (Aftermarket) (Pirate).md" size="4192256" crc="cebd9409" md5="2465393442b652c0fd80f4de86e06716" sha1="7b563a54fd575b0110c94380b58d009652d147ba" sha256="8d9834d5cb613b5f8a5706b32411893a3cfd6b3d476b104dc17e3f12b3ccfb5d" serial="00000000-00"/>
 	</game>
 	<game name="XBAND (USA)" id="3851">
 		<category>Miscellaneous</category>
