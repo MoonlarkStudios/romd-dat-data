@@ -4,7 +4,7 @@
 		<id>47</id>
 		<name>Nintendo - Game Boy Color</name>
 		<description>Nintendo - Game Boy Color</description>
-		<version>20261208-111638</version>
+		<version>20261204-131057</version>
 		<author>1988reload, akubi, Arctic Circle System, Aringon, baldjared, Bent, BigFred, bikerspade, BitLooter, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, ChuckD, coraz, darthcloud, DeadSkullzJr, Densetsu, DeriLoko3, Flashfire42, foxe, fuzzball, Gefflon, Goratrix, gordonj, Hiccup, hking0036, InternalLoss, Jack, Just001Kim, kaos, kazumi213, Lesserkuma, Madeline, MisterSheeple, Money_114, NESBrew12, NGEfreak, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, PPLToast, Psychofox11, psykopat, rarenight, relax, Rifu, root, sCZther, ShiroeNL, SonGoku, Tauwasser, togemet2, UnlockerPT, Whovian9369, xprism, xuom2, zg</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -10584,12 +10584,6 @@
 	<game name="Wangzu Tiantang (Taiwan) (Unl)" id="1973" cloneofid="1788">
 		<description>Wangzu Tiantang (Taiwan) (Unl)</description>
 		<rom name="Wangzu Tiantang (Taiwan) (Unl).gbc" size="2097152" crc="dee597fc" md5="4f62184649801733697e35c878092ba4" sha1="4e01c94ab55f2d299bd0bea83c0ef500fb9e738c" sha256="80e47e47fe9da0ff959f6a1d4d1f07b2ee9ab426235cbf471a1501a893ffc675"/>
-	</game>
-	<game name="War Monster (USA, Europe) (Proto)" id="3060">
-		<category>Games</category>
-		<category>Preproduction</category>
-		<description>War Monster (USA, Europe) (Proto)</description>
-		<rom name="War Monster (USA, Europe) (Proto).gbc" size="131072" crc="f854cbf6" md5="539339afdd7f9b5e1b910d2fb9211d23" sha1="7e1444d04cb34b05f8ee71883f2d1716beffa399" sha256="bbc7ca75ca2795cb21eaa6254e198106695a08eaec4f15cfe12dd04160939454" serial="!none"/>
 	</game>
 	<game name="Warau Inu no Bouken - Silly Go Lucky! (Japan)" id="1290">
 		<description>Warau Inu no Bouken - Silly Go Lucky! (Japan)</description>
