@@ -4,7 +4,7 @@
 		<id>64</id>
 		<name>Nintendo - Nintendo 3DS (Decrypted)</name>
 		<description>Nintendo - Nintendo 3DS (Decrypted)</description>
-		<version>20261207-153719</version>
+		<version>20261210-070216</version>
 		<author>1988reload, aci68, ajax16384, ajshell1, Arctic Circle System, Aringon, b2071988, Bent, bikerspade, buckwheat, Bumpfi, C. V. Reynolds, Connie, coraz, Datman, DeadSkullzJr, Densetsu, EggmanPEI, einstein95, Fonix, Gefflon, Hiccup, InternalLoss, Jack, jimmsu, Just001Kim, kaos, Larsenv, MeguCocoa, MisterSheeple, Money_114, NESBrew12, nnssxx, NovaAurora, number, PPLToast, psykopat, rarenight, relax, Rifu, scorp256, SonGoku, Tauwasser, TBemme, togemet2, u53r123, Xenirina, xprism, xuom2, ZeroSkill, zg, Zora</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -682,20 +682,22 @@
 		<rom name="Ben 10 - Omniverse (USA) (En,Fr,Es).3ds" size="134217728" crc="aeaf697a" md5="494ec25d435ebc541ffc53d9be062c85" sha1="150096a7ce1b69c66602992177b37b968a5ca0be" serial="CTR-P-ABVE"/>
 	</game>
 	<game name="Ben 10 - Omniverse 2 (USA) (En,Fr,Es)" id="0478" cloneofid="0584">
+		<category>Games</category>
 		<description>Ben 10 - Omniverse 2 (USA) (En,Fr,Es)</description>
 		<game_id>00040000000F2D00</game_id>
 		<rom name="Ben 10 - Omniverse 2 (USA) (En,Fr,Es).3ds" size="134217728" crc="ac6cfdfc" md5="65b05b1bd9e00216857052e31ef92927" sha1="42ef5d564a651d75d1ec0fb8e8cde1bd8a145821" serial="CTR-P-AEQE"/>
 	</game>
 	<game name="Ben 10 - Omniverse 2 (Europe) (En,Fr,De,Es,It)" id="0584">
+		<category>Games</category>
 		<description>Ben 10 - Omniverse 2 (Europe) (En,Fr,De,Es,It)</description>
 		<game_id>00040000000F1B00</game_id>
-		<rom name="Ben 10 - Omniverse 2 (Europe) (En,Fr,De,Es,It).3ds" size="134217728" crc="051baf61" md5="66c50b0ca51f5cacbb3820d64a506161" sha1="130027fac8d83a50ce7ba9b61f6573a408da030f" status="verified" serial="CTR-P-AEQP"/>
+		<rom name="Ben 10 - Omniverse 2 (Europe) (En,Fr,De,Es,It).3ds" size="134217728" crc="051baf61" md5="66c50b0ca51f5cacbb3820d64a506161" sha1="130027fac8d83a50ce7ba9b61f6573a408da030f" sha256="c0b31811ed5870924b8f2782609ae920ac6b9f756367385d498d21ee09b89cae" status="verified" serial="CTR-P-AEQP"/>
 	</game>
 	<game name="Best Friends - My Horse 3D (Europe) (En,De,It)" id="1205">
 		<category>Games</category>
 		<description>Best Friends - My Horse 3D (Europe) (En,De,It)</description>
 		<game_id>000400000015B700</game_id>
-		<rom name="Best Friends - My Horse 3D (Europe) (En,De,It).3ds" size="134217728" crc="cbbe48f2" md5="68b17de488dfc2ffdea7161364c16775" sha1="c28e87cd2b4e61bf957d1d92bee75a49a13d0fe2" serial="CTR-P-BMEP"/>
+		<rom name="Best Friends - My Horse 3D (Europe) (En,De,It).3ds" size="134217728" crc="cbbe48f2" md5="68b17de488dfc2ffdea7161364c16775" sha1="c28e87cd2b4e61bf957d1d92bee75a49a13d0fe2" sha256="82c23890b7a2a8e9dfae749e4d9f3740cda3ad1ca6012cc907a6530ff8a7cd8d" status="verified" serial="CTR-P-BMEP"/>
 	</game>
 	<game name="Best of Arcade Games (Europe) (En,Fr,De,Es,It,Nl)" id="0896">
 		<description>Best of Arcade Games (Europe) (En,Fr,De,Es,It,Nl)</description>
@@ -5884,6 +5886,7 @@
 		<rom name="Mario Party 100 - Mini Game Collection (Japan).3ds" size="536870912" crc="5bdee58d" md5="7eda3d42f1bbc83fe97913fb89a6c6a1" sha1="488339e607f1638542137c7a3cd9a790135e7493" serial="CTR-P-BHRJ"/>
 	</game>
 	<game name="Mario Sports Superstars (Europe) (En,Fr,De,Es,It,Nl)" id="1661">
+		<category>Games</category>
 		<description>Mario Sports Superstars (Europe) (En,Fr,De,Es,It,Nl)</description>
 		<game_id>0004000000188D00</game_id>
 		<rom name="Mario Sports Superstars (Europe) (En,Fr,De,Es,It,Nl).3ds" size="1073741824" crc="5a39a7b1" md5="87b2e7258dc703a663bb1367bc06869a" sha1="5e62589035b6d560c3bbe29a97bffc3ffab25424" sha256="488e89c0a5c4185fb145320256bb48ff19dc5946fd619c22ceaf11a1a2f62147" status="verified" serial="CTR-P-AUNP"/>
@@ -7343,14 +7346,16 @@
 		<rom name="Pac-Man and the Ghostly Adventures (Europe) (En,Fr,De,Es,It).3ds" size="268435456" crc="8955376d" md5="20cf1e34bd4d866c9ca376c6764bf605" sha1="402fe818e0bf0250f05c2ef53ce8d76411479973" sha256="72f0b51e8a3296011ce30721c1ad2d47e7cbcabc2947bd876aaa775b4659452e" status="verified" serial="CTR-P-AEJP"/>
 	</game>
 	<game name="Pac-Man and the Ghostly Adventures 2 (USA)" id="1061" cloneofid="1081">
+		<category>Games</category>
 		<description>Pac-Man and the Ghostly Adventures 2 (USA)</description>
 		<game_id>0004000000135F00</game_id>
 		<rom name="Pac-Man and the Ghostly Adventures 2 (USA).3ds" size="536870912" crc="d55146ab" md5="c9cfbf205c50f2f7fa5943228216a543" sha1="ab65979f093eda48940e0beb9ce670c406ff9e6e" serial="CTR-P-BPME"/>
 	</game>
 	<game name="Pac-Man and the Ghostly Adventures 2 (Europe) (En,Fr,De,Es,It)" id="1081">
+		<category>Games</category>
 		<description>Pac-Man and the Ghostly Adventures 2 (Europe) (En,Fr,De,Es,It)</description>
 		<game_id>0004000000135A00</game_id>
-		<rom name="Pac-Man and the Ghostly Adventures 2 (Europe) (En,Fr,De,Es,It).3ds" size="536870912" crc="9cc3a924" md5="6d480caa4518a11296b9cd2981dab414" sha1="09d309f5745c6aa16f3485a348372165cbbe3a7b" serial="CTR-P-BPMP"/>
+		<rom name="Pac-Man and the Ghostly Adventures 2 (Europe) (En,Fr,De,Es,It).3ds" size="536870912" crc="9cc3a924" md5="6d480caa4518a11296b9cd2981dab414" sha1="09d309f5745c6aa16f3485a348372165cbbe3a7b" sha256="67fde305bec5ca837b450b0693d105a6e1593dc1f0a250b61b26693984b687b1" status="verified" serial="CTR-P-BPMP"/>
 	</game>
 	<game name="Pac-Man and the Ghostly Adventures 2 (USA) (Beta) [b]" id="z165" cloneofid="1081">
 		<description>Pac-Man and the Ghostly Adventures 2 (USA) (Beta) [b]</description>
@@ -7378,6 +7383,7 @@
 		<rom name="Pac-World (Japan).3ds" size="268435456" crc="8c757ad7" md5="ddcd3e59a5b6f0d793eb0182e8bcff6c" sha1="16c40dd58690fa181a32707c3957c1264d813b43" serial="CTR-P-AEJJ"/>
 	</game>
 	<game name="Pac-World 2 (Japan)" id="1158" cloneofid="1081">
+		<category>Games</category>
 		<description>Pac-World 2 (Japan)</description>
 		<game_id>000400000013A000</game_id>
 		<rom name="Pac-World 2 (Japan).3ds" size="536870912" crc="25dab8cf" md5="447e95b345661d67a695b8681e960e52" sha1="f96156b8ae643590cf039c37f7d8358a5e9cda5e" serial="CTR-P-BPMJ"/>
@@ -7703,9 +7709,10 @@
 		<rom name="Planes (Europe) (En,Fr,De,Es,It,Nl).3ds" size="268435456" crc="12297df2" md5="53bfe3cbba3575f10832f79c84562774" sha1="2a519327c7cc5818ca9a85ee42c66e82a30bc688" sha256="d29cbc3597e528a4f3f50b30fff168b9afb7c82321d0ebb20af5e33083b8c888" status="verified" serial="CTR-P-APNP"/>
 	</game>
 	<game name="Planes (USA) (En,Fr,Es)" id="0606" cloneofid="0339">
+		<category>Games</category>
 		<description>Planes (USA) (En,Fr,Es)</description>
 		<game_id>00040000000B0800</game_id>
-		<rom name="Planes (USA) (En,Fr,Es).3ds" size="268435456" crc="3a0cfe9d" md5="7923394dd9e1cf4bf120cca219119687" sha1="09190272ebf69037ef32075b55122ea6d8c22bf3" serial="CTR-P-APNE"/>
+		<rom name="Planes (USA) (En,Fr,Es).3ds" size="268435456" crc="3a0cfe9d" md5="7923394dd9e1cf4bf120cca219119687" sha1="09190272ebf69037ef32075b55122ea6d8c22bf3" sha256="13159e3a793f4e29b71c8980da95b958e9e9fadf6453151dbf235ac261a9b60d" serial="CTR-P-APNE"/>
 	</game>
 	<game name="Planes (Europe) (En,Sv,No,Da,Fi)" id="0657" cloneofid="0339">
 		<category>Games</category>
@@ -8175,7 +8182,7 @@
 		<category>Games</category>
 		<description>Pro Evolution Soccer 2013 3D (Europe) (Fr,De)</description>
 		<game_id>00040000000B0100</game_id>
-		<rom name="Pro Evolution Soccer 2013 3D (Europe) (Fr,De).3ds" size="1073741824" crc="85f99a8d" md5="d8b7853e1721c6f83b9189415e8480a4" sha1="27481ea904fb9cfab8ca8cb7250d3cdf5680f978" serial="CTR-P-AWTD"/>
+		<rom name="Pro Evolution Soccer 2013 3D (Europe) (Fr,De).3ds" size="1073741824" crc="85f99a8d" md5="d8b7853e1721c6f83b9189415e8480a4" sha1="27481ea904fb9cfab8ca8cb7250d3cdf5680f978" sha256="3b5c038f63fc9cdc5d6c35bf0c3390d455d81d29ec816bb4fff67e5c32967989" status="verified" serial="CTR-P-AWTD"/>
 	</game>
 	<game name="Pro Evolution Soccer 2013 3D (USA) (En,Fr,Es,Pt)" id="0456" cloneofid="0658">
 		<description>Pro Evolution Soccer 2013 3D (USA) (En,Fr,Es,Pt)</description>
@@ -9675,9 +9682,10 @@
 		<rom name="Spider-Man - Edge of Time (Canada).3ds" size="2147483648" crc="dec8aa6e" md5="c65990fc6732b61326fdf6926c332132" sha1="b48678acca9e26060d03e4740a558fa62b2b3d78" sha256="8805445157d33549ec81ac3136ec60bf818a7c50149aa391e1acb7a82bd6c9bc" serial="CTR-P-AS7Z"/>
 	</game>
 	<game name="Spirit Camera - The Cursed Memoir (Europe) (En,Fr,De,Es,It)" id="0196">
+		<category>Games</category>
 		<description>Spirit Camera - The Cursed Memoir (Europe) (En,Fr,De,Es,It)</description>
 		<game_id>0004000000079500</game_id>
-		<rom name="Spirit Camera - The Cursed Memoir (Europe) (En,Fr,De,Es,It).3ds" size="1073741824" crc="7af480c9" md5="a8b8115ba1b33748213bdce0d559033a" sha1="4d36237e0c998837df538c8b53a07f5f194c844b" serial="CTR-P-ALCP"/>
+		<rom name="Spirit Camera - The Cursed Memoir (Europe) (En,Fr,De,Es,It).3ds" size="1073741824" crc="7af480c9" md5="a8b8115ba1b33748213bdce0d559033a" sha1="4d36237e0c998837df538c8b53a07f5f194c844b" sha256="955931012a3766ab99d7860e4867261314b0b5f223771bc6697d1afa3d956537" status="verified" serial="CTR-P-ALCP"/>
 	</game>
 	<game name="Spirit Camera - The Cursed Memoir (USA)" id="0433" cloneofid="0196">
 		<description>Spirit Camera - The Cursed Memoir (USA)</description>
@@ -10702,9 +10710,10 @@
 		<rom name="Thomas to Asonde Oboeru Kotoba to Kazu to ABC (Japan).3ds" size="536870912" crc="ee891678" md5="f9812c5ce2fc428b8951b3cd4d65230f" sha1="7939578f2ae121abe9dca7bf9c7b78e78927000b" serial="CTR-P-BTFJ"/>
 	</game>
 	<game name="Thor - God of Thunder (Europe) (En,Fr,De,Es,It)" id="0029">
+		<category>Games</category>
 		<description>Thor - God of Thunder (Europe) (En,Fr,De,Es,It)</description>
 		<game_id>0004000000043B00</game_id>
-		<rom name="Thor - God of Thunder (Europe) (En,Fr,De,Es,It).3ds" size="2147483648" crc="2424b179" md5="b9c4a18ce19b79269d67f488247836d7" sha1="1b0fd8bf962f491c79ccc5a202a3032d5d134a5f" serial="CTR-P-AGTP"/>
+		<rom name="Thor - God of Thunder (Europe) (En,Fr,De,Es,It).3ds" size="2147483648" crc="2424b179" md5="b9c4a18ce19b79269d67f488247836d7" sha1="1b0fd8bf962f491c79ccc5a202a3032d5d134a5f" sha256="ecdcdc04e7b11590e0b560fc2ed1b46668b72eb4d1d73175692f19a2a651f1bc" status="verified" serial="CTR-P-AGTP"/>
 	</game>
 	<game name="Thor - God of Thunder (USA) (En,Fr,Es)" id="0131" cloneofid="0029">
 		<description>Thor - God of Thunder (USA) (En,Fr,Es)</description>

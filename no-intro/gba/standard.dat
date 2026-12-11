@@ -4,7 +4,7 @@
 		<id>23</id>
 		<name>Nintendo - Game Boy Advance</name>
 		<description>Nintendo - Game Boy Advance</description>
-		<version>20261204-235427</version>
+		<version>20261211-065117</version>
 		<author>1988reload, aci68, Arctic Circle System, Aringon, Bent, BigFred, bikerspade, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, DeadSkullzJr, Densetsu, DeriLoko3, einstein95, ElBarto, Enker, FakeShemp, Flashfire42, fuzzball, Gefflon, Goratrix, Hiccup, hking0036, hydr0x, InternalLoss, Jack, jimmsu, Just001Kim, kaos, kazumi213, Larsenv, Lesserkuma, Madeline, MeguCocoa, Money_114, NESBrew12, niemand, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Prominos, Psychofox11, psykopat, rarenight, relax, RetroGamer, Rifu, root, sCZther, ShiroeNL, smesgr, SonGoku, Tauwasser, Tescu, togemet2, ufocrossing, UnlockerPT, Vallaine01, Whovian9369, xprism, xuom2, zg</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -3510,19 +3510,19 @@
 		<description>Dinotopia - The Timestone Pirates (USA, Europe) (En,Fr,De,Es,It,Nl)</description>
 		<rom name="Dinotopia - The Timestone Pirates (USA, Europe) (En,Fr,De,Es,It,Nl).gba" size="8388608" crc="7bd01b31" md5="bab43e61606514080129a179e931b2b6" sha1="939f52824d6598de9c3ca5f1f33787e1ee01d442" serial="AD3E"/>
 	</game>
-	<game name="Discrete Orange (World) (Demo 2) (Aftermarket) (Unl)" id="3206" cloneofid="3302">
+	<game name="Discrete Orange (World) (Demo 2) (Aftermarket) (Unl)" id="3206" cloneofid="3373">
 		<category>Demos</category>
 		<category>Games</category>
 		<description>Discrete Orange (World) (Demo 2) (Aftermarket) (Unl)</description>
 		<rom name="Discrete Orange (World) (Demo 2) (Aftermarket) (Unl).gba" size="1571216" crc="d5275f91" md5="d6d8a53c94a7aa27583312c66974edf9" sha1="debdadffa17c554559edc9ab0db766ea26ee9363" sha256="1294bf0e4745afdcdf12a8d62d396a6cb8d5221cc2a6c71bc2d547318930fb68"/>
 	</game>
-	<game name="Discrete Orange (World) (Demo 1) (GBA Jam 2024) (Aftermarket) (Unl)" id="3207" cloneofid="3302">
+	<game name="Discrete Orange (World) (Demo 1) (GBA Jam 2024) (Aftermarket) (Unl)" id="3207" cloneofid="3373">
 		<category>Demos</category>
 		<category>Games</category>
 		<description>Discrete Orange (World) (Demo 1) (GBA Jam 2024) (Aftermarket) (Unl)</description>
 		<rom name="Discrete Orange (World) (Demo 1) (GBA Jam 2024) (Aftermarket) (Unl).gba" size="2059172" crc="8515069c" md5="0f424c61285bfee9a940bc9aa47c61bf" sha1="d2546be26c1e902e09cbb288ff9e4f654ae5194b" sha256="757b5840ffd440c5aeb8cccabefaefcfc147d8c3b5923ce71c1ce8a5ccaf6ba1"/>
 	</game>
-	<game name="Discrete Orange (World) (Demo 3) (Aftermarket) (Unl)" id="3332" cloneofid="3302">
+	<game name="Discrete Orange (World) (Demo 3) (Aftermarket) (Unl)" id="3332" cloneofid="3373">
 		<category>Demos</category>
 		<category>Games</category>
 		<description>Discrete Orange (World) (Demo 3) (Aftermarket) (Unl)</description>
@@ -7263,12 +7263,17 @@
 		<description>Kidou Tenshi Angelic Layer - Misaki to Yume no Tenshi-tachi (Japan)</description>
 		<rom name="Kidou Tenshi Angelic Layer - Misaki to Yume no Tenshi-tachi (Japan).gba" size="8388608" crc="b21ee600" md5="1950bec3827a706bcf603bf27794c270" sha1="1a93edf81ca484201c97e365777186714694c077" serial="AALJ"/>
 	</game>
-	<game name="Kien (World) (Incube8 Games) (Unl)" id="3151">
+	<game name="Kien (World) (Digital) (Incube8 Games)" id="3151" cloneofid="3376">
 		<category>Games</category>
-		<description>Kien (World) (Incube8 Games) (Unl)</description>
-		<rom name="Kien (World) (Incube8 Games) (Unl).gba" size="8350032" crc="5a64b473" md5="a509c1b5fa74f70550ee81386c7fe4b9" sha1="3cf07cd95e5a83b65c773111051a50d9bef367eb" status="verified"/>
+		<description>Kien (World) (Digital) (Incube8 Games)</description>
+		<rom name="Kien (World) (Digital) (Incube8 Games).gba" size="8350032" crc="5a64b473" md5="a509c1b5fa74f70550ee81386c7fe4b9" sha1="3cf07cd95e5a83b65c773111051a50d9bef367eb" status="verified"/>
 	</game>
-	<game name="Kien (USA) (Proto)" id="x048" cloneofid="3151">
+	<game name="Kien (World) (Incube8 Games)" id="3376">
+		<category>Games</category>
+		<description>Kien (World) (Incube8 Games)</description>
+		<rom name="Kien (World) (Incube8 Games).gba" size="8388608" crc="11155b90" md5="d2ceef43907c4dc107db13dfc1e2eaf6" sha1="4f457a5aabca044bac0c0741b3be08e56d492304" sha256="b4f94c40bb3da8ff9f6cec0e5ba8140f88bdce616703a5825232324eef00a350"/>
+	</game>
+	<game name="Kien (USA) (Proto)" id="x048" cloneofid="3376">
 		<category>Games</category>
 		<description>Kien (USA) (Proto)</description>
 		<rom name="Kien (USA) (Proto).gba" size="8388608" crc="185c2eca" md5="fe8f2d7b6b58cb78ca51f8bceaa0f254" sha1="da1673ec5ec35f8ececa3f04cb6a92d61237ce72" serial="XXXE"/>
@@ -10453,6 +10458,16 @@
 	<game name="Pitfall - The Mayan Adventure (USA, Europe)" id="0037">
 		<description>Pitfall - The Mayan Adventure (USA, Europe)</description>
 		<rom name="Pitfall - The Mayan Adventure (USA, Europe).gba" size="4194304" crc="2cedbb31" md5="d307133ff4a778517ab0c00b8ca9379a" sha1="0de39e1cf6b199721069e8750e94abccc2e4b97d" status="verified" serial="APFE"/>
+	</game>
+	<game name="Pixel Pup (World) (v0.0.5) (Beta) (Aftermarket) (Unl)" id="3374" cloneofid="3355">
+		<category>Games</category>
+		<description>Pixel Pup (World) (v0.0.5) (Beta) (Aftermarket) (Unl)</description>
+		<rom name="Pixel Pup (World) (v0.0.5) (Beta) (Aftermarket) (Unl).gba" size="448088" crc="98a171cf" md5="a507dd3bec5fd29360f3c29c898a54cc" sha1="4a4961066be88f19d2f13696c5919b4b757647e4" sha256="5f86079cb58849934130844f6eacb7ab18552ed3763a617a8a024a12d800bdef" serial="0000" header="pppro"/>
+	</game>
+	<game name="Pixel Pup (World) (v1.0.4) (Demo) (Aftermarket) (Unl)" id="3375" cloneofid="3355">
+		<category>Games</category>
+		<description>Pixel Pup (World) (v1.0.4) (Demo) (Aftermarket) (Unl)</description>
+		<rom name="Pixel Pup (World) (v1.0.4) (Demo) (Aftermarket) (Unl).gba" size="4696264" crc="a8c1242a" md5="b59ae1995c7238fcd6a7d28463993c09" sha1="1a548b689f318155a184df68691c563811b14c16" sha256="3b10bd6906b728645721a313bdc299d7c7f4f8fe726ce97fa1e760a4cd078dde" serial="0000" header="pppro"/>
 	</game>
 	<game name="Pixeline i Pixieland (Denmark)" id="2778">
 		<description>Pixeline i Pixieland (Denmark)</description>

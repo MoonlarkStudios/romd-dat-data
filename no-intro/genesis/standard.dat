@@ -4,7 +4,7 @@
 		<id>32</id>
 		<name>Sega - Mega Drive - Genesis</name>
 		<description>Sega - Mega Drive - Genesis</description>
-		<version>20261208-044618</version>
+		<version>20261210-203540</version>
 		<author>1988reload, Arctic Circle System, Aringon, baldjared, BigFred, bikerspade, BitLooter, BlueMoon, buckwheat, C. V. Reynolds, coraz, dead_screem, DeadSkullzJr, Densetsu, DeriLoko3, EggmanPEI, einstein95, ElBarto, Flashfire42, Gefflon, gigadeath, Goratrix, Hiccup, Jack, Madeline, MeguCocoa, Money_114, niemand, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, Prominos, Psychofox11, psykopat, rarenight, relax, RetroUprising, Rifu, root, sCZther, ShiroeNL, smesgr, SonGoku, Special T, sunbeam, Tauwasser, TeamEurope, Vigi, xNo, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -5105,6 +5105,11 @@
 		<description>Dynamite Duke (World) (Beta)</description>
 		<rom name="Dynamite Duke (World) (Beta).md" size="524288" crc="7d2cd95c" md5="6585dae73507f0dd1139b81d5b40d858" sha1="712ef5cfd9dadb78f2c16c40dcb4d15848f3f6a6" sha256="71b61bb7756c4f7826aa3a1b6979679aed895f16dba7fd5be4895bd8dc80cf64" serial="00004038-00"/>
 	</game>
+	<game name="Dynamite Dux (World) (Aftermarket) (Pirate)" id="4154">
+		<category>Games</category>
+		<description>Dynamite Dux (World) (Aftermarket) (Pirate)</description>
+		<rom name="Dynamite Dux (World) (Aftermarket) (Pirate).md" size="4194304" crc="daf3bd56" md5="6e1e000390ed7cd1b43656118907df51" sha1="c1e6b39125a37388a499d8a2775f2c259fec9e9b" sha256="ae8698e58a327bf6e562cd6869702481dae05911e94b713e1e9939f4a0f4fade" serial="00000000-00"/>
+	</game>
 	<game name="Dynamite Headdy (Japan)" id="0408" cloneofid="0410">
 		<category>Games</category>
 		<description>Dynamite Headdy (Japan)</description>
@@ -7845,30 +7850,45 @@
 		<description>Iron Man (World) (Aftermarket) (Unl)</description>
 		<rom name="Iron Man (World) (Aftermarket) (Unl).md" size="917504" crc="d9117899" md5="2241d93fbd9cd19fd41ebb20d769224e" sha1="9ed5d4571e37fe4401b376c40ecfdd80db19ef99" sha256="5be7886c667be2b821b770a577810073e88aa979c355aa5274af663ffda16b6b" serial="00000000-00"/>
 	</game>
-	<game name="Iron Sector (World) (v1.1) (Aftermarket) (Unl)" id="4090" cloneofid="4105">
+	<game name="Iron Sector (World) (v1.1) (Aftermarket) (Unl)" id="4090" cloneofid="4157">
 		<category>Games</category>
 		<description>Iron Sector (World) (v1.1) (Aftermarket) (Unl)</description>
 		<rom name="Iron Sector (World) (v1.1) (Aftermarket) (Unl).md" size="1048576" crc="1c5d8822" md5="8b96a9a28cb6cde640eb0c83926c50de" sha1="6d63b37b94c1f7da267cb3d9b13395683fd4908e" sha256="84772bd273acf75cb0feaaaccb1fbf54b3c300ac44274d512d46dae2df768b8c" serial="00001984-00"/>
 	</game>
-	<game name="Iron Sector (World) (Aftermarket) (Unl)" id="4091" cloneofid="4105">
+	<game name="Iron Sector (World) (Aftermarket) (Unl)" id="4091" cloneofid="4157">
 		<category>Games</category>
 		<description>Iron Sector (World) (Aftermarket) (Unl)</description>
 		<rom name="Iron Sector (World) (Aftermarket) (Unl).md" size="524288" crc="c2b8c06f" md5="36c40c6894e1acba05f618b57b1e16de" sha1="6c6d99a8eb3347677d8c040f00bca24ab0e47db4" sha256="dba7bcf5a2d469d94930b125a9766fefe14eb342accfd23c4fd1ba62c900ea9b" serial="00001984-00"/>
 	</game>
-	<game name="Iron Sector (World) (v1.4.5b) (Aftermarket) (Unl)" id="4102" cloneofid="4105">
+	<game name="Iron Sector (World) (v1.4.5b) (Aftermarket) (Unl)" id="4102" cloneofid="4157">
 		<category>Games</category>
 		<description>Iron Sector (World) (v1.4.5b) (Aftermarket) (Unl)</description>
 		<rom name="Iron Sector (World) (v1.4.5b) (Aftermarket) (Unl).md" size="2097152" crc="e44e0762" md5="ce295cdd62d2807fa3575aeed55fdce7" sha1="20db61e20a0653b127fb57c47de6d0481314f741" sha256="990c3cb8d00cfe5772d21ad91fea1ce56611e6549b95b41b6e1561c263e1d874" serial="00001984-45"/>
 	</game>
-	<game name="Iron Sector (World) (v1.4) (Aftermarket) (Unl)" id="4103" cloneofid="4105">
+	<game name="Iron Sector (World) (v1.4) (Aftermarket) (Unl)" id="4103" cloneofid="4157">
 		<category>Games</category>
 		<description>Iron Sector (World) (v1.4) (Aftermarket) (Unl)</description>
 		<rom name="Iron Sector (World) (v1.4) (Aftermarket) (Unl).md" size="1048576" crc="9983a894" md5="af720b10dcc614994e2a8db8b8e87360" sha1="7d059c25dbc6b73a95680b7d5c0401ba14737215" sha256="320f0a37596a90019bc01d731cfe20f6be29ce6027f4b7d9bf72c433ae113dcc" serial="00001984-00"/>
 	</game>
-	<game name="Iron Sector (World) (v1.4.5c) (Aftermarket) (Unl)" id="4105">
+	<game name="Iron Sector (World) (v1.4.5c) (Aftermarket) (Unl)" id="4105" cloneofid="4157">
 		<category>Games</category>
 		<description>Iron Sector (World) (v1.4.5c) (Aftermarket) (Unl)</description>
 		<rom name="Iron Sector (World) (v1.4.5c) (Aftermarket) (Unl).md" size="2097152" crc="d58e6215" md5="264e09e347cee948a1c34c5878baa273" sha1="6dd8fbe952b84698bf41389c603074b2cbe36428" sha256="b29d570480fab9576acccb6e71a99ad891871b8b40446ff9cbf0872ec263a505" serial="00001984-45"/>
+	</game>
+	<game name="Iron Sector (World) (v1.5.0.1) (Aftermarket) (Unl)" id="4157">
+		<category>Games</category>
+		<description>Iron Sector (World) (v1.5.0.1) (Aftermarket) (Unl)</description>
+		<rom name="Iron Sector (World) (v1.5.0.1) (Aftermarket) (Unl).md" size="2097152" crc="d1e33bae" md5="210168c08700e56aebfc49158bb93453" sha1="87a68ee5bc89f0f4e4c594ef61e1e3c1ca41f5e0" sha256="bf5186fe94fcee8dd96fe7a4e0faf2dd98286f95ac292bf868e7a8dcff1a78e0" serial="00001984-50"/>
+	</game>
+	<game name="Iron Sector (World) (v1.5.0.1) (Metal Edition) (Aftermarket) (Unl)" id="4158" cloneofid="4157">
+		<category>Games</category>
+		<description>Iron Sector (World) (v1.5.0.1) (Metal Edition) (Aftermarket) (Unl)</description>
+		<rom name="Iron Sector (World) (v1.5.0.1) (Metal Edition) (Aftermarket) (Unl).md" size="4194304" crc="1ee725c9" md5="eb4998bf7cc8d5292ebed3427406087c" sha1="d684a06ef4a3035981bd95c6855d124b53939914" sha256="15624fcbcb55c46b56b481978f6f3b2f860b2a2c014e6244c38234cdb35c4217" serial="00001984-50"/>
+	</game>
+	<game name="Iron Sector (World) (v1.5.0.1) (Blackmetal Edition) (Aftermarket) (Unl)" id="4159" cloneofid="4157">
+		<category>Games</category>
+		<description>Iron Sector (World) (v1.5.0.1) (Blackmetal Edition) (Aftermarket) (Unl)</description>
+		<rom name="Iron Sector (World) (v1.5.0.1) (Blackmetal Edition) (Aftermarket) (Unl).md" size="4194304" crc="a5a32039" md5="102a9558e56948f34b4a24a12d960e6b" sha1="734d64523c5f95a2a288d685df138b318f7dbf4c" sha256="f2d4a92d81e121b60a7d38b5a3e6b426a97d576e0ecebea888be2204e4a7a397" serial="00001984-50"/>
 	</game>
 	<game name="Ishido - The Way of Stones (USA) (Unl)" id="0627">
 		<category>Games</category>
@@ -7913,7 +7933,7 @@
 		<description>Izzy's Quest for the Olympic Rings (USA, Europe)</description>
 		<rom name="Izzy's Quest for the Olympic Rings (USA, Europe).md" size="2097152" crc="77b416e4" md5="012e2512633c6c1b5ca8dcfbf0e878f7" sha1="0f05e0c333d6ee58a254ee420a70d6020488ac54" sha256="0af4de238b9b9f197a6783207609a30bb24740a7e33318a0f8bbf5b517c59d30" serial="T-79156-00"/>
 	</game>
-	<game name="J. League Champion Soccer (Japan)" id="0631">
+	<game name="J. League Champion Soccer (Japan)" id="0631" cloneofid="0449">
 		<category>Games</category>
 		<description>J. League Champion Soccer (Japan)</description>
 		<rom name="J. League Champion Soccer (Japan).md" size="524288" crc="453c405e" md5="b35d0a4ed54efa6a5c3ef4975aadcd35" sha1="c28d8dac0f5582c3c2754342605764ee6e5b8af3" sha256="ac99a58935fcadb93c9c27b4899b017379ad4633c7f74d4f078bcf9e09c4c377" serial="T-105013-00"/>
@@ -16727,6 +16747,11 @@
 		<description>Super Off Road (USA, Europe) (Unl)</description>
 		<rom name="Super Off Road (USA, Europe) (Unl).md" size="524288" crc="8f2fdada" md5="539e2797cf613f39115cc86ae005d705" sha1="89f264afba7aa8764b301d46cc8c51f74c23919e" sha256="cbe95c922637f3c6a2984ba30c91f92d352a7cbbb81d7768f40bc431e6fa40b0" status="verified" serial="ACLD010-00"/>
 	</game>
+	<game name="Super Pac-Man (World) (Aftermarket) (Pirate)" id="4156">
+		<category>Games</category>
+		<description>Super Pac-Man (World) (Aftermarket) (Pirate)</description>
+		<rom name="Super Pac-Man (World) (Aftermarket) (Pirate).md" size="4194304" crc="b21f23ce" md5="811fbcba372cfb37b216a6fb90dffb89" sha1="87ee3f678276698cbb7ed8256b9abf9ed11d0dbd" sha256="3cabd12d232c5210ff956b45a6ada6ebd48fcfd3b0f23b0af3e0a6c0855a92dc" serial="00000000-04"/>
+	</game>
 	<game name="Super Real Basketball (Europe)" id="1339">
 		<description>Super Real Basketball (Europe)</description>
 		<rom name="Super Real Basketball (Europe).md" size="524288" crc="f04765ba" md5="877df60e0d09958b2e3e28df9773e8af" sha1="0197df59951085dc7078c4ec66c75be84566530a" sha256="ba40114618bafb1d8fb3f9608e4776d44c4fb31e2a2f2d03fcd368fd7832f355" status="verified" serial="MK-1201-00"/>
@@ -18204,15 +18229,20 @@
 		<description>Turtles (World) (v1.0.1) (Aftermarket) (Pirate)</description>
 		<rom name="Turtles (World) (v1.0.1) (Aftermarket) (Pirate).md" size="4194304" crc="1a7c2a74" md5="768c26b5e745521895d70e75e84ee5f7" sha1="de29c6f08b9d210d16ffb3851801fcbd3c6404fd" sha256="e874aa426feee3b40330383a896306f2d4daeba5a545ce3b5d5758306ad3f7c2" serial="00000000-00"/>
 	</game>
-	<game name="Tutankham (World) (v1.0.1) (Aftermarket) (Pirate)" id="4023">
+	<game name="Tutankham (World) (v1.0.1) (Aftermarket) (Pirate)" id="4023" cloneofid="4155">
 		<category>Games</category>
 		<description>Tutankham (World) (v1.0.1) (Aftermarket) (Pirate)</description>
 		<rom name="Tutankham (World) (v1.0.1) (Aftermarket) (Pirate).md" size="1441792" crc="ae1fef8f" md5="d6a3380327fffe52bc878dae26ebbf39" sha1="84e9d6a32f0db80262407911095081db33aedcc6" sha256="809eafa7f0a80680c0817ec352240ca5c5f0847d4ff61a2b5b9a7b21374121f8" serial="00000000-00"/>
 	</game>
-	<game name="Tutankham (World) (Aftermarket) (Pirate)" id="4024" cloneofid="4023">
+	<game name="Tutankham (World) (Aftermarket) (Pirate)" id="4024" cloneofid="4155">
 		<category>Games</category>
 		<description>Tutankham (World) (Aftermarket) (Pirate)</description>
 		<rom name="Tutankham (World) (Aftermarket) (Pirate).md" size="1310720" crc="956b163d" md5="9895b54a130e19d5bbf02b844d5b1dbb" sha1="e7d8f01a8089a48cb669537ced235e55be2dd979" sha256="f53f9f8e61e1ec0d96dd143afb1f9f9355101b9b132925adac423a30c90e99c9" serial="00000000-00"/>
+	</game>
+	<game name="Tutankham (World) (v1.1) (Aftermarket) (Pirate)" id="4155">
+		<category>Games</category>
+		<description>Tutankham (World) (v1.1) (Aftermarket) (Pirate)</description>
+		<rom name="Tutankham (World) (v1.1) (Aftermarket) (Pirate).md" size="917504" crc="7aa6fee7" md5="79ccbf2cd1945ca5435645b138b46b8d" sha1="eb1575dda3c6196b07009befa0c34f3f9bef6667" sha256="5d68f46c0318cb823a636ffcd1ba54b3e5372bbc78a7ad74ecb82b8de3170234" serial="00000000-00"/>
 	</game>
 	<game name="Twin Cobra - Desert Attack Helicopter (USA)" id="1467">
 		<category>Games</category>
@@ -19819,7 +19849,7 @@
 		<description>World Series Baseball 98 (USA)</description>
 		<rom name="World Series Baseball 98 (USA).md" size="3145728" crc="05b1ab53" md5="a31e777184e78ec3028654b7c2500abe" sha1="0881077fd253d19d43ad45de6089d66e75d856b3" sha256="4a1c32881a3e5c27386a9e25679a8e23f1cd5e1397e2e1936dd6abb91d5f7834" serial="MK-1244-00"/>
 	</game>
-	<game name="World Trophy Soccer (USA)" id="1570">
+	<game name="World Trophy Soccer (USA)" id="1570" cloneofid="0449">
 		<category>Games</category>
 		<description>World Trophy Soccer (USA)</description>
 		<rom name="World Trophy Soccer (USA).md" size="524288" crc="6e3edc7c" md5="dbf5f8e9346a4bd2eb84dc5dd2dd1ea8" sha1="0a0ac6d37d284ec29b9331776bbf6b78edcdbe81" sha256="ad9a3b788122b0e931d7651f66e2c750eeeb969d4fa9b4e9b47d78d8ecbf2c61" serial="T-70046-00"/>

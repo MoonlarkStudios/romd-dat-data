@@ -4,7 +4,7 @@
 		<id>46</id>
 		<name>Nintendo - Game Boy</name>
 		<description>Nintendo - Game Boy</description>
-		<version>20261204-113311</version>
+		<version>20261210-113935</version>
 		<author>1988reload, aci68, akubi, Arctic Circle System, Aringon, baldjared, Bent, BigFred, BitLooter, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, darthcloud, DeadSkullzJr, Densetsu, DeriLoko3, ElBarto, foxe, fuzzball, Gefflon, Goratrix, Hiccup, hking0036, InternalLoss, Jack, jimmsu, Just001Kim, kazumi213, leekindo, Lesserkuma, Madeline, NESBrew12, NGEfreak, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Psychofox11, psykopat, rarenight, relax, RetroUprising, rpg2813, sCZther, ShiroeNL, smesgr, SonGoku, Tauwasser, togemet2, UnlockerPT, xNo, xprism, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -3024,9 +3024,10 @@
 		<description>Gem Gem (Japan)</description>
 		<rom name="Gem Gem (Japan).gb" size="65536" crc="a64a8710" md5="75963dd8e91147452bfa88f0d608d554" sha1="90a29d7a56f64b596cda1c64c8998b63d12c321e" sha256="1113bfe9c6fa8ff7485f706b3669c9e0b99ef87d1a61c696ccdf3998d3e421de"/>
 	</game>
-	<game name="Genesis (World) (Aftermarket) (Unl)" id="1861">
-		<description>Genesis (World) (Aftermarket) (Unl)</description>
-		<rom name="Genesis (World) (Aftermarket) (Unl).gb" size="65536" crc="74b3ec78" md5="a95ef483162d0ca6824a08a5e68f90b0" sha1="ca43f82d73ba0b3e43ec17f6bc6761c09ca23626" sha256="fcae866f2dac13990b6d220db30552837478286bd297ddb88d0cbd6b5ae002db"/>
+	<game name="Genesis (World) (Digital) (Aftermarket) (Unl)" id="1861" cloneofid="2664">
+		<category>Games</category>
+		<description>Genesis (World) (Digital) (Aftermarket) (Unl)</description>
+		<rom name="Genesis (World) (Digital) (Aftermarket) (Unl).gb" size="65536" crc="74b3ec78" md5="a95ef483162d0ca6824a08a5e68f90b0" sha1="ca43f82d73ba0b3e43ec17f6bc6761c09ca23626" sha256="fcae866f2dac13990b6d220db30552837478286bd297ddb88d0cbd6b5ae002db"/>
 	</game>
 	<game name="Genesis II (World) (Demo) (Aftermarket) (Unl)" id="2261" cloneofid="2422">
 		<category>Demos</category>
@@ -6540,7 +6541,7 @@
 	</game>
 	<game name="Pocket Camera (Japan) (Rev 1) (SGB Enhanced)" id="1012" cloneofid="0416">
 		<description>Pocket Camera (Japan) (Rev 1) (SGB Enhanced)</description>
-		<rom name="Pocket Camera (Japan) (Rev 1) (SGB Enhanced).gb" size="1048576" crc="73e8ef96" md5="fdcfe686cf4df461e870b6e53b2b5a8b" sha1="912205ea22e1dd735ed4f41d247039eebf39dddc" sha256="b179a1db02e540547f0ac78b09ebc4085a84f806a97857bc863d5ac41f07a9a2" status="verified" serial="!none"/>
+		<rom name="Pocket Camera (Japan) (Rev 1) (SGB Enhanced).gb" size="1048576" crc="73e8ef96" md5="fdcfe686cf4df461e870b6e53b2b5a8b" sha1="912205ea22e1dd735ed4f41d247039eebf39dddc" sha256="b179a1db02e540547f0ac78b09ebc4085a84f806a97857bc863d5ac41f07a9a2" status="verified"/>
 	</game>
 	<game name="Pocket Camera - Debug Game Tester - Second Impact (Japan) (Test Program) (v10.24) (SGB Enhanced)" id="2178">
 		<category>Applications</category>
@@ -7738,10 +7739,10 @@
 		<description>Shanghai Pocket (Japan) (SGB Enhanced)</description>
 		<rom name="Shanghai Pocket (Japan) (SGB Enhanced).gb" size="262144" crc="6b8eff2c" md5="c042681adbbe175b354d0abee3413219" sha1="82fe97442aa625fd36cf865d82f78b07108ede7f" sha256="d4673edc82269460cb22b4bcae3ceb5127841d0e52c45d02a1f6c7fbd38fcfb2"/>
 	</game>
-	<game name="Shapeshifter, The (World) (Aftermarket) (Unl)" id="2120">
+	<game name="Shapeshifter, The (World) (Digital) (Aftermarket) (Unl)" id="2120" cloneofid="2665">
 		<category>Games</category>
-		<description>Shapeshifter, The (World) (Aftermarket) (Unl)</description>
-		<rom name="Shapeshifter, The (World) (Aftermarket) (Unl).gb" size="1048576" crc="ef735794" md5="5da2f3f6cbdffc96c2604f0954717e15" sha1="179e69199f19b403b4c1a9675a3ee431ee570797"/>
+		<description>Shapeshifter, The (World) (Digital) (Aftermarket) (Unl)</description>
+		<rom name="Shapeshifter, The (World) (Digital) (Aftermarket) (Unl).gb" size="1048576" crc="ef735794" md5="5da2f3f6cbdffc96c2604f0954717e15" sha1="179e69199f19b403b4c1a9675a3ee431ee570797"/>
 	</game>
 	<game name="Shaq Fu (USA) (SGB Enhanced)" id="1195">
 		<description>Shaq Fu (USA) (SGB Enhanced)</description>

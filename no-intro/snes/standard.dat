@@ -4,7 +4,7 @@
 		<id>49</id>
 		<name>Nintendo - Super Nintendo Entertainment System</name>
 		<description>Nintendo - Super Nintendo Entertainment System</description>
-		<version>20261204-090533</version>
+		<version>20261210-024536</version>
 		<author>1988reload, aci68, alcoatjez, Arctic Circle System, BigFred, bikerspade, Blank, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, coraz, DarkMatterCore, DeadSkullzJr, DeriLoko3, einstein95, Flashfire42, Gefflon, Goratrix, HeroponRIkiBestest, Hiccup, Jack, jimmsu, kazumi213, Madeline, MeguCocoa, MisterSheeple, Money_114, NESBrew12, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Psychofox11, psykopat, rarenight, relax, Rifu, sCZther, ShiroeNL, SonGoku, Special T, Tauwasser, TeamEurope, togemet2, Vigi, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -13,11 +13,12 @@
 		<clrmamepro forcenodump="required"/>
 	</header>
 	<game name="[BIOS] BT GameCart (United Kingdom)" id="4626">
-		<category>Applications</category>
+		<category>Miscellaneous</category>
 		<description>[BIOS] BT GameCart (United Kingdom)</description>
 		<rom name="[BIOS] BT GameCart (United Kingdom).sfc" size="65536" crc="c21550ed" md5="08c9c5c82ed656f736cff4bd758577d6" sha1="98791428d19138c56c1f10f68565080df6712366" sha256="19dc84a136735d921651bbcddd983572348699fea3d6539250b72d6ad7bc117c"/>
 	</game>
 	<game name="[BIOS] Gateway NGUR 08 - Boot ROM (Australia)" id="4615">
+		<category>Miscellaneous</category>
 		<description>[BIOS] Gateway NGUR 08 - Boot ROM (Australia)</description>
 		<rom name="[BIOS] Gateway NGUR 08 - Boot ROM (Australia).sfc" size="32768" crc="a34bc6ed" md5="54edda4b2cf60acabdb00471d6dfca9b" sha1="01ecef7703eb2dadff29855e9a2813f0248a831c" sha256="0dee8c7b27bbc835ff54c5c92d8ac806192453ab12dfb6ffd4357d80cd9ebf57"/>
 	</game>
@@ -669,6 +670,11 @@
 		<description>Aliens vs. Predator (Japan)</description>
 		<rom name="Aliens vs. Predator (Japan).sfc" size="1048576" crc="2d5876ff" md5="9afddc507ba820be7d788dd75eb6052f" sha1="e8f13b51c7700c721a4a916e77e24429a3afb749" sha256="62f2277d953d29f4ea6d88f0004692d872a82c8651a4831248d099136b1e3ee0"/>
 	</game>
+	<game name="Alisha's Adventure (World) (Aftermarket) (Unl)" id="4633">
+		<category>Games</category>
+		<description>Alisha's Adventure (World) (Aftermarket) (Unl)</description>
+		<rom name="Alisha's Adventure (World) (Aftermarket) (Unl).sfc" size="1310720" crc="78070ab9" md5="83fe16502917c5f2cca2c4ccea1e2f4c" sha1="00bbeb931f8a37f8b09d88818423457e5297355f" sha256="a65aed8e7e57108921f5e86adf2185cec317b1825985758e24b6394ee738bc1b"/>
+	</game>
 	<game name="All-American Championship Football (Europe)" id="0092">
 		<category>Games</category>
 		<description>All-American Championship Football (Europe)</description>
@@ -723,6 +729,11 @@
 		<category>Games</category>
 		<description>Andre Agassi Tennis (USA)</description>
 		<rom name="Andre Agassi Tennis (USA).sfc" size="524288" crc="d1ae87be" md5="9ebdfa25aa896e5e3d3aec1dd8d9db07" sha1="aecc2eefe059a5914095506cecaef52ccef27862" sha256="9abb426bac62e03e4437f5a9a8455c3000042f339125cc60ae29382ae89d8493"/>
+	</game>
+	<game name="Angel Song (World) (v1.5) (Aftermarket) (Unl)" id="4634">
+		<category>Games</category>
+		<description>Angel Song (World) (v1.5) (Aftermarket) (Unl)</description>
+		<rom name="Angel Song (World) (v1.5) (Aftermarket) (Unl).sfc" size="262144" crc="daae6bdc" md5="3016c9f6c711a6d12ae0929bd76e944b" sha1="b05669896ac207522e6e10b5d6e37090f90fcceb" sha256="49dde5be927628c4273ba7914429ce6b07407d9891d0d99b5ca68d1d9ee6dde6"/>
 	</game>
 	<game name="Angelique (Japan)" id="0101">
 		<category>Games</category>
@@ -1756,6 +1767,11 @@
 		<description>Blazing Skies (Europe)</description>
 		<rom name="Blazing Skies (Europe).sfc" size="524288" crc="beb16e2d" md5="37a3400b6c9ddb34d8b47301817de59e" sha1="9fef44a31c73b505d267868ff2091aea4c4f584c" sha256="d0548ea5fe0cb633d7d29a85a985255354846678f40a64135c3142fa18792098" status="verified"/>
 	</game>
+	<game name="BlissFire (World) (Aftermarket) (Unl)" id="4635">
+		<category>Games</category>
+		<description>BlissFire (World) (Aftermarket) (Unl)</description>
+		<rom name="BlissFire (World) (Aftermarket) (Unl).sfc" size="1048576" crc="f51726d4" md5="b00274cc53466a66d4945bbccfe0ac45" sha1="1cd060ec374b780d0ca369e061a95d5d2cbe488c" sha256="9c714f3153cecfa206ca23c71e66042e3d2772c362ea8be0c1a0342b3573f920"/>
+	</game>
 	<game name="Block Kuzushi (Japan)" id="0260">
 		<category>Games</category>
 		<description>Block Kuzushi (Japan)</description>
@@ -1865,6 +1881,11 @@
 		<category>Preproduction</category>
 		<description>Borderline (World) (Beta) (Aftermarket) (Unl)</description>
 		<rom name="Borderline (World) (Beta) (Aftermarket) (Unl).sfc" size="524288" crc="1a7b48a7" md5="39232b6f21e12b1512b2c28f6f6bb8cf" sha1="2b70adf56c16dd9a896448814c351633c2e9a1d8" sha256="02427df977055c8166d5aaee1d2372542cf9e4de62cc9503bbfda792af693e6c"/>
+	</game>
+	<game name="Boulder Dash (World) (Aftermarket) (Pirate)" id="4630">
+		<category>Games</category>
+		<description>Boulder Dash (World) (Aftermarket) (Pirate)</description>
+		<rom name="Boulder Dash (World) (Aftermarket) (Pirate).sfc" size="2097152" crc="c37b4f3a" md5="560e73c737ec6f32d45189982150d433" sha1="bbf0646fe39dcffff9239e27a91b0dee25a1e3da" sha256="7dfebd8daa0c593a6f325286daacd8445ab49bbb50d743b76fde121121ef7b38"/>
 	</game>
 	<game name="Bounty Sword (Japan)" id="0275">
 		<category>Games</category>
@@ -3281,9 +3302,11 @@
 		<description>Daisenryaku Expert WWII - War in Europe (Japan)</description>
 		<rom name="Daisenryaku Expert WWII - War in Europe (Japan).sfc" size="2097152" crc="4cd45939" md5="812c6119d209925116a0903d7dc92102" sha1="142d2529d9045856d554c567baef27e4668bb2ad" sha256="12d86886648e965381c92e02e1b32254d170d35f0596abd95a582bb7c659eb67"/>
 	</game>
-	<game name="Dangerous Dave (USA) (v0.1) (Aftermarket) (Unl)" id="4616">
-		<description>Dangerous Dave (USA) (v0.1) (Aftermarket) (Unl)</description>
-		<rom name="Dangerous Dave (USA) (v0.1) (Aftermarket) (Unl).sfc" size="1048576" crc="11333e54" md5="1f5f3f73e52b6783671feedef8ac871c" sha1="c0ad62eb0d86d8a8a83067c577c9cc29be825638" sha256="9543464079c9645b0463bc1d59125b72dc6c69bd25cdfd6752771cd723350037"/>
+	<game name="Dangerous Dave (World) (Proto) (Aftermarket) (Unl)" id="4616">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Dangerous Dave (World) (Proto) (Aftermarket) (Unl)</description>
+		<rom name="Dangerous Dave (World) (Proto) (Aftermarket) (Unl).sfc" size="1048576" crc="11333e54" md5="1f5f3f73e52b6783671feedef8ac871c" sha1="c0ad62eb0d86d8a8a83067c577c9cc29be825638" sha256="9543464079c9645b0463bc1d59125b72dc6c69bd25cdfd6752771cd723350037"/>
 	</game>
 	<game name="Darius Force (Japan) (En)" id="0527" cloneofid="2796">
 		<category>Games</category>
@@ -3340,6 +3363,11 @@
 		<category>Games</category>
 		<description>Dark Law - Meaning of Death (Japan)</description>
 		<rom name="Dark Law - Meaning of Death (Japan).sfc" size="4194304" crc="125a0c22" md5="d58849487d0ab3038f5f9cc38efc8602" sha1="a4312636bfac45a21b3e2f4475e5db622e9fc0e3" sha256="6c1749b24124f74d3aceefa24297b836b6ee7598fc2094f4d065b3c762c898a4" status="verified"/>
+	</game>
+	<game name="Dark Walls (World) (Aftermarket) (Unl)" id="4636">
+		<category>Games</category>
+		<description>Dark Walls (World) (Aftermarket) (Unl)</description>
+		<rom name="Dark Walls (World) (Aftermarket) (Unl).sfc" size="524288" crc="ede311d7" md5="3cd372074d5582ba65233339ef1fb3e4" sha1="47938a8bacde70494596d23cdd8d5f361384b1f7" sha256="a0a02051092e275dd3757271d5b45c728cc8515d69a7ff309c0d7caeabe7baaf"/>
 	</game>
 	<game name="Date Kimiko no Virtual Tennis (Japan)" id="0534">
 		<category>Games</category>
@@ -4613,6 +4641,11 @@
 		<category>Games</category>
 		<description>Estpolis Denki II (Japan)</description>
 		<rom name="Estpolis Denki II (Japan).sfc" size="2621440" crc="d9665bbc" md5="18567d21df6a95a7b52029d250bac721" sha1="fb532e487094037aba6cffa0f3d922383e73cb5f" sha256="f62df5ffda3047b2d7717cb49be1029defa0de28191a8c66e380d1c9adbebc6f" status="verified"/>
+	</game>
+	<game name="Eternal Sunshine of the Spotless Mind (World) (Aftermarket) (Unl)" id="4632">
+		<category>Games</category>
+		<description>Eternal Sunshine of the Spotless Mind (World) (Aftermarket) (Unl)</description>
+		<rom name="Eternal Sunshine of the Spotless Mind (World) (Aftermarket) (Unl).sfc" size="8388608" crc="e77425cd" md5="6368e131ac10bc2e3b74150c41e72490" sha1="adeea4c3c98297e84c0f85901961972f91c25b47" sha256="03c7dea4d13766eae93d886af05b080b74466fdd5f0a11b28b06822cb0636dc7"/>
 	</game>
 	<game name="Eurit (USA) (Proto)" id="0725">
 		<category>Games</category>
@@ -6736,6 +6769,11 @@
 		<category>Games</category>
 		<description>Home Improvement - Power Tool Pursuit! (USA)</description>
 		<rom name="Home Improvement - Power Tool Pursuit! (USA).sfc" size="1572864" crc="fa698c31" md5="c9a7bdedd316eb187ef2154ec6c17126" sha1="6675e639623eb8add706d56d9733e8ca776b77d4" sha256="48a3ac52e2c9128abc2dc60e07817a51898e8a93be0d51d6f541a8635263a089" status="verified"/>
+	</game>
+	<game name="Homestar Runner - The Missing Awesome (World) (Aftermarket) (Unl)" id="4631">
+		<category>Games</category>
+		<description>Homestar Runner - The Missing Awesome (World) (Aftermarket) (Unl)</description>
+		<rom name="Homestar Runner - The Missing Awesome (World) (Aftermarket) (Unl).sfc" size="4194304" crc="239771d0" md5="d6dd7a59a903080f8273bec711742009" sha1="e43a0cec94bd113b37cc1b00dec69ad92c9ea916" sha256="32ee1da5f4bdd24b336b133bbbf7ebc64226a4ec21068ba0846eb66a4fe8075f"/>
 	</game>
 	<game name="Hong Kong '97 (Japan) (En,Ja,Zh-Hant) (Unl)" id="3932" cloneofid="3933">
 		<category>Games</category>
@@ -14580,6 +14618,16 @@
 		<description>Sanspo Fishing - Keiryuu Ou (Japan)</description>
 		<rom name="Sanspo Fishing - Keiryuu Ou (Japan).sfc" size="1310720" crc="c7eeb640" md5="daf9a33976a400d861dbb2cc28f2a1da" sha1="9eca7c9007a0b4b1e3078a84f111cb5226e61b99" sha256="ff7659105d87a8cb5b4dc3ec54c72fd69288b3a027888c0f3e4487371ff76efc"/>
 	</game>
+	<game name="Santa's Christmas Panic (World) (v1.1.1) (Aftermarket) (Unl)" id="4628">
+		<category>Games</category>
+		<description>Santa's Christmas Panic (World) (v1.1.1) (Aftermarket) (Unl)</description>
+		<rom name="Santa's Christmas Panic (World) (v1.1.1) (Aftermarket) (Unl).sfc" size="524288" crc="98b6bdbc" md5="be172c63dceb02449d27dc9a1c7181a9" sha1="27ef6d1bc8a80a60f292826a2a8666ffbc407a1e" sha256="337fcf855ae0fbdf1cf7401afd00f5456c010bfe1621eb9961e638eb290f0e60"/>
+	</game>
+	<game name="Santa's Christmas Panic (World) (v1.1) (Aftermarket) (Unl)" id="4629" cloneofid="4628">
+		<category>Games</category>
+		<description>Santa's Christmas Panic (World) (v1.1) (Aftermarket) (Unl)</description>
+		<rom name="Santa's Christmas Panic (World) (v1.1) (Aftermarket) (Unl).sfc" size="524288" crc="d85fc10e" md5="c8ee17ed87f8162bc4e139a1381866f9" sha1="23621ca255fcc3b50505381cb414162341f0b8f7" sha256="3450b0a46bee2f269062d948e4f12cfa66c02cdf2d14b30887f71d167462dbad"/>
+	</game>
 	<game name="Saturday Night Slam Masters (Europe)" id="2232">
 		<category>Games</category>
 		<description>Saturday Night Slam Masters (Europe)</description>
@@ -16645,21 +16693,29 @@
 		<description>Sunset Riders (USA)</description>
 		<rom name="Sunset Riders (USA).sfc" size="1048576" crc="52ada404" md5="1e1b47d5e5b0d9faa5447273a52fc6ea" sha1="50f0d77323a5967aa329c72e7a2d926ed158f667" sha256="e9c406d4f773697b9b671e7ddf2207c9d0ab242d7f23e502cdd453fbb264d392" status="verified"/>
 	</game>
-	<game name="Supaplex (World) (v0.1) (Aftermarket) (Unl)" id="4617">
-		<description>Supaplex (World) (v0.1) (Aftermarket) (Unl)</description>
-		<rom name="Supaplex (World) (v0.1) (Aftermarket) (Unl).sfc" size="4194304" crc="1abfa83e" md5="03f27d7870da6cec0e1bd82f6983e898" sha1="36fabb1bee2f30ec2214a198a6741a43bb2a7dee" sha256="28244ea30d887598894f7de5210c46fcce06e6ae3b7d3d78e9da77ccedb84d3d"/>
+	<game name="Supaplex (World) (Proto 1) (Aftermarket) (Unl)" id="4617" cloneofid="4620">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Supaplex (World) (Proto 1) (Aftermarket) (Unl)</description>
+		<rom name="Supaplex (World) (Proto 1) (Aftermarket) (Unl).sfc" size="4194304" crc="1abfa83e" md5="03f27d7870da6cec0e1bd82f6983e898" sha1="36fabb1bee2f30ec2214a198a6741a43bb2a7dee" sha256="28244ea30d887598894f7de5210c46fcce06e6ae3b7d3d78e9da77ccedb84d3d"/>
 	</game>
-	<game name="Supaplex (World) (v0.2) (Aftermarket) (Unl)" id="4618">
-		<description>Supaplex (World) (v0.2) (Aftermarket) (Unl)</description>
-		<rom name="Supaplex (World) (v0.2) (Aftermarket) (Unl).sfc" size="4194304" crc="146e59dc" md5="b387e6b91b95bb1db51990c7ed814c4d" sha1="7e7907efdd58c3fccac6f0aefbc4563b32b2e25c" sha256="e25e6f9dc61b15d3614a2ab17149d91573db981fbdf966506c8f0256a7a06b6d"/>
+	<game name="Supaplex (World) (Proto 2) (Aftermarket) (Unl)" id="4618" cloneofid="4620">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Supaplex (World) (Proto 2) (Aftermarket) (Unl)</description>
+		<rom name="Supaplex (World) (Proto 2) (Aftermarket) (Unl).sfc" size="4194304" crc="146e59dc" md5="b387e6b91b95bb1db51990c7ed814c4d" sha1="7e7907efdd58c3fccac6f0aefbc4563b32b2e25c" sha256="e25e6f9dc61b15d3614a2ab17149d91573db981fbdf966506c8f0256a7a06b6d"/>
 	</game>
-	<game name="Supaplex (World) (v0.3) (Aftermarket) (Unl)" id="4619">
-		<description>Supaplex (World) (v0.3) (Aftermarket) (Unl)</description>
-		<rom name="Supaplex (World) (v0.3) (Aftermarket) (Unl).sfc" size="4194304" crc="8e68ed72" md5="f1eabf56f5c5e3d78e281af4f6d575ac" sha1="42254db2a1836df16ee2510b7733f10b4756d06e" sha256="544ce96f8026c678cc8753ee445e2800285dd01d438945e73dfc98c6c716fa89"/>
+	<game name="Supaplex (World) (Proto 3) (Aftermarket) (Unl)" id="4619" cloneofid="4620">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Supaplex (World) (Proto 3) (Aftermarket) (Unl)</description>
+		<rom name="Supaplex (World) (Proto 3) (Aftermarket) (Unl).sfc" size="4194304" crc="8e68ed72" md5="f1eabf56f5c5e3d78e281af4f6d575ac" sha1="42254db2a1836df16ee2510b7733f10b4756d06e" sha256="544ce96f8026c678cc8753ee445e2800285dd01d438945e73dfc98c6c716fa89"/>
 	</game>
-	<game name="Supaplex (World) (v0.4) (Aftermarket) (Unl)" id="4620">
-		<description>Supaplex (World) (v0.4) (Aftermarket) (Unl)</description>
-		<rom name="Supaplex (World) (v0.4) (Aftermarket) (Unl).sfc" size="4194304" crc="53ac956d" md5="962c3173acd0457c2a559dc2d814f6fd" sha1="13058ca832f9e9e10b691b57e302708e2f617be4" sha256="723179fe5e2dd2dd537fbfc2f8e323a80ab5b6710bf1f11fe17a7ddfc146c0c6"/>
+	<game name="Supaplex (World) (Proto 4) (Aftermarket) (Unl)" id="4620">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Supaplex (World) (Proto 4) (Aftermarket) (Unl)</description>
+		<rom name="Supaplex (World) (Proto 4) (Aftermarket) (Unl).sfc" size="4194304" crc="53ac956d" md5="962c3173acd0457c2a559dc2d814f6fd" sha1="13058ca832f9e9e10b691b57e302708e2f617be4" sha256="723179fe5e2dd2dd537fbfc2f8e323a80ab5b6710bf1f11fe17a7ddfc146c0c6"/>
 	</game>
 	<game name="Supapoon (Japan)" id="2539">
 		<category>Games</category>
@@ -22149,10 +22205,10 @@
 		<description>Yamaneko Bubsy no Daibouken (Japan)</description>
 		<rom name="Yamaneko Bubsy no Daibouken (Japan).sfc" size="2097152" crc="90387380" md5="8bf2df33ae23be071bdf429458ab6631" sha1="ac97af97cf69a1d958457d7d8248f663cb0d1d18" sha256="c06e3c14a2f73180a7a6ff50ee76790c4542d58e8994bb3fae06412f7303d089"/>
 	</game>
-	<game name="Yamaneko Bubsy no Daibouken (World) (The Purrfect Collection)" id="4608" cloneofid="0354">
+	<game name="Yamaneko Bubsy no Daibouken (Japan) (The Purrfect Collection)" id="4608" cloneofid="0354">
 		<category>Games</category>
-		<description>Yamaneko Bubsy no Daibouken (World) (The Purrfect Collection)</description>
-		<rom name="Yamaneko Bubsy no Daibouken (World) (The Purrfect Collection).sfc" size="2097152" crc="2ccf2681" md5="acef13f027de29098660d7b9ce4366f5" sha1="02ba5662fb33e846e6160a95735312b8c45881a6" sha256="d4fc45eaa6ed6df4b9d36f757901cfc0d38b3c561d7f47040e36e8ce9bf32ad3" status="verified"/>
+		<description>Yamaneko Bubsy no Daibouken (Japan) (The Purrfect Collection)</description>
+		<rom name="Yamaneko Bubsy no Daibouken (Japan) (The Purrfect Collection).sfc" size="2097152" crc="2ccf2681" md5="acef13f027de29098660d7b9ce4366f5" sha1="02ba5662fb33e846e6160a95735312b8c45881a6" sha256="d4fc45eaa6ed6df4b9d36f757901cfc0d38b3c561d7f47040e36e8ce9bf32ad3" status="verified"/>
 	</game>
 	<game name="Yo-Yo Shuriken (World) (Aftermarket) (Unl)" id="3993">
 		<description>Yo-Yo Shuriken (World) (Aftermarket) (Unl)</description>

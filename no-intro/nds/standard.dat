@@ -4,7 +4,7 @@
 		<id>28</id>
 		<name>Nintendo - Nintendo DS (Decrypted)</name>
 		<description>Nintendo - Nintendo DS (Decrypted)</description>
-		<version>20261207-210240</version>
+		<version>20261210-070640</version>
 		<author>1988reload, aci68, ajshell1, Arctic Circle System, Aringon, asapy, Baronluigi, Bent, buckwheat, C. V. Reynolds, chillerecke, Connie, coraz, darthcloud, Datman, DeadSkullzJr, Densetsu, DeriLoko3, diego-rbb, DirkDagger, einstein95, Flashfire42, Fonix, fuzzball, Gefflon, Hiccup, hydr0x, iAmGhost, Icyelut, InternalLoss, Jhon591, jimmsu, Just001Kim, kaos, kazumi213, Kirtai, leekindo, Lesserkuma, Liam, MaxG, MeguCocoa, michal99, MisterSheeple, Money_114, Mr.K, NGEfreak, nhlay, niemand, nnssxx, NovaAurora, number, NWPlayer123, omonim2007, Powerpuff, PPLToast, Prominos, Psychofox11, psykopat, rarenight, relax, RetroGamer, Rifu, root, scorp256, Sir VG, smesgr, SonGoku, Tauwasser, TBemme, Tescu, ToeKnee, togemet2, Tori, u53r123, ufocrossing, UnlockerPT, Vallaine01, Vigi, Whovian9369, Xenirina, xprism, xuom2, zg</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -8922,8 +8922,9 @@
 		<rom name="Flips 8 Book Pack - Enid Blyton - The Adventure Series (Europe).nds" size="8388608" crc="9fff3840" md5="cc218ada00a4f3a6f86db34054ec6251" sha1="47de5e5ecd0ce5789b9ea1ad11918333188ff254" serial="BFQP"/>
 	</game>
 	<game name="Flips 8 Book Pack - Too Ghoul for School (Europe)" id="4522">
+		<category>Games</category>
 		<description>Flips 8 Book Pack - Too Ghoul for School (Europe)</description>
-		<rom name="Flips 8 Book Pack - Too Ghoul for School (Europe).nds" size="8388608" crc="811044ad" md5="9f3347a3d4c680993b47be27ccb9c283" sha1="83ff70e475a1ba85dcf9105045ca3b78e4767f41" serial="BF9P"/>
+		<rom name="Flips 8 Book Pack - Too Ghoul for School (Europe).nds" size="8388608" crc="811044ad" md5="9f3347a3d4c680993b47be27ccb9c283" sha1="83ff70e475a1ba85dcf9105045ca3b78e4767f41" sha256="0cc470b75eb06b0f32f585d41c9ec3d0f049f83f73fda6d361442c334ea4f5b5" status="verified" serial="BF9P"/>
 	</game>
 	<game name="Florist Shop (USA)" id="5137">
 		<description>Florist Shop (USA)</description>
@@ -17088,6 +17089,7 @@
 		<rom name="Marvel Super Hero Squad (Europe) (Es,It).nds" size="67108864" crc="2e227618" md5="56c7f726709c29a3c11ce0f0f02df48a" sha1="ed86418138fbd98d6afec4760936531d62c8de9f" serial="BMUY"/>
 	</game>
 	<game name="Marvel Super Hero Squad (Europe) (En,Fr,De,Nl)" id="4339">
+		<category>Games</category>
 		<description>Marvel Super Hero Squad (Europe) (En,Fr,De,Nl)</description>
 		<rom name="Marvel Super Hero Squad (Europe) (En,Fr,De,Nl).nds" size="67108864" crc="274407f9" md5="62eb0eb0733b678b1af951dee2edfb95" sha1="6b78013c3f972d0eb45a46e7d149f88238567b2e" sha256="208d283f5b2fea8b865696ad71c03c5b00d22b96eb135e7047824c4f0a9e8513" status="verified" serial="BMUP"/>
 	</game>
