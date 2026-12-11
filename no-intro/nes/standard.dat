@@ -4,7 +4,7 @@
 		<id>45</id>
 		<name>Nintendo - Nintendo Entertainment System (Headered)</name>
 		<description>Nintendo - Nintendo Entertainment System (Headered)</description>
-		<version>20261206-044928</version>
+		<version>20261211-014015</version>
 		<author>1988reload, aci68, Arctic Circle System, Aringon, baldjared, BigFred, bikerspade, BitLooter, Blank, BlueMoon, buckwheat, Bumpfi, C. V. Reynolds, chillerecke, DeadSkullzJr, DeriLoko3, EggmanPEI, einstein95, fuzzball, Gefflon, Goratrix, Hiccup, Jack, jimmsu, Just001Kim, kazumi213, Lesserkuma, Madeline, MisterSheeple, Money_114, NESBrew12, niemand, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Psychofox11, psykopat, rarenight, relax, RetroUprising, Rifu, sCZther, ShiroeNL, smesgr, SonGoku, Special T, Tauwasser, ToeKnee, togemet2, UnlockerPT, Vigi, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -204,10 +204,10 @@
 		<description>1992 Gaishi 190-in-1 Hua Mian Xuan Guan (Asia) (En) (Pirate)</description>
 		<rom name="1992 Gaishi 190-in-1 Hua Mian Xuan Guan (Asia) (En) (Pirate).nes" size="655376" crc="90fd6513" md5="f98b62a1ac309db7f8fff4003f372e5a" sha1="200c9ef67835ba9e0c8c8147980e3f2c435b302b" sha256="71dbc2a347065bbfaf5f0c3626655dc5abe68542bf254c0fa315e1160e0e92a8" header="4E 45 53 1A 28 00 20 F8 30 00 00 07 00 00 00 01"/>
 	</game>
-	<game name="1993 290-in-1 (Asia) (En) (Pirate) [UNDUMPED]" id="4819">
+	<game name="1993 290-in-1 (Asia) (En) (Pirate)" id="4819">
 		<category>Games</category>
-		<description>1993 290-in-1 (Asia) (En) (Pirate) [UNDUMPED]</description>
-		<rom name="1993 290-in-1 (Asia) (En) (Pirate) [UNDUMPED]" status="nodump"/>
+		<description>1993 290-in-1 (Asia) (En) (Pirate)</description>
+		<rom name="1993 290-in-1 (Asia) (En) (Pirate).nes" size="196624" crc="1cb54ee3" md5="ddacb2c357401f2d0e2bda0bf00964c3" sha1="b2116c778167511157b76dd66a6b70f562b59d61" sha256="48862c17924741c886c87693716e366fbf3b9a5b7373879536afa44881bf8fd0" header="4E 45 53 1A 08 08 50 D8 00 00 00 00 00 00 00 2A"/>
 	</game>
 	<game name="1995 Super Value Collection 2-in-1 (Asia) (En) (Pirate)" id="5531">
 		<category>Games</category>
@@ -5776,9 +5776,10 @@
 		<description>Crystal Castles (USA) (Atari Flashback) (Aftermarket) (Unl)</description>
 		<rom name="Crystal Castles (USA) (Atari Flashback) (Aftermarket) (Unl).nes" size="65552" crc="2f8502c9" md5="d82066ac600f99aec1b70fed3de48b5a" sha1="cba1e98efd9cbf4f9d545f11c5faf34226e73d0a" sha256="58e30d950fda72fa33406364afab22d5e18bc54f7307ea0df4754202f4645f38" header="4E 45 53 1A 04 00 40 08 00 00 00 07 00 00 00 01"/>
 	</game>
-	<game name="Crystal Commando (Korea) (En) (Unl)" id="2796" cloneofid="0458">
-		<description>Crystal Commando (Korea) (En) (Unl)</description>
-		<rom name="Crystal Commando (Korea) (En) (Unl).nes" size="98320" crc="412b6b0a" md5="b98239fe60d3811bb5cc3a04675aa07c" sha1="2f29dd2edf8bbd8576dca64b55ae4ec692415037" sha256="8d32d5906ad6fc5eb33a3d68dfa84ffa857e218f6b724d4fba1164458fa19cf7" header="4E 45 53 1A 04 04 B1 08 00 00 00 00 00 00 00 01"/>
+	<game name="Crystal Commando (Korea) (En) (Unl) [b]" id="2796" cloneofid="0458">
+		<description>Crystal Commando (Korea) (En) (Unl) [b]</description>
+		<rom name="Crystal Commando (Korea) (En) (Unl) [b].nes" size="98320" crc="412b6b0a" md5="b98239fe60d3811bb5cc3a04675aa07c" sha1="2f29dd2edf8bbd8576dca64b55ae4ec692415037" sha256="8d32d5906ad6fc5eb33a3d68dfa84ffa857e218f6b724d4fba1164458fa19cf7" status="baddump" header="4E 45 53 1A 04 04 B1 08 00 00 00 00 00 00 00 01"/>
+		<rom name="Crystal Commando (Korea) (En) (Unl).nes" size="98320" crc="3371f3dc" md5="bce4c6af2e4f3a1c2b3a3cb4674177c3" sha1="0089d58577cda1f429b6111daa821b71d89081be" sha256="231e6a6222ed3f77510cd39cb02f9acc9e7b46bae1ad6e72fb032245ec5614e7" header="4E 45 53 1A 04 04 B1 08 00 00 00 00 00 00 00 01"/>
 	</game>
 	<game name="Crystal Mines (USA) (Unl)" id="0458">
 		<category>Games</category>
@@ -23736,10 +23737,10 @@
 		<description>Super Gun Game 12-in-1 (Asia) (En,Ja) (AA1201) (Aftermarket) (Pirate)</description>
 		<rom name="Super Gun Game 12-in-1 (Asia) (En,Ja) (AA1201) (Aftermarket) (Pirate).nes" size="1048592" crc="1e031d62" md5="78ba73d377585e1eb90175571fef69fc" sha1="a18e6db697a68aec4814aa2d0532ef0c382564bf" sha256="c7a4c061467a1d5a22d78654b69bba47889330bd4e0ba3b15f287808bcfd12b2" header="4E 45 53 1A 20 40 C0 08 01 00 00 00 00 00 00 2A"/>
 	</game>
-	<game name="Super Gun Game 1992 Puzzle Edition 36-in-1 (China) (Pirate) [UNDUMPED]" id="4771">
+	<game name="Super Gun Game 1992 Puzzle Edition 36-in-1 (China) (En) (Pirate)" id="4771">
 		<category>Games</category>
-		<description>Super Gun Game 1992 Puzzle Edition 36-in-1 (China) (Pirate) [UNDUMPED]</description>
-		<rom name="Super Gun Game 1992 Puzzle Edition 36-in-1 (China) (Pirate) [UNDUMPED]" status="nodump"/>
+		<description>Super Gun Game 1992 Puzzle Edition 36-in-1 (China) (En) (Pirate)</description>
+		<rom name="Super Gun Game 1992 Puzzle Edition 36-in-1 (China) (En) (Pirate).nes" size="196624" crc="83065e92" md5="a51e8906cf8c33ee7b44054462bfb1ea" sha1="7a86fca32ca5b3003dc77dd73945f6be5d232201" sha256="8a32b8e2da17c3b6ffa2ffb0563ca48af5a22bce16ebb157a40528c1ec01352d" header="4E 45 53 1A 08 08 A0 48 02 00 00 00 00 00 00 2A"/>
 	</game>
 	<game name="Super Hang-On (China) (Pirate)" id="5437" cloneofid="1780">
 		<category>Games</category>
@@ -28892,6 +28893,12 @@
 		<description>Accession (World) (Demo) (Byte-Off V) (Aftermarket) (Unl)</description>
 		<rom name="Accession (World) (Demo) (Byte-Off V) (Aftermarket) (Unl).nes" size="524304" crc="6D0D0B54" md5="01ea8a1c26c1fed00f0bc0c337b68fdb" sha1="401253b247f150c1d979577a8ff72d0acf3cfbeb" sha256="9c43c090ec75827d2ba7cda014b47ff379d2fc1187765efc541c39e2ca0839d1" header="4E 45 53 1A 20 00 E1 18 10 00 00 09 00 00 00 01"/>
 	</game>
+	<game name="Action 52 (Europe) (Sample) (Unl)" id="8703" cloneofid="5352">
+		<category>Games</category>
+		<category>Preproduction</category>
+		<description>Action 52 (Europe) (Sample) (Unl)</description>
+		<rom name="Action 52 (Europe) (Sample) (Unl).nes" size="1572880" crc="2f1a0a70" md5="a67becf4d70c9d4c3efe0a63539dbb36" sha1="42af01611101cb20fa0aef886c3dfae06d675809" sha256="6b5ffe9cbd616851831c0b5f6d46e79a5c7a6f8270854a794255fb2ca88337e1" header="4E 45 53 1A 40 40 10 E8 00 00 00 00 01 00 00 01"/>
+	</game>
 	<game name="Adam Cubed - Adams Internal Turmoil (World) (Demo) (Aftermarket) (Unl)" id="8308">
 		<category>Games</category>
 		<category>Preproduction</category>
@@ -30164,19 +30171,19 @@
 		<description>Caveman Ninja (USA) (Beta)</description>
 		<rom name="Caveman Ninja (USA) (Beta).nes" size="262160" crc="5e350e1f" md5="f120478c9854c237ed97151c7e230ddb" sha1="2c042c3f0ad6eaae206fc9a003b7bfcb876e41d3" sha256="76adec97419a16721dc07f11177a84c287b8ffebf1d69dc06e828cb5033b0b2e" header="4E 45 53 1A 08 10 40 08 00 00 00 00 00 00 00 01"/>
 	</game>
-	<game name="Cease &amp; Desist (World) (Demo) (2025-12-12) (Aftermarket) (Unl)" id="8321" cloneofid="8554">
+	<game name="Cease &amp; Desist (World) (Demo) (2025-12-12) (Aftermarket) (Unl)" id="8321" cloneofid="8704">
 		<category>Demos</category>
 		<category>Games</category>
 		<description>Cease &amp; Desist (World) (Demo) (2025-12-12) (Aftermarket) (Unl)</description>
 		<rom name="Cease &amp; Desist (World) (Demo) (2025-12-12) (Aftermarket) (Unl).nes" size="524304" crc="0f99ba98" md5="8e468bf1832c5cf4f76ab3b0d649c880" sha1="79c722efcc41ae470095a1c281c06c414bf118a7" sha256="56ceaea9739124d515a11b07ee1dfc123a5b826bf47d28328db11e80e52e4360" header="4E 45 53 1A 20 00 42 08 00 00 70 09 00 00 00 01"/>
 	</game>
-	<game name="Cease &amp; Desist (World) (Demo) (2026-03-11) (Aftermarket) (Unl)" id="8473" cloneofid="8554">
+	<game name="Cease &amp; Desist (World) (Demo) (2026-03-11) (Aftermarket) (Unl)" id="8473" cloneofid="8704">
 		<category>Demos</category>
 		<category>Games</category>
 		<description>Cease &amp; Desist (World) (Demo) (2026-03-11) (Aftermarket) (Unl)</description>
 		<rom name="Cease &amp; Desist (World) (Demo) (2026-03-11) (Aftermarket) (Unl).nes" size="524304" crc="b85f7a72" md5="dbd4e822675552be4bc228cc22063417" sha1="358b49acd838570e371c7438802a534a376f0846" sha256="8046f11204807762c9b2af8885e572f9b7a6ac478252882e386e4f70418c5127" header="4E 45 53 1A 20 00 42 08 00 00 70 09 00 00 00 01"/>
 	</game>
-	<game name="Cease &amp; Desist (World) (Demo) (2026-03-12) (Aftermarket) (Unl)" id="8554">
+	<game name="Cease &amp; Desist (World) (Demo) (2026-03-12) (Aftermarket) (Unl)" id="8554" cloneofid="8704">
 		<category>Demos</category>
 		<category>Games</category>
 		<description>Cease &amp; Desist (World) (Demo) (2026-03-12) (Aftermarket) (Unl)</description>
@@ -32184,10 +32191,10 @@
 		<description>Galibot, Le (World) (Fr) (v1.03) (Aftermarket) (Unl)</description>
 		<rom name="Galibot, Le (World) (Fr) (v1.03) (Aftermarket) (Unl).nes" size="524304" crc="E1EC56CB" md5="a4a6093e2da22b923ef317ed512516ef" sha1="adf7322b0769f0fb6b40342f328208d5e2576a36" sha256="d505af2bae5d08dcb4b4898eaa75014f50135d2b9d11543cca3cf7294ed382bb" header="4E 45 53 1A 20 00 E1 18 10 00 00 09 00 00 00 01"/>
 	</game>
-	<game name="GameOnExpo Retro Championships 2015 (USA) (Aftermarket) (Unl)" id="6578">
+	<game name="Game On Expo Retro Championships 2015 (USA) (Aftermarket) (Unl)" id="6578">
 		<category>Games</category>
-		<description>GameOnExpo Retro Championships 2015 (USA) (Aftermarket) (Unl)</description>
-		<rom name="GameOnExpo Retro Championships 2015 (USA) (Aftermarket) (Unl).nes" size="131088" crc="4c72fa5f" md5="3b3427b5c8f070046b9fbf7ec69a0922" sha1="1888ce9737711589ef105ae629b486bae4b0ed34" sha256="14c98fd2a1299b4fddd740c3c3d6262c46ffe15108d691fa070aacccc6cd5403" header="4E 45 53 1A 08 00 20 08 20 00 00 07 00 00 00 01"/>
+		<description>Game On Expo Retro Championships 2015 (USA) (Aftermarket) (Unl)</description>
+		<rom name="Game On Expo Retro Championships 2015 (USA) (Aftermarket) (Unl).nes" size="131088" crc="4c72fa5f" md5="3b3427b5c8f070046b9fbf7ec69a0922" sha1="1888ce9737711589ef105ae629b486bae4b0ed34" sha256="14c98fd2a1299b4fddd740c3c3d6262c46ffe15108d691fa070aacccc6cd5403" header="4E 45 53 1A 08 00 20 08 20 00 00 07 00 00 00 01"/>
 	</game>
 	<game name="Ganbare Goemon 2 (Japan) (Wii Virtual Console)" id="7955" cloneofid="0820">
 		<category>Games</category>
