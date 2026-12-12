@@ -4,7 +4,7 @@
 		<id>32</id>
 		<name>Sega - Mega Drive - Genesis</name>
 		<description>Sega - Mega Drive - Genesis</description>
-		<version>20261210-203540</version>
+		<version>20261211-235427</version>
 		<author>1988reload, Arctic Circle System, Aringon, baldjared, BigFred, bikerspade, BitLooter, BlueMoon, buckwheat, C. V. Reynolds, coraz, dead_screem, DeadSkullzJr, Densetsu, DeriLoko3, EggmanPEI, einstein95, ElBarto, Flashfire42, Gefflon, gigadeath, Goratrix, Hiccup, Jack, Madeline, MeguCocoa, Money_114, niemand, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, Prominos, Psychofox11, psykopat, rarenight, relax, RetroUprising, Rifu, root, sCZther, ShiroeNL, smesgr, SonGoku, Special T, sunbeam, Tauwasser, TeamEurope, Vigi, xNo, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -5105,10 +5105,15 @@
 		<description>Dynamite Duke (World) (Beta)</description>
 		<rom name="Dynamite Duke (World) (Beta).md" size="524288" crc="7d2cd95c" md5="6585dae73507f0dd1139b81d5b40d858" sha1="712ef5cfd9dadb78f2c16c40dcb4d15848f3f6a6" sha256="71b61bb7756c4f7826aa3a1b6979679aed895f16dba7fd5be4895bd8dc80cf64" serial="00004038-00"/>
 	</game>
-	<game name="Dynamite Dux (World) (Aftermarket) (Pirate)" id="4154">
+	<game name="Dynamite Dux (World) (Aftermarket) (Pirate)" id="4154" cloneofid="4160">
 		<category>Games</category>
 		<description>Dynamite Dux (World) (Aftermarket) (Pirate)</description>
 		<rom name="Dynamite Dux (World) (Aftermarket) (Pirate).md" size="4194304" crc="daf3bd56" md5="6e1e000390ed7cd1b43656118907df51" sha1="c1e6b39125a37388a499d8a2775f2c259fec9e9b" sha256="ae8698e58a327bf6e562cd6869702481dae05911e94b713e1e9939f4a0f4fade" serial="00000000-00"/>
+	</game>
+	<game name="Dynamite Dux (World) (v1.1) (Aftermarket) (Pirate)" id="4160">
+		<category>Games</category>
+		<description>Dynamite Dux (World) (v1.1) (Aftermarket) (Pirate)</description>
+		<rom name="Dynamite Dux (World) (v1.1) (Aftermarket) (Pirate).md" size="4194304" crc="7e3e2355" md5="a00d06eac7efd74827763217ce61eec4" sha1="a82ecf49b2115442b5712aaf888a94e2c3a5823d" sha256="aeef80c2a6c8f0cffa1ec4d0693b71817ed5736f18b3027b2af4eb8d64cdb7ab" serial="00000000-00"/>
 	</game>
 	<game name="Dynamite Headdy (Japan)" id="0408" cloneofid="0410">
 		<category>Games</category>
@@ -12696,11 +12701,11 @@
 		<description>Pirates of the Caribbean - On Stranger Tides (Russia) (Aftermarket) (Unl)</description>
 		<rom name="Pirates of the Caribbean - On Stranger Tides (Russia) (Aftermarket) (Unl).md" size="1048576" crc="63c90c7c" md5="49898d849c9bafe842db8550cf3078eb" sha1="115b7b2c932b5f41a9b554f00403354a720937e8" sha256="09327b9fabfc3a7405308b0a4b1dc448b46b28fded3239f545904eb502562645" serial="00000000-00"/>
 	</game>
-	<game name="Pirates of the Drowned Hypertorus (World) (Proto) (Aftermarket) (Unl)" id="3843">
+	<game name="Pirates of the Drowned Hypertorus (World) (Beta) (Aftermarket) (Unl)" id="3843" cloneofid="3869">
 		<category>Games</category>
 		<category>Preproduction</category>
-		<description>Pirates of the Drowned Hypertorus (World) (Proto) (Aftermarket) (Unl)</description>
-		<rom name="Pirates of the Drowned Hypertorus (World) (Proto) (Aftermarket) (Unl).md" size="1441792" crc="88d4a40d" md5="2184c4a95d81895f90c5f432de4194df" sha1="cfb7f85f277c1f18ccf98cefc3728d0445f758cd" sha256="47690a1eaab0fcb82764c495aa80e9798d81e8fea9eafa271f2bd3e4d1bd4b88" serial="00000000-00"/>
+		<description>Pirates of the Drowned Hypertorus (World) (Beta) (Aftermarket) (Unl)</description>
+		<rom name="Pirates of the Drowned Hypertorus (World) (Beta) (Aftermarket) (Unl).md" size="1441792" crc="88d4a40d" md5="2184c4a95d81895f90c5f432de4194df" sha1="cfb7f85f277c1f18ccf98cefc3728d0445f758cd" sha256="47690a1eaab0fcb82764c495aa80e9798d81e8fea9eafa271f2bd3e4d1bd4b88" serial="00000000-00"/>
 	</game>
 	<game name="Pirates of the Drowned Hypertorus (World) (Aftermarket) (Unl)" id="3869">
 		<category>Games</category>
@@ -12814,20 +12819,25 @@
 		<description>Poker Club 6 in 1 (Taiwan) (Unl)</description>
 		<rom name="Poker Club 6 in 1 (Taiwan) (Unl).md" size="1048576" crc="ae28d9eb" md5="fb2f67d2f981a1802ae408e6a704b460" sha1="600c9b234f2559b6d101a111f7033088bd701a5d" sha256="07da7a4baf3a1fce6c979c47495b823607ab513fc12d4c6994d293fca2dfce53"/>
 	</game>
-	<game name="Pooyan (World) (v1.0.9) (Aftermarket) (Pirate)" id="3943">
+	<game name="Pooyan (World) (v1.0.9) (Aftermarket) (Pirate)" id="3943" cloneofid="4161">
 		<category>Games</category>
 		<description>Pooyan (World) (v1.0.9) (Aftermarket) (Pirate)</description>
 		<rom name="Pooyan (World) (v1.0.9) (Aftermarket) (Pirate).md" size="1048576" crc="ea550263" md5="67b6e8f413a29d0c8114e4b41f85d67d" sha1="353e396a48bd59ee9bc72bea91f1ed9ddc78da04" sha256="5ff304b60356626a71f5f389bc85bc0643fd19030b6b4f51f7a894c4be9c83bc" serial="00000000-00"/>
 	</game>
-	<game name="Pooyan (World) (v1.0.8) (Aftermarket) (Pirate)" id="3971" cloneofid="3943">
+	<game name="Pooyan (World) (v1.0.8) (Aftermarket) (Pirate)" id="3971" cloneofid="4161">
 		<category>Games</category>
 		<description>Pooyan (World) (v1.0.8) (Aftermarket) (Pirate)</description>
 		<rom name="Pooyan (World) (v1.0.8) (Aftermarket) (Pirate).md" size="1048576" crc="27022968" md5="7d9746d89813a21bcf638e9ade1f2add" sha1="bcf765cfab1be0fa60bddd189f8a8afb42f32f23" sha256="74f55fc66e4183ffce16ff6f3b4a67b170669a52ee31af21b18d225534536070" serial="00000000-00"/>
 	</game>
-	<game name="Pooyan (World) (v1.0.3) (Aftermarket) (Pirate)" id="3989" cloneofid="3943">
+	<game name="Pooyan (World) (v1.0.3) (Aftermarket) (Pirate)" id="3989" cloneofid="4161">
 		<category>Games</category>
 		<description>Pooyan (World) (v1.0.3) (Aftermarket) (Pirate)</description>
 		<rom name="Pooyan (World) (v1.0.3) (Aftermarket) (Pirate).md" size="1048576" crc="043d99ce" md5="e4b5046d4236b9643536bce79e881ea8" sha1="d2865781282d99b3a2ae1c98caf3e4682e1eabf2" sha256="8b94ddebdc3ac1048044a7b7777a59fe861f0d552a06c12ded8c37eec38a63ca" serial="00000000-00"/>
+	</game>
+	<game name="Pooyan (World) (v1.1) (Aftermarket) (Pirate)" id="4161">
+		<category>Games</category>
+		<description>Pooyan (World) (v1.1) (Aftermarket) (Pirate)</description>
+		<rom name="Pooyan (World) (v1.1) (Aftermarket) (Pirate).md" size="1048576" crc="d418ddf7" md5="c01c046c11d13cb82047e0a86ee6e919" sha1="9f577f27d3ed8742ec5476084fa27820a73965b0" sha256="20c8a2423ffad614945ee9d11cb3aa8a44c4902fc87c32b76048ab0c7ec94915" serial="00000000-00"/>
 	</game>
 	<game name="Pop'n Wizz (World) (Proto) (Aftermarket) (Unl)" id="3764">
 		<category>Games</category>
@@ -16912,6 +16922,11 @@
 		<category>Games</category>
 		<description>Super Volleyball (USA) (Sega Channel)</description>
 		<rom name="Super Volleyball (USA) (Sega Channel).md" size="262144" crc="f706de79" md5="38278437da3902525bdae75c7687ecca" sha1="b5974d8e0a4f02fedc28cfd85977a4b37da30230" sha256="9aa8073efab6895cae12ffe2033ce8d23856c7226f3470303362c54605fbef96" serial="T-30016-00"/>
+	</game>
+	<game name="Superfrog (World) (Aftermarket) (Pirate)" id="4162">
+		<category>Games</category>
+		<description>Superfrog (World) (Aftermarket) (Pirate)</description>
+		<rom name="Superfrog (World) (Aftermarket) (Pirate).md" size="4194304" crc="84e39c84" md5="f83ae0bbb11ec911d535826af29a3992" sha1="121a7d568e2583a0e5f298bb4410b97ffb7348f1" sha256="2b6c7ab5e35f2dedc3610e5b1185a051c10fe83962d48b49947681bdb4e6ec12" serial="00000000-00"/>
 	</game>
 	<game name="Superman (USA)" id="1355" cloneofid="1357">
 		<category>Games</category>

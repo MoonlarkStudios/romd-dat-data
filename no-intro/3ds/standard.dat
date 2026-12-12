@@ -4,7 +4,7 @@
 		<id>64</id>
 		<name>Nintendo - Nintendo 3DS (Decrypted)</name>
 		<description>Nintendo - Nintendo 3DS (Decrypted)</description>
-		<version>20261210-070216</version>
+		<version>20261212-090931</version>
 		<author>1988reload, aci68, ajax16384, ajshell1, Arctic Circle System, Aringon, b2071988, Bent, bikerspade, buckwheat, Bumpfi, C. V. Reynolds, Connie, coraz, Datman, DeadSkullzJr, Densetsu, EggmanPEI, einstein95, Fonix, Gefflon, Hiccup, InternalLoss, Jack, jimmsu, Just001Kim, kaos, Larsenv, MeguCocoa, MisterSheeple, Money_114, NESBrew12, nnssxx, NovaAurora, number, PPLToast, psykopat, rarenight, relax, Rifu, scorp256, SonGoku, Tauwasser, TBemme, togemet2, u53r123, Xenirina, xprism, xuom2, ZeroSkill, zg, Zora</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -10799,6 +10799,7 @@
 		<rom name="Tom Clancy's Ghost Recon - Shadow Wars (Japan).3ds" size="268435456" crc="ec396c7d" md5="66ef9699a1914b5e32cfcc3f2f11e5e2" sha1="a2b382a504520bbe3803b0e6897a73dfe7aed202" serial="CTR-P-AGRJ"/>
 	</game>
 	<game name="Tom Clancy's Splinter Cell 3D (Europe) (En,Fr,De,Es,It)" id="0013">
+		<category>Games</category>
 		<description>Tom Clancy's Splinter Cell 3D (Europe) (En,Fr,De,Es,It)</description>
 		<game_id>0004000000033A00</game_id>
 		<rom name="Tom Clancy's Splinter Cell 3D (Europe) (En,Fr,De,Es,It).3ds" size="2147483648" crc="9aa01f98" md5="d0708bf70b7424b6d03fb2bf7cc245a5" sha1="f4d509cc1c77c83abbd486bcc2986b6f6a4c3040" sha256="036c7da7b59e2cb2c2802ff45a6459f78b3272295b2287b1928cebb569257ca9" status="verified" serial="CTR-P-ASCP"/>

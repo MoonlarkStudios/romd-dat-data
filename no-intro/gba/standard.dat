@@ -4,7 +4,7 @@
 		<id>23</id>
 		<name>Nintendo - Game Boy Advance</name>
 		<description>Nintendo - Game Boy Advance</description>
-		<version>20261211-065117</version>
+		<version>20261212-094657</version>
 		<author>1988reload, aci68, Arctic Circle System, Aringon, Bent, BigFred, bikerspade, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, DeadSkullzJr, Densetsu, DeriLoko3, einstein95, ElBarto, Enker, FakeShemp, Flashfire42, fuzzball, Gefflon, Goratrix, Hiccup, hking0036, hydr0x, InternalLoss, Jack, jimmsu, Just001Kim, kaos, kazumi213, Larsenv, Lesserkuma, Madeline, MeguCocoa, Money_114, NESBrew12, niemand, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Prominos, Psychofox11, psykopat, rarenight, relax, RetroGamer, Rifu, root, sCZther, ShiroeNL, smesgr, SonGoku, Tauwasser, Tescu, togemet2, ufocrossing, UnlockerPT, Vallaine01, Whovian9369, xprism, xuom2, zg</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -1972,7 +1972,7 @@
 	</game>
 	<game name="Bokura no Taiyou - Taiyou Action RPG (Japan)" id="1085" cloneofid="1463">
 		<description>Bokura no Taiyou - Taiyou Action RPG (Japan)</description>
-		<rom name="Bokura no Taiyou - Taiyou Action RPG (Japan).gba" size="16777216" crc="a09c0807" md5="9f1c1202ed1d856c5836cee6818a171e" sha1="c51ad84e9403db94cd18a14ac72f8367b52a0d7f" serial="U3IJ"/>
+		<rom name="Bokura no Taiyou - Taiyou Action RPG (Japan).gba" size="16777216" crc="a09c0807" md5="9f1c1202ed1d856c5836cee6818a171e" sha1="c51ad84e9403db94cd18a14ac72f8367b52a0d7f" sha256="6a0c358516567e10a5d5692ee26cf59a54dab71f9c4aab98d22766c18de2649c" status="verified" serial="U3IJ"/>
 	</game>
 	<game name="Bomberman Jetters - Densetsu no Bomberman (Japan)" id="0672">
 		<description>Bomberman Jetters - Densetsu no Bomberman (Japan)</description>
@@ -3187,7 +3187,7 @@
 	</game>
 	<game name="Custom Robo GX (Japan)" id="0495">
 		<description>Custom Robo GX (Japan)</description>
-		<rom name="Custom Robo GX (Japan).gba" size="8388608" crc="f533dc13" md5="ae35fb67a74c92a3f063408fd0bc4a29" sha1="0b5ce051aa1fd83ab0ec79122b07b02bb41096a5" status="verified" serial="ARJJ"/>
+		<rom name="Custom Robo GX (Japan).gba" size="8388608" crc="f533dc13" md5="ae35fb67a74c92a3f063408fd0bc4a29" sha1="0b5ce051aa1fd83ab0ec79122b07b02bb41096a5" sha256="e445679a00f5862ec82a327807b9cb9b72d50608061413987383f8e8c86e8e7a" status="verified" serial="ARJJ"/>
 	</game>
 	<game name="Cyberdrive Zoids - Kijuu no Senshi Hyuu (Japan)" id="1109">
 		<description>Cyberdrive Zoids - Kijuu no Senshi Hyuu (Japan)</description>
@@ -9736,7 +9736,7 @@
 	</game>
 	<game name="Napoleon (Japan)" id="0013">
 		<description>Napoleon (Japan)</description>
-		<rom name="Napoleon (Japan).gba" size="8388608" crc="fa016764" md5="4e9d8454de262002a97dbedbda524731" sha1="06cf9df7445b7aa662050ad41dd946a09dbc0581" serial="ANPJ"/>
+		<rom name="Napoleon (Japan).gba" size="8388608" crc="fa016764" md5="4e9d8454de262002a97dbedbda524731" sha1="06cf9df7445b7aa662050ad41dd946a09dbc0581" sha256="fd230c3d7f85b3b1d401c3d4d40b8b77e1309134735b3df71e458a1f01a87b8c" status="verified" serial="ANPJ"/>
 	</game>
 	<game name="Napoleon (Japan) (Virtual Console)" id="x384" cloneofid="0013">
 		<description>Napoleon (Japan) (Virtual Console)</description>
@@ -13852,7 +13852,7 @@
 	</game>
 	<game name="Tales of Phantasia (Japan)" id="1100" cloneofid="2321">
 		<description>Tales of Phantasia (Japan)</description>
-		<rom name="Tales of Phantasia (Japan).gba" size="8388608" crc="d08819c1" md5="68bdd417dd5bf3d1c88fd0b2a800e17c" sha1="77823c36966c2330628ca2f03fcf681a1d3f9afa" serial="AN8J"/>
+		<rom name="Tales of Phantasia (Japan).gba" size="8388608" crc="d08819c1" md5="68bdd417dd5bf3d1c88fd0b2a800e17c" sha1="77823c36966c2330628ca2f03fcf681a1d3f9afa" sha256="4fb64dca75162618997ac9037a18678370ae4e68a36f878c8e58a06f498aebae" status="verified" serial="AN8J"/>
 	</game>
 	<game name="Tales of Phantasia (USA, Australia)" id="2301" cloneofid="2321">
 		<description>Tales of Phantasia (USA, Australia)</description>
@@ -13864,7 +13864,7 @@
 	</game>
 	<game name="Tales of the World - Narikiri Dungeon 2 (Japan)" id="0673">
 		<description>Tales of the World - Narikiri Dungeon 2 (Japan)</description>
-		<rom name="Tales of the World - Narikiri Dungeon 2 (Japan).gba" size="8388608" crc="231b9fca" md5="1933352fdcc12b8bdb603ee7ed8f9027" sha1="2feb4cff9485c68758c1fac847c6eb907e747a01" status="verified" serial="AN9J"/>
+		<rom name="Tales of the World - Narikiri Dungeon 2 (Japan).gba" size="8388608" crc="231b9fca" md5="1933352fdcc12b8bdb603ee7ed8f9027" sha1="2feb4cff9485c68758c1fac847c6eb907e747a01" sha256="a92c0f6dbb5c013b47b7178e23d81663e3952a10df7b1f68967ebf7bb3b98eb7" status="verified" serial="AN9J"/>
 	</game>
 	<game name="Tales of the World - Narikiri Dungeon 3 (Japan)" id="1831">
 		<description>Tales of the World - Narikiri Dungeon 3 (Japan)</description>
