@@ -4,7 +4,7 @@
 		<id>45</id>
 		<name>Nintendo - Nintendo Entertainment System (Headered)</name>
 		<description>Nintendo - Nintendo Entertainment System (Headered)</description>
-		<version>20261211-014015</version>
+		<version>20261211-231210</version>
 		<author>1988reload, aci68, Arctic Circle System, Aringon, baldjared, BigFred, bikerspade, BitLooter, Blank, BlueMoon, buckwheat, Bumpfi, C. V. Reynolds, chillerecke, DeadSkullzJr, DeriLoko3, EggmanPEI, einstein95, fuzzball, Gefflon, Goratrix, Hiccup, Jack, jimmsu, Just001Kim, kazumi213, Lesserkuma, Madeline, MisterSheeple, Money_114, NESBrew12, niemand, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Psychofox11, psykopat, rarenight, relax, RetroUprising, Rifu, sCZther, ShiroeNL, smesgr, SonGoku, Special T, Tauwasser, ToeKnee, togemet2, UnlockerPT, Vigi, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -2963,10 +2963,11 @@
 		<description>Battleball (World) (Demo) (Aftermarket) (Unl)</description>
 		<rom name="Battleball (World) (Demo) (Aftermarket) (Unl).nes" size="40976" crc="680b31e4" md5="1355507c0f51c2e0d62e0664b71de457" sha1="111f93978b33dc9d18edef313503feaac7afd3b0" sha256="93dd4f1bfce72e0d2193142c30618e24ec3b8fa8ea01df65f31a248307a0923e" header="4E 45 53 1A 02 01 01 08 00 00 00 00 00 00 00 01"/>
 	</game>
-	<game name="BattleCity (Japan) (En)" id="0215">
+	<game name="BattleCity (Japan) (En) [b]" id="0215">
 		<category>Games</category>
-		<description>BattleCity (Japan) (En)</description>
+		<description>BattleCity (Japan) (En) [b]</description>
 		<rom name="BattleCity (Japan) (En).nes" size="24592" crc="b9c34f28" md5="ab8ee82f19d5266c5868405d6ed6cb7b" sha1="941ad7ca825e3f86407472113aad00520cb45783" sha256="166ec235b062aa337045832843e2916f96f12dcf08972ad747016dbe77db761c" status="verified" header="4E 45 53 1A 01 01 00 08 00 00 00 00 00 00 00 01"/>
+		<rom name="BattleCity (Japan) (En) [b].nes" size="40976" crc="54875eba" md5="20834f437a7689b40f1f5c45e8b1f077" sha1="fa90a60cdcedbf10a67599723e572e1ed668a4a7" sha256="5f0d6b00be36e46aef5748a96d53cd5279ea485ec36adc9b5c650bff74ccd8dd" status="baddump" header="4E 45 53 1A 02 01 00 08 00 00 00 00 00 00 00 01"/>
 	</game>
 	<game name="BattleCity (World) (Namcot Collection, Namco Museum Archives Vol 2)" id="3040" cloneofid="0215">
 		<category>Games</category>
@@ -29695,11 +29696,6 @@
 	<game name="Battleball Udapong (World) (Demo) (Aftermarket) (Unl)" id="7968">
 		<description>Battleball Udapong (World) (Demo) (Aftermarket) (Unl)</description>
 		<rom name="Battleball Udapong (World) (Demo) (Aftermarket) (Unl).nes" size="24592" crc="82ab92f4" md5="959eafb8d2c7b9208f6f066cc4a7e84f" sha1="35b98c42c9536edc18ecd020dd0355059f360af0" sha256="b440c231ea023c41711e39642236e53ddf31679d4eeaf6e28b505d1b9f62c95d" header="4E 45 53 1A 01 01 01 08 00 00 00 00 00 00 00 01"/>
-	</game>
-	<game name="BattleCity (USA) (NintendoAge) (Aftermarket) (Pirate)" id="6697" cloneofid="0215">
-		<category>Games</category>
-		<description>BattleCity (USA) (NintendoAge) (Aftermarket) (Pirate)</description>
-		<rom name="BattleCity (USA) (NintendoAge) (Aftermarket) (Pirate).nes" size="40976" crc="54875eba" md5="20834f437a7689b40f1f5c45e8b1f077" sha1="fa90a60cdcedbf10a67599723e572e1ed668a4a7" sha256="5f0d6b00be36e46aef5748a96d53cd5279ea485ec36adc9b5c650bff74ccd8dd" header="4E 45 53 1A 02 01 00 08 00 00 00 00 00 00 00 01"/>
 	</game>
 	<game name="BattleCity (Taiwan) (En) (Pirate)" id="8030" cloneofid="0215">
 		<category>Games</category>

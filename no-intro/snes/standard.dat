@@ -4,7 +4,7 @@
 		<id>49</id>
 		<name>Nintendo - Super Nintendo Entertainment System</name>
 		<description>Nintendo - Super Nintendo Entertainment System</description>
-		<version>20261210-024536</version>
+		<version>20261213-052310</version>
 		<author>1988reload, aci68, alcoatjez, Arctic Circle System, BigFred, bikerspade, Blank, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, coraz, DarkMatterCore, DeadSkullzJr, DeriLoko3, einstein95, Flashfire42, Gefflon, Goratrix, HeroponRIkiBestest, Hiccup, Jack, jimmsu, kazumi213, Madeline, MeguCocoa, MisterSheeple, Money_114, NESBrew12, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Psychofox11, psykopat, rarenight, relax, Rifu, sCZther, ShiroeNL, SonGoku, Special T, Tauwasser, TeamEurope, togemet2, Vigi, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -11435,6 +11435,11 @@
 		<description>Nekotako (Japan) (Demo) (Aftermarket) (Unl)</description>
 		<rom name="Nekotako (Japan) (Demo) (Aftermarket) (Unl).sfc" size="1048576" crc="0b490979" md5="59eef731bd76bad3f849663b2a885376" sha1="0af942ef3a95800b6aa3a9e8983126a4fefc083b" sha256="1ae8375431bca66f60c247f6ef2b5bbb2306d0cf9610cabe597ab0bf33bfe820" status="verified"/>
 	</game>
+	<game name="Nemeshit (World) (Aftermarket) (Unl)" id="4637">
+		<category>Games</category>
+		<description>Nemeshit (World) (Aftermarket) (Unl)</description>
+		<rom name="Nemeshit (World) (Aftermarket) (Unl).sfc" size="4194304" crc="388fea7c" md5="d7babd81d4ba5003a0cbbac995d383ac" sha1="5db3f1c04a64d6d43665c70145f44f0c6e8d76e2" sha256="bd9344834f2317964ea5afaad0dd45272da33f6f14d43a3ddbb568c4778f7707"/>
+	</game>
 	<game name="Neugier - Umi to Kaze no Kodou (Japan)" id="1768">
 		<category>Games</category>
 		<description>Neugier - Umi to Kaze no Kodou (Japan)</description>
@@ -11706,6 +11711,16 @@
 		<category>Games</category>
 		<description>Nichibutsu Collection 2 (Japan)</description>
 		<rom name="Nichibutsu Collection 2 (Japan).sfc" size="1572864" crc="5dd9af58" md5="1092702c3d5bdd4656831566128f0397" sha1="cad0ac1823cc18f040b3fd262a0832949c4ee7dc" sha256="3bacd3b39a479fb7f0ef851d91d6b695bd9f2f0885eef8685e31885805812b55"/>
+	</game>
+	<game name="Nick - Trivia Challenge (World) (v1.1) (Aftermarket) (Unl)" id="4638">
+		<category>Games</category>
+		<description>Nick - Trivia Challenge (World) (v1.1) (Aftermarket) (Unl)</description>
+		<rom name="Nick - Trivia Challenge (World) (v1.1) (Aftermarket) (Unl).sfc" size="262144" crc="08fb40d7" md5="02a00083a6cf4ee7158d365021666bc1" sha1="36d68e491caf8415d14b4842d6649caf608fc917" sha256="6d845b0b18c1d6e1a3ca460ae75284290a3c2ab77489488ab02dc718c8f4108e"/>
+	</game>
+	<game name="Nick - Trivia Challenge (World) (Aftermarket) (Unl)" id="4639" cloneofid="4638">
+		<category>Games</category>
+		<description>Nick - Trivia Challenge (World) (Aftermarket) (Unl)</description>
+		<rom name="Nick - Trivia Challenge (World) (Aftermarket) (Unl).sfc" size="262144" crc="6fbf6155" md5="e12b43d4fbecea1dc2a79f0c163a21cd" sha1="b0e41a988df0fc2099b0c29aea1032db5f7a2e19" sha256="90244ed5862fd48af1a98a78acfb4494ab6c48f9d02fe6a22b7b01d895d5c37c"/>
 	</game>
 	<game name="Nickelodeon GUTS (USA)" id="1813">
 		<category>Games</category>
@@ -13750,6 +13765,11 @@
 		<description>RapJam - Volume One (USA) (En,Fr,Es)</description>
 		<rom name="RapJam - Volume One (USA) (En,Fr,Es).sfc" size="2097152" crc="adf4ffce" md5="bc4b5b11b75e0d701c8275a6d93574e2" sha1="84066d13de393abb5978bfc3dbc04f85fde112e2" sha256="920bbaaf6a32cab5feabb5bc8b2b427dccd53bfd31d0da8acb7ea4e819139e4f"/>
 	</game>
+	<game name="Rastan (World) (Aftermarket) (Pirate)" id="4640">
+		<category>Games</category>
+		<description>Rastan (World) (Aftermarket) (Pirate)</description>
+		<rom name="Rastan (World) (Aftermarket) (Pirate).sfc" size="4194304" crc="23909f54" md5="7103a1b6eed79bc4101395e1b0910c5b" sha1="c14c32dff04f8af46bba61b020b9d4798f299f25" sha256="43706971aea703313b3a4b13db1fa3043bf0f5c488a9462817ba2e13beccac23"/>
+	</game>
 	<game name="Rayman (Europe) (Proto)" id="3677">
 		<category>Games</category>
 		<category>Preproduction</category>
@@ -14409,6 +14429,11 @@
 		<category>Games</category>
 		<description>Ruin Arm (Japan)</description>
 		<rom name="Ruin Arm (Japan).sfc" size="2621440" crc="c2acd40d" md5="4b59daabe19b0fdba98b9683c7147acb" sha1="31f6eac203c7e35fb973729c6b596d937f022829" sha256="5539832423c97a2a1be2d3e47403ca73a1d34c477d2b169508ce92a239eaf364"/>
+	</game>
+	<game name="Rumble Quiz (World) (Aftermarket) (Unl)" id="4641">
+		<category>Games</category>
+		<description>Rumble Quiz (World) (Aftermarket) (Unl)</description>
+		<rom name="Rumble Quiz (World) (Aftermarket) (Unl).sfc" size="262144" crc="0cdcae80" md5="b412c82438b111052d4bad8f1f8747d5" sha1="ee1ce848c3af02af8883649638b2d78815f496fb" sha256="f82b7a668e3f38713cf52c6f24cb237d746a5384d6bca793e1bf1b2b1002dbe6"/>
 	</game>
 	<game name="Run Saber (Europe)" id="2200">
 		<category>Games</category>
@@ -17518,6 +17543,11 @@
 		<description>Super Famista 5 (Japan)</description>
 		<rom name="Super Famista 5 (Japan).sfc" size="2621440" crc="27aa431c" md5="c9a6f2140490fbcba02ddecfd5409ea5" sha1="276991c3b74e92ff13352025520ad504e644b4aa" sha256="db75e29694a5358b2da75f35da91e59ea5ff08e6738d46c875ac72589a1b80c5" status="verified"/>
 	</game>
+	<game name="Super Fanger (World) (Aftermarket) (Unl)" id="4642">
+		<category>Games</category>
+		<description>Super Fanger (World) (Aftermarket) (Unl)</description>
+		<rom name="Super Fanger (World) (Aftermarket) (Unl).sfc" size="1048576" crc="892a308e" md5="66554c6e7f2e4ff17b618546898c2f49" sha1="e13a351e90dab2380df47e3c0a47a3ab40a0fcb1" sha256="b4c8d6e8f8067da485b9b94c6a42bee23c881d78001c07d5116dfa5739af6eec"/>
+	</game>
 	<game name="Super Final Match Tennis (Japan)" id="2662">
 		<category>Games</category>
 		<description>Super Final Match Tennis (Japan)</description>
@@ -19587,6 +19617,16 @@
 		<category>Games</category>
 		<description>T2 - The Arcade Game (USA)</description>
 		<rom name="T2 - The Arcade Game (USA).sfc" size="1048576" crc="5dc6b9fe" md5="49a4cf748b491f6e7bdbfc86f2cf4d16" sha1="29597788b9240be9fd1f800ce61a54298986ce73" sha256="365f10f9d9f68cc59e769eeb451c417e1ff7415022a625de9976a3b924c0bd61" status="verified"/>
+	</game>
+	<game name="Table Feast 1412 (World) (v1.1) (Aftermarket) (Unl)" id="4643">
+		<category>Games</category>
+		<description>Table Feast 1412 (World) (v1.1) (Aftermarket) (Unl)</description>
+		<rom name="Table Feast 1412 (World) (v1.1) (Aftermarket) (Unl).sfc" size="131072" crc="5c379ec6" md5="ff993a264145064efcbb900de35742af" sha1="8e6fbf51686b0dde3c8d56817320fb618d01e6f5" sha256="14eb9548058e0b4a3d02f79bd18184ec52fefff197967dd9f07af7a9e779ece3"/>
+	</game>
+	<game name="Table Feast 1412 (World) (Aftermarket) (Unl)" id="4644" cloneofid="4643">
+		<category>Games</category>
+		<description>Table Feast 1412 (World) (Aftermarket) (Unl)</description>
+		<rom name="Table Feast 1412 (World) (Aftermarket) (Unl).sfc" size="131072" crc="62c0b9d4" md5="b4cb1f8eb9bcacc89ef88ffcb170d1c8" sha1="f4d3190e62e4b46668c606906ae41f3b1cc76680" sha256="6265d64fa6ee2440621c5249a4a27725a3ca1cc3d618ade31bf351dbf3a5d8d6"/>
 	</game>
 	<game name="Table Game Daishuugou!! (Japan)" id="2959">
 		<category>Games</category>
