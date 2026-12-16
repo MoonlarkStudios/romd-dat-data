@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Sony - PlayStation</name>
-		<description>Sony - PlayStation - Datfile (10989) (2026-12-14 18-33-14)</description>
-		<version>2026-12-14 18-33-14</version>
-		<date>2026-12-14 18-33-14</date>
+		<description>Sony - PlayStation - Datfile (10989) (2026-12-16 15-01-23)</description>
+		<version>2026-12-16 15-01-23</version>
+		<date>2026-12-16 15-01-23</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -9520,12 +9520,12 @@
 		<rom name="Bloody Roar - Hyper Beast Duel (Europe) (Demo).cue" size="112" crc="d69ac5e6" md5="c324474fc32ae1a8f78f8297a3316000" sha1="db7b1c5476112fb2a8548cd1f2b9200f7cccd8bb"/>
 		<rom name="Bloody Roar - Hyper Beast Duel (Europe) (Demo).bin" size="68269152" crc="ba4f3057" md5="e8b17be63c8ccef75dbddf2115131228" sha1="1d1a3ae05090d8f939efe29684d381895c00c732"/>
 	</game>
-	<game name="Bloody Roar - Hyper Beast Duel (Japan) (Demo)" id="43796">
+	<game name="Bloody Roar - Hyper Beast Duel (Japan) (Taikenban)" id="43796">
 		<category>Demos</category>
 		<serial>SLPM 80155</serial>
-		<description>Bloody Roar: Hyper Beast Duel (Japan) (Demo)</description>
-		<rom name="Bloody Roar - Hyper Beast Duel (Japan) (Demo).cue" size="111" crc="f0fe1ab9" md5="4a07e7a1fbb5cf0a331d399136c274b6" sha1="e1674df5b14bea4bb44a411e0f771e5bf9438929"/>
-		<rom name="Bloody Roar - Hyper Beast Duel (Japan) (Demo).bin" size="369132288" crc="75d3ad81" md5="510c6c759c80bcb3a20f4ee9b8031586" sha1="34ee97c47b448cc4f9f2cae86d8601d37eff1e71"/>
+		<description>Bloody Roar: Hyper Beast Duel (Japan) (Taikenban)</description>
+		<rom name="Bloody Roar - Hyper Beast Duel (Japan) (Taikenban).cue" size="116" crc="0dcd945e" md5="0af603f5b024e33d6fb1273bb2c3b447" sha1="f507ef0a45f202dd766734069599b58c8ce67a74"/>
+		<rom name="Bloody Roar - Hyper Beast Duel (Japan) (Taikenban).bin" size="369132288" crc="75d3ad81" md5="510c6c759c80bcb3a20f4ee9b8031586" sha1="34ee97c47b448cc4f9f2cae86d8601d37eff1e71"/>
 	</game>
 	<game name="Bloody Roar - Hyper Beast Duel (Japan, Asia) (En,Ja)" id="10177">
 		<category>Games</category>
@@ -9549,12 +9549,12 @@
 		<rom name="Bloody Roar 2 - Bringer of the New Age (Europe) (Demo).cue" size="120" crc="4017299c" md5="a253e364d127a53a9f2553782245ce3b" sha1="86ec04760156807c91324b6614c15dfc4f4e3626"/>
 		<rom name="Bloody Roar 2 - Bringer of the New Age (Europe) (Demo).bin" size="425582640" crc="dea910a9" md5="03f961d46685b4143bf5a316e229c769" sha1="d464011dbe911fcd1f1ab0cf1b66193e689bfdb4"/>
 	</game>
-	<game name="Bloody Roar 2 - Bringer of the New Age (Japan) (Demo)" id="70161">
+	<game name="Bloody Roar 2 - Bringer of the New Age (Japan) (Taikenban)" id="70161">
 		<category>Demos</category>
 		<serial>SLPM 80373</serial>
-		<description>Bloody Roar 2: Bringer of the New Age (Japan) (Demo)</description>
-		<rom name="Bloody Roar 2 - Bringer of the New Age (Japan) (Demo).cue" size="119" crc="74baeef3" md5="c971b15676286ff2a4b18b292272283a" sha1="e4887a5560d57eeab6079e71a1bbfb7380d2eb53"/>
-		<rom name="Bloody Roar 2 - Bringer of the New Age (Japan) (Demo).bin" size="425620272" crc="c04d5efe" md5="795b0afc6e1946dd3b19446f81b5750e" sha1="07e22e50f2b4714f5e73620b62ea0752c9014828"/>
+		<description>Bloody Roar 2: Bringer of the New Age (Japan) (Taikenban)</description>
+		<rom name="Bloody Roar 2 - Bringer of the New Age (Japan) (Taikenban).cue" size="124" crc="3ef62d15" md5="b931bd870e27f19fdbc69968d192f0ae" sha1="36f7623f53dde702642d04305c067836514d66be"/>
+		<rom name="Bloody Roar 2 - Bringer of the New Age (Japan) (Taikenban).bin" size="425620272" crc="c04d5efe" md5="795b0afc6e1946dd3b19446f81b5750e" sha1="07e22e50f2b4714f5e73620b62ea0752c9014828"/>
 	</game>
 	<game name="Bloody Roar 2 - Bringer of the New Age (Japan, Asia)" id="12629">
 		<category>Games</category>
@@ -9917,13 +9917,6 @@
 		<rom name="Bonogurashi - Kore de Kanpeki Disu (Japan).cue" size="108" crc="6d3197c8" md5="434ec7dcb2c168675a510505a8efb9e5" sha1="9f99dc434125eb93169d0af8be48a557666da43f"/>
 		<rom name="Bonogurashi - Kore de Kanpeki Disu (Japan).bin" size="520323552" crc="3ae2c58d" md5="bbcc6c916f5889a48bec9dbfaeb56c08" sha1="b5a6e83080f48f919501de584d3af4d0732c90a6"/>
 	</game>
-	<game name="Book of Watermarks, The (Japan) (Demo)" id="122034">
-		<category>Demos</category>
-		<serial>PCPX 96163</serial>
-		<description>Book of Watermarks, The (Japan) (Demo)</description>
-		<rom name="Book of Watermarks, The (Japan) (Demo).cue" size="104" crc="12661ce7" md5="f40b1a99f9d46629ebf08775172074f1" sha1="554bfde2b705d9aaf0887e11242e22f7cd2e818f"/>
-		<rom name="Book of Watermarks, The (Japan) (Demo).bin" size="145069008" crc="6e390a39" md5="b11b98d7f9469304c2a65cfe3b92541e" sha1="7c23e9fbc98cbc8d5b4c5c389b7065bb8a3be215"/>
-	</game>
 	<game name="Book of Watermarks, The (Japan) (Disc 1)" id="37004">
 		<category>Games</category>
 		<serial>SCPS 10094</serial>
@@ -9937,6 +9930,13 @@
 		<description>Book of Watermarks, The (Japan) (Disc 2)</description>
 		<rom name="Book of Watermarks, The (Japan) (Disc 2).cue" size="106" crc="796a7d71" md5="02b098f5c206c1f4f2631d740a62b3ae" sha1="604713d9715fdcd21964b5d6cc0fc513c72877ff"/>
 		<rom name="Book of Watermarks, The (Japan) (Disc 2).bin" size="725780160" crc="e0228384" md5="d3472ea030b0641087b691be0384e09d" sha1="5970419105c96f1689bfdbaff02f3d195434e0e2"/>
+	</game>
+	<game name="Book of Watermarks, The (Japan) (Movie Disc)" id="122034">
+		<category>Demos</category>
+		<serial>PCPX 96163</serial>
+		<description>Book of Watermarks, The (Japan) (Movie Disc)</description>
+		<rom name="Book of Watermarks, The (Japan) (Movie Disc).cue" size="110" crc="e293d411" md5="896e2421b139219b607e31a9f8adea68" sha1="20e85d146df61380c55fd7527012301e9196765d"/>
+		<rom name="Book of Watermarks, The (Japan) (Movie Disc).bin" size="145069008" crc="6e390a39" md5="b11b98d7f9469304c2a65cfe3b92541e" sha1="7c23e9fbc98cbc8d5b4c5c389b7065bb8a3be215"/>
 	</game>
 	<game name="BoomBots (USA)" id="6721">
 		<category>Games</category>
@@ -10115,19 +10115,19 @@
 		<rom name="Bounty Sword First (Japan).cue" size="92" crc="eb3ecdb1" md5="5e05ec7ec52024af4fc7f1029764a60f" sha1="22c22faaa1751abc949cb3661372697edd5445cc"/>
 		<rom name="Bounty Sword First (Japan).bin" size="678483792" crc="84d0e688" md5="39b221a8c4c274fd0623d40ce0e1dc4b" sha1="ed7ccfc449c8ba7ea1b6317b496c169427127902"/>
 	</game>
-	<game name="Bounty Sword First (Japan) (Demo)" id="36822">
-		<category>Demos</category>
-		<serial>SLPM 80101</serial>
-		<description>Bounty Sword First (Japan) (Demo)</description>
-		<rom name="Bounty Sword First (Japan) (Demo).cue" size="99" crc="d7bba6de" md5="9b32fe27d762b52a7a6fd65b7f1578ca" sha1="3932a54a9e6906beb4a40dce122a9f5398cb1c7b"/>
-		<rom name="Bounty Sword First (Japan) (Demo).bin" size="529301136" crc="23f028ce" md5="0beeaa32c899fb3012faa5f9a73fc6f4" sha1="b6c438150a2a74a3cbb3a81c6041b0c817d11386"/>
-	</game>
 	<game name="Bounty Sword First (Japan) (Major Wave)" id="14348">
 		<category>Games</category>
 		<serial>SLPM 86614</serial>
 		<description>Bounty Sword First (Japan) (Major Wave)</description>
 		<rom name="Bounty Sword First (Japan) (Major Wave).cue" size="105" crc="cb0d8f7e" md5="dd8939f698b52d6e89df6d372d2fa8a8" sha1="7a972bb5b591b0f521ca75ec35ba7057f7db1832"/>
 		<rom name="Bounty Sword First (Japan) (Major Wave).bin" size="672095760" crc="091caecd" md5="3985b8b4ed84a0bacc8c54272c80994c" sha1="719d481fec5982fc5240a71ed09fb50b74e517b8"/>
+	</game>
+	<game name="Bounty Sword First (Japan) (Taikenban)" id="36822">
+		<category>Demos</category>
+		<serial>SLPM 80101</serial>
+		<description>Bounty Sword First (Japan) (Taikenban)</description>
+		<rom name="Bounty Sword First (Japan) (Taikenban).cue" size="104" crc="ddef336f" md5="a6da7d1bc403eefdc1129ed5a7abcf55" sha1="988c7f6ffa1acbaf44d2ce1abd14c8f285f5caa4"/>
+		<rom name="Bounty Sword First (Japan) (Taikenban).bin" size="529301136" crc="23f028ce" md5="0beeaa32c899fb3012faa5f9a73fc6f4" sha1="b6c438150a2a74a3cbb3a81c6041b0c817d11386"/>
 	</game>
 	<game name="Bowling (USA)" id="7624">
 		<category>Games</category>
@@ -10317,15 +10317,15 @@
 		<rom name="Brave Fencer Musashi (USA) (Track 3).bin" size="7328832" crc="9529a93f" md5="f9fda92f05c530b1bb6ddd04a6057b66" sha1="eae19bf80275fc84a66888582dd362395da1816c"/>
 		<rom name="Brave Fencer Musashi (USA) (Track 4).bin" size="33167904" crc="337d3287" md5="d461826ca0da4791f660b4ec54e6080c" sha1="4b55f5f2d026d08fb55af9de2ad462fa8b8abd0a"/>
 	</game>
-	<game name="Brave Fencer Musashiden (Japan) (Demo)" id="19706">
+	<game name="Brave Fencer Musashiden (Japan) (Taikenban)" id="19706">
 		<category>Demos</category>
 		<serial>SLPM 80262</serial>
-		<description>Brave Fencer Musashiden (Japan) (Demo)</description>
-		<rom name="Brave Fencer Musashiden (Japan) (Demo).cue" size="510" crc="d237c5c8" md5="d5dc7cd74f2f52644b3d1f518667481b" sha1="174847c1f0bdc7543a2e287c556d264f5ca52f09"/>
-		<rom name="Brave Fencer Musashiden (Japan) (Demo) (Track 1).bin" size="388451616" crc="f2a58b17" md5="548c19ab55d698b7a2d23f376c955850" sha1="062e18c180c7eb7482d8a1cfdcf97d03fffe73dd"/>
-		<rom name="Brave Fencer Musashiden (Japan) (Demo) (Track 2).bin" size="10678080" crc="7c51bb00" md5="1101f4e0338390301ddc9f9778b9fe19" sha1="0939872cc375a6457326ac9a478265dc59220cc0"/>
-		<rom name="Brave Fencer Musashiden (Japan) (Demo) (Track 3).bin" size="7328832" crc="9529a93f" md5="f9fda92f05c530b1bb6ddd04a6057b66" sha1="eae19bf80275fc84a66888582dd362395da1816c"/>
-		<rom name="Brave Fencer Musashiden (Japan) (Demo) (Track 4).bin" size="33167904" crc="337d3287" md5="d461826ca0da4791f660b4ec54e6080c" sha1="4b55f5f2d026d08fb55af9de2ad462fa8b8abd0a"/>
+		<description>Brave Fencer Musashiden (Japan) (Taikenban)</description>
+		<rom name="Brave Fencer Musashiden (Japan) (Taikenban).cue" size="530" crc="c8d70173" md5="d30b1a64f866af31bc87a1577c8bf11b" sha1="32990ffb97b1dac7eb9de01613297b92c17ba825"/>
+		<rom name="Brave Fencer Musashiden (Japan) (Taikenban) (Track 1).bin" size="388451616" crc="f2a58b17" md5="548c19ab55d698b7a2d23f376c955850" sha1="062e18c180c7eb7482d8a1cfdcf97d03fffe73dd"/>
+		<rom name="Brave Fencer Musashiden (Japan) (Taikenban) (Track 2).bin" size="10678080" crc="7c51bb00" md5="1101f4e0338390301ddc9f9778b9fe19" sha1="0939872cc375a6457326ac9a478265dc59220cc0"/>
+		<rom name="Brave Fencer Musashiden (Japan) (Taikenban) (Track 3).bin" size="7328832" crc="9529a93f" md5="f9fda92f05c530b1bb6ddd04a6057b66" sha1="eae19bf80275fc84a66888582dd362395da1816c"/>
+		<rom name="Brave Fencer Musashiden (Japan) (Taikenban) (Track 4).bin" size="33167904" crc="337d3287" md5="d461826ca0da4791f660b4ec54e6080c" sha1="4b55f5f2d026d08fb55af9de2ad462fa8b8abd0a"/>
 	</game>
 	<game name="Brave Fencer Musashiden (Japan, Asia)" id="6041">
 		<category>Games</category>
@@ -10584,14 +10584,6 @@
 		<rom name="Breath of Fire III (Japan) (Track 1).bin" size="442415904" crc="bac071e5" md5="3db46ef03dbcacb88f99dfb70698b04d" sha1="30400acc28a2874f044651fa79439b87c80851c1"/>
 		<rom name="Breath of Fire III (Japan) (Track 2).bin" size="37396800" crc="7976083e" md5="2d7b5e8e94a91bf5423b2356f6a34863" sha1="d9f92af296360772e62caa4cb276de3fa74f5538"/>
 	</game>
-	<game name="Breath of Fire III (Japan) (Demo)" id="68766">
-		<category>Demos</category>
-		<serial>SLPM 80115</serial>
-		<description>Breath of Fire III (Japan) (Demo)</description>
-		<rom name="Breath of Fire III (Japan) (Demo).cue" size="236" crc="1711b45a" md5="0477d0d81db67a759c09d74b8cb47e5c" sha1="4f13299387a1dd6f40c707d0cbbf3ded3f693843"/>
-		<rom name="Breath of Fire III (Japan) (Demo) (Track 1).bin" size="187381488" crc="43b19518" md5="187822dc2468b912f86d12d9eea56a59" sha1="0a3b2905ebe0fa06525a069650f161ab7bdfe715"/>
-		<rom name="Breath of Fire III (Japan) (Demo) (Track 2).bin" size="37396800" crc="7976083e" md5="2d7b5e8e94a91bf5423b2356f6a34863" sha1="d9f92af296360772e62caa4cb276de3fa74f5538"/>
-	</game>
 	<game name="Breath of Fire III (Japan) (Rev 1)" id="128585">
 		<category>Games</category>
 		<serial>SLPM 86720</serial>
@@ -10600,6 +10592,14 @@
 		<rom name="Breath of Fire III (Japan) (Rev 1).cue" size="238" crc="bc8737f1" md5="8420b28b70f806252afeed0227cd2790" sha1="2be5a57960908ec43b63f933dbcbf96072beec01"/>
 		<rom name="Breath of Fire III (Japan) (Rev 1) (Track 1).bin" size="442415904" crc="0dd710c3" md5="b536eeb56ba44b3e903fccc50620acc1" sha1="2172618b688a679c115a8f4fcc943ecb9151229f"/>
 		<rom name="Breath of Fire III (Japan) (Rev 1) (Track 2).bin" size="37396800" crc="7976083e" md5="2d7b5e8e94a91bf5423b2356f6a34863" sha1="d9f92af296360772e62caa4cb276de3fa74f5538"/>
+	</game>
+	<game name="Breath of Fire III (Japan) (Taikenban)" id="68766">
+		<category>Demos</category>
+		<serial>SLPM 80115</serial>
+		<description>Breath of Fire III (Japan) (Taikenban)</description>
+		<rom name="Breath of Fire III (Japan) (Taikenban).cue" size="246" crc="4459518d" md5="797010cdf965923bc830f47839a0611b" sha1="f79a10b540f13a31283729a5edb54f0609b53c69"/>
+		<rom name="Breath of Fire III (Japan) (Taikenban) (Track 1).bin" size="187381488" crc="43b19518" md5="187822dc2468b912f86d12d9eea56a59" sha1="0a3b2905ebe0fa06525a069650f161ab7bdfe715"/>
+		<rom name="Breath of Fire III (Japan) (Taikenban) (Track 2).bin" size="37396800" crc="7976083e" md5="2d7b5e8e94a91bf5423b2356f6a34863" sha1="d9f92af296360772e62caa4cb276de3fa74f5538"/>
 	</game>
 	<game name="Breath of Fire III (USA)" id="184">
 		<category>Games</category>
@@ -11449,13 +11449,6 @@
 		<rom name="Bust A Move (Japan).cue" size="85" crc="093618f5" md5="54580d0e9ddf34b66dc6d9df4f390026" sha1="e7de60fd35311e414ace6da1b733cc3bffd4f296"/>
 		<rom name="Bust A Move (Japan).bin" size="398602848" crc="a5d75d2d" md5="2a890623789fc241f250ae3e85513046" sha1="f0c6797a3a4d418afa69200c3fb62813f3457081"/>
 	</game>
-	<game name="Bust A Move (Japan) (Demo)" id="43794">
-		<category>Demos</category>
-		<serial>PAPX 90028</serial>
-		<description>Bust A Move (Japan) (Demo)</description>
-		<rom name="Bust A Move (Japan) (Demo).cue" size="92" crc="690ab85a" md5="fc8945d71293a241f45a97f13c32b121" sha1="87d955890cd6f50dbe266d7684e906ac1718c0b0"/>
-		<rom name="Bust A Move (Japan) (Demo).bin" size="312291504" crc="78dffda6" md5="f412d65c473b27713e79b6e7153393df" sha1="5869688701bdf7d72815791d6da0bb575437c659"/>
-	</game>
 	<game name="Bust A Move (Japan) (Disc 1) (Genteiban)" id="7905">
 		<category>Games</category>
 		<serial>SLPS 01232</serial>
@@ -11470,6 +11463,13 @@
 		<rom name="Bust A Move (Japan) (Disc 2) (Premium CD-ROM) (Genteiban).cue" size="123" crc="8bcbd2a1" md5="3fc9933c084faa861a01242ea0ed1193" sha1="b73e6ac9a9e7ad48de987248ae8c5f9f5b508a23"/>
 		<rom name="Bust A Move (Japan) (Disc 2) (Premium CD-ROM) (Genteiban).bin" size="296977632" crc="df99a8e2" md5="e6879b4f703704de97f1f55f7af09569" sha1="2febdd43aab08299c09d3180309e486619741bb5"/>
 	</game>
+	<game name="Bust A Move (Japan) (Otameshi Disc)" id="43794">
+		<category>Demos</category>
+		<serial>PAPX 90028</serial>
+		<description>Bust A Move (Japan) (Otameshi Disc)</description>
+		<rom name="Bust A Move (Japan) (Otameshi Disc).cue" size="101" crc="4b00db58" md5="6be2ca086e30fcc32b9b4ec256372a45" sha1="638409afb20b57e297669a8337436141c470b25d"/>
+		<rom name="Bust A Move (Japan) (Otameshi Disc).bin" size="312291504" crc="78dffda6" md5="f412d65c473b27713e79b6e7153393df" sha1="5869688701bdf7d72815791d6da0bb575437c659"/>
+	</game>
 	<game name="Bust A Move 2 - Dance Tengoku Mix (Japan)" id="3723">
 		<category>Games</category>
 		<serial>SLPM 86219</serial>
@@ -11477,12 +11477,12 @@
 		<rom name="Bust A Move 2 - Dance Tengoku Mix (Japan).cue" size="107" crc="18c82081" md5="bd9e566fbb6821058340c47c0ba2822e" sha1="4272fbad52ca80b3b97210dc621f4975d8598f9a"/>
 		<rom name="Bust A Move 2 - Dance Tengoku Mix (Japan).bin" size="559035120" crc="5cdade58" md5="e66918a9a2e5102464c60eab26e39169" sha1="bb569316816b0e765adde10657e0cc7e89ade964"/>
 	</game>
-	<game name="Bust A Move 2 - Dance Tengoku Mix (Japan) (Demo)" id="6753">
+	<game name="Bust A Move 2 - Dance Tengoku Mix (Japan) (Taikenban)" id="6753">
 		<category>Demos</category>
 		<serial>SLPM 80410</serial>
-		<description>Bust A Move 2: Dance Tengoku Mix (Japan) (Demo)</description>
-		<rom name="Bust A Move 2 - Dance Tengoku Mix (Japan) (Demo).cue" size="114" crc="86a51764" md5="a40ddf4a63bcea366304326ae28620a5" sha1="cb3a6bceb3e9285fc0913eaf41b3cc9195dbee66"/>
-		<rom name="Bust A Move 2 - Dance Tengoku Mix (Japan) (Demo).bin" size="556365600" crc="cfa04c0b" md5="f807fb618e660961e121b361370fda1e" sha1="f5a9d09e96af39a08b6f548a7deecd6f6d265e7e"/>
+		<description>Bust A Move 2: Dance Tengoku Mix (Japan) (Taikenban)</description>
+		<rom name="Bust A Move 2 - Dance Tengoku Mix (Japan) (Taikenban).cue" size="119" crc="974ee84a" md5="8f9f5c6cd79ae70452d5dca36bf57826" sha1="d248b0bfbf9f74adf8721c3c15b1e0094ebe672e"/>
+		<rom name="Bust A Move 2 - Dance Tengoku Mix (Japan) (Taikenban).bin" size="556365600" crc="cfa04c0b" md5="f807fb618e660961e121b361370fda1e" sha1="f5a9d09e96af39a08b6f548a7deecd6f6d265e7e"/>
 	</game>
 	<game name="Bust-A-Groove (Europe) (En,Fr,De,Es,It)" id="6146">
 		<category>Games</category>
@@ -107517,12 +107517,12 @@
 		<rom name="Uranai, The - Ren'ai Seiza Uranai (Japan).cue" size="107" crc="aadd7205" md5="ecdb90c4021effb0af8e2a79633d1c5f" sha1="1779399032447ab1915ae1c3a5fe999e9b674e02"/>
 		<rom name="Uranai, The - Ren'ai Seiza Uranai (Japan).bin" size="85100064" crc="ebd3cfb3" md5="6e08de739c8e5ee48b4b4a0d596a5059" sha1="a364a6bad53562f3068979f4b56f1683e18af619"/>
 	</game>
-	<game name="Urawaza Mahjong - Korette Tenwatte Yatsukai (Japan)" id="37018">
+	<game name="Urawaza Mahjong - Kore tte Tenhou tte Yatsu kai (Japan)" id="37018">
 		<category>Games</category>
-		<serial>SLPS 02807</serial>
-		<description>Urawaza Mahjong: Korette Tenwatte Yatsukai (Japan)</description>
-		<rom name="Urawaza Mahjong - Korette Tenwatte Yatsukai (Japan).cue" size="117" crc="3028ff48" md5="a205c1122ac09033531e264e71a9331c" sha1="ca6550ef616b6133177991bcd363de312a94ff82"/>
-		<rom name="Urawaza Mahjong - Korette Tenwatte Yatsukai (Japan).bin" size="412641936" crc="b742804b" md5="593402fab0aedf551e9f3eacf62fdf3d" sha1="9d2d255846abf4e48aecc3dfbead649b7c50271e"/>
+		<serial>SLPS 02807, SLPS 91468</serial>
+		<description>Urawaza Mahjong: Kore tte Tenhou tte Yatsu kai (Japan)</description>
+		<rom name="Urawaza Mahjong - Kore tte Tenhou tte Yatsu kai (Japan).cue" size="121" crc="ac97e8af" md5="1c77fc1285620fe27f397313537d75ae" sha1="a80fac3ec7d490cb2c81c778d87ef28145e93912"/>
+		<rom name="Urawaza Mahjong - Kore tte Tenhou tte Yatsu kai (Japan).bin" size="412641936" crc="b742804b" md5="593402fab0aedf551e9f3eacf62fdf3d" sha1="9d2d255846abf4e48aecc3dfbead649b7c50271e"/>
 	</game>
 	<game name="Urban Chaos (Europe) (En,Es,It)" id="618">
 		<category>Games</category>
