@@ -3,6 +3,11 @@ name: Publish DAT data and Pages
 on:
   workflow_dispatch:
     inputs:
+      renewal:
+        description: 'Metadata only. Use off for acquisition or checkpoint recovery.'
+        type: choice
+        options: ['off', 'if-due', 'now']
+        default: 'off'
       bootstrap:
         description: New independent deployment only (not the existing site migration)
         type: boolean
@@ -17,6 +22,7 @@ on:
         default: ''
   schedule:
     - cron: '37 4 * * *'
+    - cron: '23 2,6,10,14,18,22 * * *'
 
 permissions:
   actions: read
@@ -27,9 +33,11 @@ permissions:
 jobs:
   publish:
     if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || vars.DAT_PUBLISH_ENABLED == 'true')
-    uses: MoonlarkStudios/romd-dat-catalogs/.github/workflows/publish-synthetic.yml@f2a77c67f6466c2a9629045ed5a8206ffd9d21ed
+    uses: MoonlarkStudios/romd-dat-catalogs/.github/workflows/publish-synthetic.yml@712acc081fe98b923f4c573be6b18b5168097f3e
     with:
-      tooling_ref: 'f2a77c67f6466c2a9629045ed5a8206ffd9d21ed'
+      tooling_ref: '712acc081fe98b923f4c573be6b18b5168097f3e'
+      # Only the daily schedule contacts providers. Other schedules check freshness.
+      renewal: ${{ github.event_name == 'schedule' && github.event.schedule != '37 4 * * *' && 'if-due' || inputs.renewal || 'off' }}
       bootstrap: ${{ inputs.bootstrap || false }}
       migration_site: ${{ inputs.migration_site || '' }}
       recovery_checkpoint: ${{ inputs.recovery_checkpoint || '' }}
