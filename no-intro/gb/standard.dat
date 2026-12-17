@@ -4,7 +4,7 @@
 		<id>46</id>
 		<name>Nintendo - Game Boy</name>
 		<description>Nintendo - Game Boy</description>
-		<version>20261212-061341</version>
+		<version>20261217-070718</version>
 		<author>1988reload, aci68, akubi, Arctic Circle System, Aringon, baldjared, Bent, BigFred, BitLooter, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, darthcloud, DeadSkullzJr, Densetsu, DeriLoko3, ElBarto, foxe, fuzzball, Gefflon, Goratrix, Hiccup, hking0036, InternalLoss, Jack, jimmsu, Just001Kim, kazumi213, leekindo, Lesserkuma, Madeline, NESBrew12, NGEfreak, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Psychofox11, psykopat, rarenight, relax, RetroUprising, rpg2813, sCZther, ShiroeNL, smesgr, SonGoku, Tauwasser, togemet2, UnlockerPT, xNo, xprism, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -3374,10 +3374,10 @@
 		<description>Guns&amp;Riders (World) (Aftermarket) (Unl)</description>
 		<rom name="Guns&amp;Riders (World) (Aftermarket) (Unl).gb" size="32768" crc="af58a3b0" md5="cf975880261a3767a64a28cc4357966e" sha1="c5bb09e1c094e256e611f96595976b67692f5bd4" sha256="7f17db198d5d5f2e13b6ff53cc24b8d2bbbf06015abfd8219e7cb13d76008150"/>
 	</game>
-	<game name="Gunship (World) (Aftermarket) (Unl)" id="2042">
+	<game name="Gunship (World) (Digital) (Aftermarket) (Unl)" id="2042" cloneofid="2667">
 		<category>Games</category>
-		<description>Gunship (World) (Aftermarket) (Unl)</description>
-		<rom name="Gunship (World) (Aftermarket) (Unl).gb" size="131072" crc="bd31eef8" md5="6a7cb6e2df241e843569c539b724bb5d" sha1="a801977c3746799cfb4d8bdfd679e45cccd3b719" sha256="8ffce4ae18d1cbefec02683d9edaa98d9d9838069a64e16087ecded1de643dc3"/>
+		<description>Gunship (World) (Digital) (Aftermarket) (Unl)</description>
+		<rom name="Gunship (World) (Digital) (Aftermarket) (Unl).gb" size="131072" crc="bd31eef8" md5="6a7cb6e2df241e843569c539b724bb5d" sha1="a801977c3746799cfb4d8bdfd679e45cccd3b719" sha256="8ffce4ae18d1cbefec02683d9edaa98d9d9838069a64e16087ecded1de643dc3"/>
 	</game>
 	<game name="HAL Wrestling (USA)" id="0508">
 		<description>HAL Wrestling (USA)</description>

@@ -4,7 +4,7 @@
 		<id>47</id>
 		<name>Nintendo - Game Boy Color</name>
 		<description>Nintendo - Game Boy Color</description>
-		<version>20261209-142358</version>
+		<version>20261217-070114</version>
 		<author>1988reload, akubi, Arctic Circle System, Aringon, baldjared, Bent, BigFred, bikerspade, BitLooter, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, ChuckD, coraz, darthcloud, DeadSkullzJr, Densetsu, DeriLoko3, Flashfire42, foxe, fuzzball, Gefflon, Goratrix, gordonj, Hiccup, hking0036, InternalLoss, Jack, Just001Kim, kaos, kazumi213, Lesserkuma, Madeline, MisterSheeple, Money_114, NESBrew12, NGEfreak, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, PPLToast, Psychofox11, psykopat, rarenight, relax, Rifu, root, sCZther, ShiroeNL, SonGoku, Tauwasser, togemet2, UnlockerPT, Whovian9369, xprism, xuom2, zg</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -4337,6 +4337,11 @@
 		<description>Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan) (SGB Enhanced) (GB Compatible)</description>
 		<rom name="Honkaku Yonin Uchi Mahjong - Mahjong Ou (Japan) (SGB Enhanced) (GB Compatible).gbc" size="1048576" crc="8ed4bbba" md5="1639e77b02227d996f17ff5bec16c1b8" sha1="222487f14aaaa8f0bb536a09238e63ac95636208"/>
 	</game>
+	<game name="Hop 'n' Revoke (World) (v1.2) (Aftermarket) (Unl)" id="3070">
+		<category>Games</category>
+		<description>Hop 'n' Revoke (World) (v1.2) (Aftermarket) (Unl)</description>
+		<rom name="Hop 'n' Revoke (World) (v1.2) (Aftermarket) (Unl).gbc" size="262144" crc="2e18ae70" md5="90ce78c7fef5b1bc1cbbfe9287a939a5" sha1="712238c4a16316c9a3fdef7d06c2c8e96593b4fd" sha256="6ab050142e0be08762a78d5b600a4e003f9c32b7b554b5d50e36bd7fc1ece8f1"/>
+	</game>
 	<game name="Hopp It (World) (Aftermarket) (Unl)" id="2432">
 		<category>Games</category>
 		<description>Hopp It (World) (Aftermarket) (Unl)</description>
@@ -4591,15 +4596,20 @@
 		<description>Jay und die Spielzeugdiebe (Germany)</description>
 		<rom name="Jay und die Spielzeugdiebe (Germany).gbc" size="1048576" crc="73f4f6da" md5="29f2b4c6d1f163f728e79f9c7400e016" sha1="dd01d68bab2d3615f173e4c9c94da56248fab580"/>
 	</game>
-	<game name="Jayro's Game Boy Test Cartridge (World) (v1.18) (GB Compatible) (Aftermarket) (Unl)" id="2029">
+	<game name="Jayro's Game Boy Test Cartridge (World) (v1.18) (GB Compatible) (Aftermarket) (Unl)" id="2029" cloneofid="3069">
 		<category>Applications</category>
 		<description>Jayro's Game Boy Test Cartridge (World) (v1.18) (GB Compatible) (Aftermarket) (Unl)</description>
 		<rom name="Jayro's Game Boy Test Cartridge (World) (v1.18) (GB Compatible) (Aftermarket) (Unl).gbc" size="524288" crc="9e97ac30" md5="a7cbe9020334450987694c3d417105f6" sha1="c07237d0f9c13b36ac2fcc5324b6e81122b0e189" sha256="8829a7bac5289d9b15e3abd0697b6c089379d3ca8584966772e165e0f2314435"/>
 	</game>
-	<game name="Jayro's Game Boy Test Cartridge (World) (v2.4.0) (SGB Enhanced) (GB Compatible) (Aftermarket) (Unl)" id="2733" cloneofid="2029">
+	<game name="Jayro's Game Boy Test Cartridge (World) (v2.4.0) (SGB Enhanced) (GB Compatible) (Aftermarket) (Unl)" id="2733" cloneofid="3069">
 		<category>Applications</category>
 		<description>Jayro's Game Boy Test Cartridge (World) (v2.4.0) (SGB Enhanced) (GB Compatible) (Aftermarket) (Unl)</description>
 		<rom name="Jayro's Game Boy Test Cartridge (World) (v2.4.0) (SGB Enhanced) (GB Compatible) (Aftermarket) (Unl).gbc" size="1048576" crc="c20d46c9" md5="2f3305e223c920d069f7cbd41ff6cce1" sha1="9a41f79f5a8eff83d2e3dcc1c1f1daf04ceaba32" sha256="27b70caae28ce537c0ccacf1b87d46f7f7cd8dfd980c6479a211736082d5dd58"/>
+	</game>
+	<game name="Jayro's Game Boy Test Cartridge (World) (v3.0.1) (GB Compatible) (Aftermarket) (Unl)" id="3069">
+		<category>Applications</category>
+		<description>Jayro's Game Boy Test Cartridge (World) (v3.0.1) (GB Compatible) (Aftermarket) (Unl)</description>
+		<rom name="Jayro's Game Boy Test Cartridge (World) (v3.0.1) (GB Compatible) (Aftermarket) (Unl).gbc" size="524288" crc="a2e66afb" md5="2f385491692eaf91ecfcbb31490e3cb1" sha1="778cc9b059b03d31258ee28368861ab888381e4a" sha256="b41fcdaa65547578d7ec7fe6efc45321548e495d2c80155dd892d7626f51b493"/>
 	</game>
 	<game name="Jeff Gordon XS Racing (USA) (GB Compatible)" id="0520">
 		<description>Jeff Gordon XS Racing (USA) (GB Compatible)</description>
@@ -10002,10 +10012,10 @@
 		<description>Toki Tori (USA, Europe) (En,Ja,Fr,De,Es)</description>
 		<rom name="Toki Tori (USA, Europe) (En,Ja,Fr,De,Es).gbc" size="1048576" crc="0a0f9289" md5="e1bf59102bcd5e3601f4b24b3e873fd2" sha1="2025275bb55710594e990ab61cde622947a2fa8d"/>
 	</game>
-	<game name="Toki Tori (World) (Limited Run Games) [UNDUMPED]" id="1617" cloneofid="1208">
+	<game name="Toki Tori (World) (Limited Run Games)" id="1617" cloneofid="1208">
 		<category>Games</category>
-		<description>Toki Tori (World) (Limited Run Games) [UNDUMPED]</description>
-		<rom name="Toki Tori (World) (Limited Run Games) [UNDUMPED]" status="nodump"/>
+		<description>Toki Tori (World) (Limited Run Games)</description>
+		<rom name="Toki Tori (World) (Limited Run Games).gbc" size="1048576" crc="95ed1bbb" md5="c4cd01431ee31f93df2b6693dec77cfd" sha1="4879f77037a440d40bb6c5360f7d6eafdc11cf35" sha256="5f532ceee8cfd524ae924853becb42a68aa30ba9154c466337f37dd014bc0dab"/>
 	</game>
 	<game name="Toki Tori - Ultimate Edition (World) (ModRetro Chromatic)" id="2590" cloneofid="1208">
 		<description>Toki Tori - Ultimate Edition (World) (ModRetro Chromatic)</description>
