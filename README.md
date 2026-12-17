@@ -11,23 +11,24 @@ The small caller workflow pins both that implementation and its tooling checkout
 to the same commit. Update both pins together. Configure Pages for Actions and
 follow the tooling repository's deployment runbook before enabling the schedule.
 The existing root/online keys must be preserved when migrating an existing site.
+Pull requests check the caller against the template at the pinned tooling revision.
+
+## Acquisition and renewal
+
+Daily acquisition checks No-Intro and Redump. A separate check every four
+hours renews valid signed metadata when 18 hours or less remain. It reuses the
+published commit and preserves provider health, DAT bytes and check times.
+Both schedules honor `DAT_PUBLISH_ENABLED` and share a single publication lock.
+
+For manual dispatch, keep `renewal` set to `off` for acquisition or checkpoint
+recovery. Use `if-due` to run the freshness check or `now` for an early renewal.
+Expiry requires [verified checkpoint recovery](https://github.com/MoonlarkStudios/romd-dat-catalogs/blob/main/docs/deployment.md#publication-failure-and-pause).
 
 Only extracted DAT changes produce data commits. Metadata renewal uses Pages
-artifacts, without data-branch commits. Git retains history: never force-push,
-rewrite commits, enable Git LFS for DATs, or trim history while signed indexes
-may reference it. ROMD retains its installed document locally.
+artifacts, without data-branch commits. Never force-push, rewrite commits,
+enable Git LFS for DATs or trim history while signed indexes may reference
+it. ROMD retains its installed document locally.
 
-Public upstream mirroring is disabled until redistribution is qualified. The
-initial publication can use synthetic fixtures. No credentials or private keys
-belong in this repository.
-
-
-The proposed No-Intro SNES slice uses `no-intro/snes/standard.dat` and shared
-system `snes` (Datomatic `49`). Keep `NOINTRO_SNES_PUBLISH_ENABLED` unset or false
-until the reviewed rollout. [Redistribution approval and public-catalog reconciliation](https://github.com/MoonlarkStudios/romd-dat-catalogs/blob/069bff51587ead4bcc62e6942af2bc8364ce3af0/docs/nointro-snes-qualification.md)
-are recorded for this slice. The overview counter remains 14 above the public
-database total, but every public DAT-enabled archive ID is present in the export.
-This pin update does not enable mirroring or add a DAT. Roll out
-compatible publisher readers before deploying its extended signed registry;
-older strict readers reject the new provider. Existing PSX, root keys, metadata
-versions, schedule, and artifact-before-reference publication remain in place.
+Keep credentials and private keys out of this repository. Qualify new sources
+before enabling them. The [No-Intro SNES qualification](https://github.com/MoonlarkStudios/romd-dat-catalogs/blob/069bff51587ead4bcc62e6942af2bc8364ce3af0/docs/nointro-snes-qualification.md)
+records an example of redistribution review and public catalog reconciliation.

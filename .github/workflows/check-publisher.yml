@@ -1,0 +1,40 @@
+name: Check DAT publisher
+
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/**'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: .github
+          persist-credentials: false
+      - name: Read the immutable tooling revision
+        id: tooling
+        run: |
+          set -euo pipefail
+          pin=$(sed -nE "s/^ +tooling_ref: '([0-9a-f]{40})'$/\1/p" .github/workflows/publish.yml)
+          [[ "$pin" =~ ^[0-9a-f]{40}$ ]]
+          echo "pin=$pin" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: MoonlarkStudios/romd-dat-catalogs
+          ref: ${{ steps.tooling.outputs.pin }}
+          sparse-checkout: templates/data-repository/.github/workflows
+          persist-credentials: false
+          path: tooling
+      - name: Verify both pins and the publication schedule against the reviewed caller
+        env:
+          PIN: ${{ steps.tooling.outputs.pin }}
+        run: |
+          set -euo pipefail
+          template=tooling/templates/data-repository/.github/workflows/publish.yml
+          sed -E "s/[0-9a-f]{40}/$PIN/g" "$template" | diff -u - .github/workflows/publish.yml
