@@ -4,7 +4,7 @@
 		<id>47</id>
 		<name>Nintendo - Game Boy Color</name>
 		<description>Nintendo - Game Boy Color</description>
-		<version>20261217-070114</version>
+		<version>20261217-115253</version>
 		<author>1988reload, akubi, Arctic Circle System, Aringon, baldjared, Bent, BigFred, bikerspade, BitLooter, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, ChuckD, coraz, darthcloud, DeadSkullzJr, Densetsu, DeriLoko3, Flashfire42, foxe, fuzzball, Gefflon, Goratrix, gordonj, Hiccup, hking0036, InternalLoss, Jack, Just001Kim, kaos, kazumi213, Lesserkuma, Madeline, MisterSheeple, Money_114, NESBrew12, NGEfreak, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, PPLToast, Psychofox11, psykopat, rarenight, relax, Rifu, root, sCZther, ShiroeNL, SonGoku, Tauwasser, togemet2, UnlockerPT, Whovian9369, xprism, xuom2, zg</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -3357,6 +3357,11 @@
 	<game name="Game Boy Gallery 4 (Australia) (SGB Enhanced) (GB Compatible)" id="0382" cloneofid="0378">
 		<description>Game Boy Gallery 4 (Australia) (SGB Enhanced) (GB Compatible)</description>
 		<rom name="Game Boy Gallery 4 (Australia) (SGB Enhanced) (GB Compatible).gbc" size="1048576" crc="2549fdde" md5="fca034c2494a20c8a75dd1ff0bcc7545" sha1="fb8b98ae16f79fd70d2c0f0911dfcb2fdf1e7149" status="verified"/>
+	</game>
+	<game name="Game Boy Horror (World) (Aftermarket) (Pirate)" id="3072">
+		<category>Games</category>
+		<description>Game Boy Horror (World) (Aftermarket) (Pirate)</description>
+		<rom name="Game Boy Horror (World) (Aftermarket) (Pirate).gbc" size="2097152" crc="402d36e6" md5="6d573ed8ed5b79d5396f8a3252226bec" sha1="f687e349f10885bcdea494d7704089a9a56b3d52" sha256="5a81b8fb7b1dde4ac070e59b46f8dda50903106bf389c5d5de317d3b291cf454"/>
 	</game>
 	<game name="Game Boy Wars 2 (Japan) (SGB Enhanced) (GB Compatible)" id="0383">
 		<description>Game Boy Wars 2 (Japan) (SGB Enhanced) (GB Compatible)</description>
