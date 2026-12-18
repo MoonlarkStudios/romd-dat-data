@@ -33,9 +33,10 @@ permissions:
 jobs:
   publish:
     if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || vars.DAT_PUBLISH_ENABLED == 'true')
-    uses: MoonlarkStudios/romd-dat-catalogs/.github/workflows/publish-synthetic.yml@cf1e87896b7885884e9f81e111869246d91c7ed2
+    uses: MoonlarkStudios/romd-dat-catalogs/.github/workflows/publish-synthetic.yml@42e8f4e2623f10f2a2a9955a78e2147b882c88e2
     with:
-      tooling_ref: 'cf1e87896b7885884e9f81e111869246d91c7ed2'
+      tooling_ref: '42e8f4e2623f10f2a2a9955a78e2147b882c88e2'
+      dedicated_no_intro: ${{ vars.DAT_NOINTRO_DEDICATED != 'false' }}
       # Only the daily schedule contacts providers. Other schedules check freshness.
       renewal: ${{ github.event_name == 'schedule' && github.event.schedule != '37 4 * * *' && 'if-due' || inputs.renewal || 'off' }}
       bootstrap: ${{ inputs.bootstrap || false }}

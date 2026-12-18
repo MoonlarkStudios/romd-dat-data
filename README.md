@@ -15,9 +15,17 @@ Pull requests check the caller against the template at the pinned tooling revisi
 
 ## Acquisition and renewal
 
-Daily acquisition checks No-Intro and Redump. A separate check every four
-hours renews valid signed metadata when 18 hours or less remain. It reuses the
-published commit and preserves provider health, DAT bytes and check times.
+Daily acquisition runs No-Intro on a dedicated read-only macOS runner. The
+Ubuntu publisher verifies its inputs, checks Redump, signs the directory and
+deploys Pages. If two consecutive catalogs exhaust their attempts
+with the same connection failure, the publisher skips that provider for the
+rest of the run. See the
+[runner runbook](https://github.com/MoonlarkStudios/romd-dat-catalogs/blob/main/docs/deployment.md#dedicated-no-intro-acquisition)
+for the connectivity check and `DAT_NOINTRO_DEDICATED=false` fallback.
+
+A separate check every four hours renews valid signed metadata when 18 hours
+or less remain. It reuses the published commit and preserves provider health,
+DAT bytes and check times.
 Both schedules honor `DAT_PUBLISH_ENABLED` and share a single publication lock.
 
 For manual dispatch, keep `renewal` set to `off` for acquisition or checkpoint
