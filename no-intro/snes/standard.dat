@@ -4,7 +4,7 @@
 		<id>49</id>
 		<name>Nintendo - Super Nintendo Entertainment System</name>
 		<description>Nintendo - Super Nintendo Entertainment System</description>
-		<version>20261225-013440</version>
+		<version>20261227-014511</version>
 		<author>1988reload, aci68, alcoatjez, Arctic Circle System, BigFred, bikerspade, Blank, BlueMoon, buckwheat, C. V. Reynolds, chillerecke, coraz, DarkMatterCore, DeadSkullzJr, DeriLoko3, einstein95, Flashfire42, Gefflon, Goratrix, HeroponRIkiBestest, Hiccup, Jack, jimmsu, kazumi213, Madeline, MeguCocoa, MisterSheeple, Money_114, NESBrew12, nnssxx, norkmetnoil577, NovaAurora, number, omonim2007, Powerpuff, PPLToast, Psychofox11, psykopat, rarenight, relax, Rifu, sCZther, ShiroeNL, SonGoku, Special T, Tauwasser, TeamEurope, togemet2, Vigi, xuom2</author>
 		<homepage>No-Intro</homepage>
 		<url>https://www.no-intro.org</url>
@@ -3991,6 +3991,11 @@
 		<category>Preproduction</category>
 		<description>Dragon - The Bruce Lee Story (USA) (Beta)</description>
 		<rom name="Dragon - The Bruce Lee Story (USA) (Beta).sfc" size="442032" crc="6715e04e" md5="2f7db74c66532e1ef33a082a90cb8046" sha1="db0058c81772096a20d74b34de4a10128670f889" sha256="122c50b1358bee9575e184b980c894021dc0386828c4d5c52a21be61229ecf98"/>
+	</game>
+	<game name="Dragon Ball - Advanced Adventure (World) (Aftermarket) (Pirate)" id="4649">
+		<category>Games</category>
+		<description>Dragon Ball - Advanced Adventure (World) (Aftermarket) (Pirate)</description>
+		<rom name="Dragon Ball - Advanced Adventure (World) (Aftermarket) (Pirate).sfc" size="8388608" crc="deae4e55" md5="1a65d314249520d19c529b401f9296ea" sha1="082e1727b353a0092e9929d6f2df56939139605d" sha256="36488adb735bda7565f55901524bfe45ae3b678e8d41ca9d2a5690b2baa25515"/>
 	</game>
 	<game name="Dragon Ball Z - Chomutujeon (Korea)" id="0631" cloneofid="0640">
 		<category>Games</category>
@@ -11804,7 +11809,7 @@
 	<game name="Ninja Gaiden Trilogy (USA) (Xbox)" id="4647" cloneofid="1820">
 		<category>Games</category>
 		<description>Ninja Gaiden Trilogy (USA) (Xbox)</description>
-		<rom name="Ninja Gaiden Trilogy (USA) (Xbox).sfc" size="1572864" crc="7b4cfd69" md5="04730423aebbcd2f249a1ab1386a2051" sha1="43d74d58f3b66c69742dd1e65a546a8fa9c3ed58" sha256="f7571d6cde6744f305af9378637e081df63487c90539e49ffd1cdda74efd3f21" mia="yes" serial="ANRE (USA)"/>
+		<rom name="Ninja Gaiden Trilogy (USA) (Xbox).sfc" size="1572864" crc="7b4cfd69" md5="04730423aebbcd2f249a1ab1386a2051" sha1="43d74d58f3b66c69742dd1e65a546a8fa9c3ed58" sha256="f7571d6cde6744f305af9378637e081df63487c90539e49ffd1cdda74efd3f21" serial="ANRE (USA)"/>
 	</game>
 	<game name="Ninja Ryuuken Den Tomoe (Japan)" id="1821" cloneofid="1820">
 		<category>Games</category>
@@ -11814,7 +11819,7 @@
 	<game name="Ninja Ryuuken Den Tomoe (USA) (Ja) (Xbox)" id="4648" cloneofid="1820">
 		<category>Games</category>
 		<description>Ninja Ryuuken Den Tomoe (USA) (Ja) (Xbox)</description>
-		<rom name="Ninja Ryuuken Den Tomoe (USA) (Ja) (Xbox).sfc" size="1572864" crc="61043643" md5="153d042c149706434b6e9b677981a5c9" sha1="66416ab528cefea57a877e96b9e73b868a392c33" sha256="57bde3640497ecdbc176e2e511e1872114fa0fb8aa8d233458e761408b557ed4" mia="yes" serial="ANRE (USA)"/>
+		<rom name="Ninja Ryuuken Den Tomoe (USA) (Ja) (Xbox).sfc" size="1572864" crc="61043643" md5="153d042c149706434b6e9b677981a5c9" sha1="66416ab528cefea57a877e96b9e73b868a392c33" sha256="57bde3640497ecdbc176e2e511e1872114fa0fb8aa8d233458e761408b557ed4" serial="ANRE (USA)"/>
 	</game>
 	<game name="Ninjawarriors (USA)" id="1823" cloneofid="1824">
 		<category>Games</category>
@@ -18805,10 +18810,10 @@
 		<description>Super R-Type (USA)</description>
 		<rom name="Super R-Type (USA).sfc" size="1048576" crc="8b22c830" md5="cfcd1ff3da5309e5021efaa58012058d" sha1="44b0a3b66756b04ebc5753f78613feadb85d6b74" sha256="05c7f6461209020785fba33007e1830820aa44ada4b1a6f991d936bf2335b15b" status="verified"/>
 	</game>
-	<game name="Super R-Type (USA) (Retro-Bit) (Aftermarket) (Unl)" id="4627" cloneofid="2834">
+	<game name="Super R-Type (USA) (Retro-Bit)" id="4627" cloneofid="2834">
 		<category>Games</category>
-		<description>Super R-Type (USA) (Retro-Bit) (Aftermarket) (Unl)</description>
-		<rom name="Super R-Type (USA) (Retro-Bit) (Aftermarket) (Unl).sfc" size="1048576" crc="ca468ca4" md5="74df3176c2fd2920473905cdc46fb886" sha1="5b903b8354d99f76fb3c2958e4a54bfc843efae9" sha256="9c9afb2b76fc5bc3c1f609e265d86cd33174c73cfe77a5f430001438fbde609c" mia="yes"/>
+		<description>Super R-Type (USA) (Retro-Bit)</description>
+		<rom name="Super R-Type (USA) (Retro-Bit).sfc" size="1048576" crc="ca468ca4" md5="74df3176c2fd2920473905cdc46fb886" sha1="5b903b8354d99f76fb3c2958e4a54bfc843efae9" sha256="9c9afb2b76fc5bc3c1f609e265d86cd33174c73cfe77a5f430001438fbde609c"/>
 	</game>
 	<game name="Super R.B.I. Baseball (USA)" id="2837">
 		<category>Games</category>
@@ -19406,6 +19411,36 @@
 		<category>Games</category>
 		<description>Super Virtua Fighter (World) (v2.1) (NTSC) (Aftermarket) (Pirate)</description>
 		<rom name="Super Virtua Fighter (World) (v2.1) (NTSC) (Aftermarket) (Pirate).sfc" size="2097152" crc="f7f07820" md5="882d5918075e8d9f28e0471968fc1c7a" sha1="3775915c05f1f70ab968107deadd27a33de525d9" sha256="a0d447482ef5f52ae70dacf9d6a62d2f5f9666b03607fc08629c14099e687034"/>
+	</game>
+	<game name="Super Virtua Fighter (World) (v2.0) (PAL) (Aftermarket) (Pirate)" id="4654" cloneofid="4645">
+		<category>Games</category>
+		<description>Super Virtua Fighter (World) (v2.0) (PAL) (Aftermarket) (Pirate)</description>
+		<rom name="Super Virtua Fighter (World) (v2.0) (PAL) (Aftermarket) (Pirate).sfc" size="2097152" crc="30c31681" md5="74021c7664491140034508d850856ee1" sha1="a05ab5c4288bcc6cdbfa3ba7da934188619e7892" sha256="10107495a0ccd1c5f793433bf7b688a7fdadb1d02c2e78a9b5115bfb5058718d"/>
+	</game>
+	<game name="Super Virtua Fighter (World) (v2.0) (NTSC) (Aftermarket) (Pirate)" id="4655" cloneofid="4645">
+		<category>Games</category>
+		<description>Super Virtua Fighter (World) (v2.0) (NTSC) (Aftermarket) (Pirate)</description>
+		<rom name="Super Virtua Fighter (World) (v2.0) (NTSC) (Aftermarket) (Pirate).sfc" size="2097152" crc="2aa3959c" md5="8c9bbe90b583b9a688656d6b5bd85eb7" sha1="d6dcd8fc432d83128b9a89e63344abcd9e1576ad" sha256="f5fb7366666dbf440682f30d1df93a6f52260aac8e8cf5563b0cef850c4bb7c8"/>
+	</game>
+	<game name="Super Virtua Racing (World) (v1.1) (PAL) (Aftermarket) (Pirate)" id="4650">
+		<category>Games</category>
+		<description>Super Virtua Racing (World) (v1.1) (PAL) (Aftermarket) (Pirate)</description>
+		<rom name="Super Virtua Racing (World) (v1.1) (PAL) (Aftermarket) (Pirate).sfc" size="2097152" crc="0ef48e23" md5="7bd35b39306317e516a5030232a5b2f6" sha1="e2a83c19b8c3da3079487fdb515fb49706a9e43e" sha256="2c852bf6a205279098cac317bd9d31fbbf0b1c73b5b9524910643dd28003c55a"/>
+	</game>
+	<game name="Super Virtua Racing (World) (v1.1) (NTSC) (Aftermarket) (Pirate)" id="4651" cloneofid="4650">
+		<category>Games</category>
+		<description>Super Virtua Racing (World) (v1.1) (NTSC) (Aftermarket) (Pirate)</description>
+		<rom name="Super Virtua Racing (World) (v1.1) (NTSC) (Aftermarket) (Pirate).sfc" size="2097152" crc="9a5ae11b" md5="f45f895fe957a6449b12ca736568e6a3" sha1="da97a614011f2e2a4e977b6688875945e88b9564" sha256="d29f8bbdacdc6dec95e160aba2b4900068e67bdcfee86745f0d6fafbf4cbc02f"/>
+	</game>
+	<game name="Super Virtua Racing (World) (PAL) (Aftermarket) (Pirate)" id="4652" cloneofid="4650">
+		<category>Games</category>
+		<description>Super Virtua Racing (World) (PAL) (Aftermarket) (Pirate)</description>
+		<rom name="Super Virtua Racing (World) (PAL) (Aftermarket) (Pirate).sfc" size="2097152" crc="d5ecdae9" md5="a0cf62ebef5d487de25399a380ae8b3e" sha1="1d049973fe13f64ac4dd432ab1b5cfa944fb735f" sha256="f52bfc2b5f79abbf819f0c675b5d065a948fd5b8497add148cb0c961afe6add8"/>
+	</game>
+	<game name="Super Virtua Racing (World) (NTSC) (Aftermarket) (Pirate)" id="4653" cloneofid="4650">
+		<category>Games</category>
+		<description>Super Virtua Racing (World) (NTSC) (Aftermarket) (Pirate)</description>
+		<rom name="Super Virtua Racing (World) (NTSC) (Aftermarket) (Pirate).sfc" size="2097152" crc="b82de768" md5="1409ffacaaa6ae8b6b1c9f4c5bde1e36" sha1="2a29ea5d54c204c92c394f51bf5c3d1654a38527" sha256="24bc3d5ef8fcd163e2cfb2d15315c69279789042ac6e78047f69b2997c20f855"/>
 	</game>
 	<game name="Super Volley II (Japan)" id="2923" cloneofid="1111">
 		<category>Games</category>
