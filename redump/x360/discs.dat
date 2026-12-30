@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Microsoft - Xbox 360</name>
-		<description>Microsoft - Xbox 360 - Datfile (3751) (2026-12-27 03-03-51)</description>
-		<version>2026-12-27 03-03-51</version>
-		<date>2026-12-27 03-03-51</date>
+		<description>Microsoft - Xbox 360 - Datfile (3752) (2026-12-30 07-18-37)</description>
+		<version>2026-12-30 07-18-37</version>
+		<date>2026-12-30 07-18-37</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -1543,7 +1543,6 @@
 	</game>
 	<game name="Beatles, The - Rock Band (World) (En,Fr,De,Es,It)" id="36255">
 		<category>Games</category>
-		<serial>EA-2225</serial>
 		<description>Beatles, The: Rock Band (World) (En,Fr,De,Es,It)</description>
 		<rom name="Beatles, The - Rock Band (World) (En,Fr,De,Es,It).iso" size="7838695424" crc="169ce9bb" md5="69defd30fb664d36ebcaf201eeae27e0" sha1="abce566748aa7de299caa106a4fcd5a1179c9ec4"/>
 	</game>
@@ -1811,7 +1810,6 @@
 	</game>
 	<game name="BioShock Infinite (World) (En,Fr,De,Es,It,Pt)" id="52057">
 		<category>Games</category>
-		<serial>TT-2141</serial>
 		<description>BioShock Infinite (World) (En,Fr,De,Es,It,Pt)</description>
 		<rom name="BioShock Infinite (World) (En,Fr,De,Es,It,Pt).iso" size="8738846720" crc="97643271" md5="03dee3ccddb257f005101d930bd81612" sha1="1f8554c98105e9a0a871c50bbcfc0943802d3f4c"/>
 	</game>
@@ -2986,7 +2984,6 @@
 	</game>
 	<game name="Call of Duty - Modern Warfare 3 (USA, Europe)" id="37074">
 		<category>Games</category>
-		<serial>AV-2251</serial>
 		<description>Call of Duty: Modern Warfare 3 (USA, Europe)</description>
 		<rom name="Call of Duty - Modern Warfare 3 (USA, Europe).iso" size="8738846720" crc="8021a551" md5="e5d890dd4d59d1fed9792c9b6f0364d1" sha1="3d79c295f4778eff3dc19090c5e6f5c968d5c618"/>
 	</game>
@@ -3373,7 +3370,6 @@
 	</game>
 	<game name="Chromehounds (USA, Europe) (En,Ja,Fr,De)" id="14835">
 		<category>Games</category>
-		<serial>SE-2004</serial>
 		<description>Chromehounds (USA, Europe) (En,Ja,Fr,De)</description>
 		<rom name="Chromehounds (USA, Europe) (En,Ja,Fr,De).iso" size="7834892288" crc="75161a36" md5="7d695e15d9d3c53a15c0ee9c2e4649b5" sha1="fe2a443cdf31ade0dc3af866c28983b0e28d3398"/>
 	</game>
@@ -10385,7 +10381,6 @@
 	</game>
 	<game name="Important Update (USA)" id="62793">
 		<category>Applications</category>
-		<serial>XB-2006</serial>
 		<description>Important Update (USA)</description>
 		<rom name="Important Update (USA).cue" size="88" crc="719bb6d8" md5="c4b8f9382cb225a57bb73d9f6b1553f3" sha1="9cb29983526c83e7d6c08e6dc5c482c4769fcdf0"/>
 		<rom name="Important Update (USA).bin" size="121711296" crc="9dd8a14b" md5="9748b92954ced29aca89d9107bd5446e" sha1="467593040b6472b6e8cd8bdaaad01deff8d490df"/>
@@ -11122,11 +11117,10 @@
 		<description>King of Fighters XII, The (World) (En,Ja,Fr,De,Es,It)</description>
 		<rom name="King of Fighters XII, The (World) (En,Ja,Fr,De,Es,It).iso" size="7838695424" crc="8358a8b3" md5="e0a982b47ef1dc36fed8c70d4be20afc" sha1="87c5b219b689be1a4e14dba91108ede127620042"/>
 	</game>
-	<game name="King of Fighters XIII, The (World)" id="57381">
+	<game name="King of Fighters XIII, The (World) (En,Ja,Fr,De,Es,It,Zh,Ko)" id="57381">
 		<category>Games</category>
-		<serial>SN-2012</serial>
-		<description>King of Fighters XIII, The (World)</description>
-		<rom name="King of Fighters XIII, The (World).iso" size="7838695424" crc="5abaa919" md5="937c9983a3eed899aaf62fa8beb258fa" sha1="ba17e3310aadac544953a5fcb4d890677fd63dae"/>
+		<description>King of Fighters XIII, The (World) (En,Ja,Fr,De,Es,It,Zh,Ko)</description>
+		<rom name="King of Fighters XIII, The (World) (En,Ja,Fr,De,Es,It,Zh,Ko).iso" size="7838695424" crc="5abaa919" md5="937c9983a3eed899aaf62fa8beb258fa" sha1="ba17e3310aadac544953a5fcb4d890677fd63dae"/>
 	</game>
 	<game name="King's Quest - The Complete Collection (USA) (En,Fr,De)" id="103334">
 		<category>Games</category>
@@ -13540,7 +13534,6 @@
 	</game>
 	<game name="N3 - Ninety-Nine Nights (USA, Europe) (En,Fr,De,Es,It)" id="12506">
 		<category>Games</category>
-		<serial>MS-2011</serial>
 		<description>N3: Ninety-Nine Nights (USA, Europe) (En,Fr,De,Es,It)</description>
 		<rom name="N3 - Ninety-Nine Nights (USA, Europe) (En,Fr,De,Es,It).iso" size="7834892288" crc="31ea5cb3" md5="13fbd26bceb66eace90a4c6f0d12d771" sha1="bad37596f661a1d4f6443c2f8c0a95fa3c96f474"/>
 	</game>
@@ -13875,6 +13868,12 @@
 		<serial>TT-2031</serial>
 		<description>NBA 2K7 (Europe) (En,Fr,De,Es,It)</description>
 		<rom name="NBA 2K7 (Europe) (En,Fr,De,Es,It).iso" size="7834892288" crc="2e2b40cd" md5="7e024123eac6008097749b84a76c01e0" sha1="2e5264401455686fc00dc0577cf19cdd8b7e50dc"/>
+	</game>
+	<game name="NBA 2K7 (Korea)" id="141460">
+		<category>Games</category>
+		<serial>TT-2031</serial>
+		<description>NBA 2K7 (Korea)</description>
+		<rom name="NBA 2K7 (Korea).iso" size="7834892288" crc="dbc1a9a8" md5="0c431d6d9813ffb986a167b8f6856e59" sha1="c326df72c4203c2a5904faedff2351212b4b62e8"/>
 	</game>
 	<game name="NBA 2K7 (USA)" id="59744">
 		<category>Games</category>
@@ -14334,7 +14333,7 @@
 	</game>
 	<game name="Need for Speed - Rivals (USA, Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Pl,Ru)" id="60795">
 		<category>Games</category>
-		<serial>EA-2502, 100275403301</serial>
+		<serial>EA-2502</serial>
 		<description>Need for Speed: Rivals (USA, Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Pl,Ru)</description>
 		<rom name="Need for Speed - Rivals (USA, Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Pl,Ru).iso" size="8738846720" crc="15208524" md5="199539a3c6bfc1cf342c32c07129333e" sha1="e9a42f78926466ca36de1fa92dfd449c579de4a0"/>
 	</game>
@@ -15401,14 +15400,12 @@
 	</game>
 	<game name="Original Xbox Game Support - August 2006 (1.5) (USA)" id="108718">
 		<category>Applications</category>
-		<serial>XF-2001</serial>
 		<description>Original Xbox Game Support: August 2006 (1.5) (USA)</description>
 		<rom name="Original Xbox Game Support - August 2006 (1.5) (USA).cue" size="118" crc="4f3bd0c2" md5="465b5fabc4aedede9f9e1a7ea5cb849a" sha1="0a86d9fcb7cef87270ddc4eaa99fb39f7fa81e61"/>
 		<rom name="Original Xbox Game Support - August 2006 (1.5) (USA).bin" size="7992096" crc="19e91407" md5="3f3c006c84368890a4f33021345f6858" sha1="2769f0abac25fe37088e08359d3d45f423897733"/>
 	</game>
 	<game name="Original Xbox Game Support - December 2005 (1.2) (USA, Canada)" id="115203">
 		<category>Applications</category>
-		<serial>XF-2001</serial>
 		<description>Original Xbox Game Support: December 2005 (1.2) (USA, Canada)</description>
 		<rom name="Original Xbox Game Support - December 2005 (1.2) (USA, Canada).cue" size="128" crc="10e23626" md5="298c3481fc2d3e84f176e637b8c3ffa7" sha1="58f8f06d447b8c91d23cc6ce4531879b92ef542d"/>
 		<rom name="Original Xbox Game Support - December 2005 (1.2) (USA, Canada).bin" size="4642848" crc="5117405b" md5="ab98e75457028d11c5b9d746dd792808" sha1="fafec9ca3dd075034e5e4d8e1d3b0360684fe01e"/>
@@ -16032,7 +16029,6 @@
 	</game>
 	<game name="Pinball Hall of Fame - The Williams Collection (USA)" id="16341">
 		<category>Games</category>
-		<serial>CV-2007</serial>
 		<description>Pinball Hall of Fame: The Williams Collection (USA)</description>
 		<rom name="Pinball Hall of Fame - The Williams Collection (USA).iso" size="7838695424" crc="d734b9a2" md5="45930f2947f20f149eb2c8390a3b6063" sha1="76e1cfa11892984ebc4329d0da6fb4a8862021b4"/>
 	</game>
@@ -16164,7 +16160,6 @@
 	</game>
 	<game name="Prince of Persia (USA, Europe) (En,Fr,De,Es,It,Nl)" id="9722">
 		<category>Games</category>
-		<serial>US-2060</serial>
 		<description>Prince of Persia (USA, Europe) (En,Fr,De,Es,It,Nl)</description>
 		<rom name="Prince of Persia (USA, Europe) (En,Fr,De,Es,It,Nl).iso" size="7835492352" crc="da42e93a" md5="1c5d299264a09a81ac06540225dd5db6" sha1="39f4d88979100e2abb74eb1a40c62decd685b670"/>
 	</game>
@@ -16252,7 +16247,6 @@
 	</game>
 	<game name="Project Gotham Racing 4 (World) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru,Cs,Hu)" id="11813">
 		<category>Games</category>
-		<serial>MS-2041</serial>
 		<description>Project Gotham Racing 4 (World) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru,Cs,Hu)</description>
 		<rom name="Project Gotham Racing 4 (World) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru,Cs,Hu).iso" size="7835492352" crc="8ded8ed7" md5="9d3bb32e8ea6301f54019cc51ffa8608" sha1="45dac3fe332a80f9164a33821c84b0e816bac600"/>
 	</game>
@@ -16694,7 +16688,7 @@
 	</game>
 	<game name="Red Dead Redemption (World) (En,Fr,De,Es,It)" id="13298">
 		<category>Games</category>
-		<serial>TT-2091, 5248082/DVD</serial>
+		<serial>TT-2091</serial>
 		<description>Red Dead Redemption (World) (En,Fr,De,Es,It)</description>
 		<rom name="Red Dead Redemption (World) (En,Fr,De,Es,It).iso" size="7838695424" crc="11ca8be9" md5="2dbabdb7be8bd034829c90a7380d6aa6" sha1="7051eaf8d64701406dc896ddc35719d6c96fec94"/>
 	</game>
@@ -17044,7 +17038,6 @@
 	</game>
 	<game name="Rock Band (USA)" id="42251">
 		<category>Games</category>
-		<serial>EA-2089</serial>
 		<description>Rock Band (USA)</description>
 		<rom name="Rock Band (USA).iso" size="7835492352" crc="cb449b05" md5="d92706e38da9aca998ae7806ed7267eb" sha1="684515879e284011a69208800ff3e2e73f3e00d3"/>
 	</game>
@@ -17086,7 +17079,6 @@
 	</game>
 	<game name="Rock Band 2 (USA)" id="42252">
 		<category>Games</category>
-		<serial>EA-2153</serial>
 		<description>Rock Band 2 (USA)</description>
 		<rom name="Rock Band 2 (USA).iso" size="7835492352" crc="35301de3" md5="1351e68026a79b863d913e8b0a87b106" sha1="9c5d9792cd2401b946da539aacbe8cf294d0a7e4"/>
 	</game>
@@ -17958,14 +17950,12 @@
 	</game>
 	<game name="Shodai Xbox Game Gokansei Update Disc - 2007-nen 11-gatsuban (Japan)" id="139881">
 		<category>Applications</category>
-		<serial>XF-2001</serial>
 		<description>Shodai Xbox Game Gokansei Update Disc: 2007-nen 11-gatsuban (Japan)</description>
 		<rom name="Shodai Xbox Game Gokansei Update Disc - 2007-nen 11-gatsuban (Japan).cue" size="134" crc="2c86e0a7" md5="e45364e6412d40c056c0ba8781fb0153" sha1="1466bd2816eeffa12393a410ec77d862a65ea910"/>
 		<rom name="Shodai Xbox Game Gokansei Update Disc - 2007-nen 11-gatsuban (Japan).bin" size="15652560" crc="42ad76c6" md5="d3eb5dc16e6ab11a79766a0e742640ac" sha1="13dc25f7f96f0238a195b36612679d0bc31bcc81"/>
 	</game>
 	<game name="Shodai Xbox Game Gokansei Update Disc - 2007-nen 7-gatsuban (Japan) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)" id="34143">
 		<category>Applications</category>
-		<serial>XF-2001</serial>
 		<description>Shodai Xbox Game Gokansei Update Disc: 2007-nen 7-gatsuban (Japan) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)</description>
 		<rom name="Shodai Xbox Game Gokansei Update Disc - 2007-nen 7-gatsuban (Japan) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru).cue" size="168" crc="da3573b1" md5="10c99a5a1a0b0ec77b33066323dbe3ff" sha1="d5906c490d4b18013aaebe6d92be9d07bc0714b3"/>
 		<rom name="Shodai Xbox Game Gokansei Update Disc - 2007-nen 7-gatsuban (Japan) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru).bin" size="15285648" crc="5d80f39d" md5="92499cd65c32115e945dc6386da7decb" sha1="a82de31f0bb36fc3bc9437fbc6bd5488a3fad6f1"/>
@@ -19447,7 +19437,6 @@
 	</game>
 	<game name="TimeShift (USA, Europe) (En,Fr,Es,It)" id="20045">
 		<category>Games</category>
-		<serial>VU-2010</serial>
 		<description>TimeShift (USA, Europe) (En,Fr,Es,It)</description>
 		<rom name="TimeShift (USA, Europe) (En,Fr,Es,It).iso" size="7835492352" crc="2b565ad3" md5="694977f9cd3ff7d72647f90c6719bccb" sha1="04b6a4a9ba2e0e6b4388c0a67c59c0ccfa8a5229"/>
 	</game>
@@ -20686,7 +20675,7 @@
 	</game>
 	<game name="Warriors - Legends of Troy (Europe) (En,Fr,De,Es,It)" id="72081">
 		<category>Games</category>
-		<serial>KO-2032, KO203203E0X11</serial>
+		<serial>KO-2032</serial>
 		<description>Warriors: Legends of Troy (Europe) (En,Fr,De,Es,It)</description>
 		<rom name="Warriors - Legends of Troy (Europe) (En,Fr,De,Es,It).iso" size="7838695424" crc="3937f4fd" md5="2db546bc3361ac02aa8bb2ec6514cd24" sha1="47e8fb9ae06a8370d6d715ed58a98fc751e56994"/>
 	</game>
@@ -20974,7 +20963,6 @@
 	</game>
 	<game name="Wolfenstein (World) (En,Fr,De,Es,It,Ru)" id="13296">
 		<category>Games</category>
-		<serial>AV-2014</serial>
 		<description>Wolfenstein (World) (En,Fr,De,Es,It,Ru)</description>
 		<rom name="Wolfenstein (World) (En,Fr,De,Es,It,Ru).iso" size="7838695424" crc="6783631a" md5="b308a3800e4710d7eed6d9967040f6c2" sha1="84283e07016e064889589d7c49145e880ff728ea"/>
 	</game>
@@ -21028,25 +21016,25 @@
 	</game>
 	<game name="Wolfenstein - The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 1)" id="39013">
 		<category>Games</category>
-		<serial>BS-2037, BS-203701W--X14</serial>
+		<serial>BS-2037</serial>
 		<description>Wolfenstein: The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 1)</description>
 		<rom name="Wolfenstein - The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 1).iso" size="8738846720" crc="1b621be5" md5="a975e6724fda43731645d8e207aa0a8b" sha1="13ad647ab4b6f8f0cb6f1a70f0b8811148e502a2"/>
 	</game>
 	<game name="Wolfenstein - The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 2)" id="39014">
 		<category>Games</category>
-		<serial>BS-2037, BS-203701W--X24</serial>
+		<serial>BS-2037</serial>
 		<description>Wolfenstein: The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 2)</description>
 		<rom name="Wolfenstein - The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 2).iso" size="8738846720" crc="64f8882d" md5="c526743a1a35800d1fcfdef5681b4b19" sha1="fded816abac0af7a328ac6fa78370691ccd037e7"/>
 	</game>
 	<game name="Wolfenstein - The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 3)" id="39015">
 		<category>Games</category>
-		<serial>BS-2037, BS-203701W--X34</serial>
+		<serial>BS-2037</serial>
 		<description>Wolfenstein: The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 3)</description>
 		<rom name="Wolfenstein - The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 3).iso" size="8738846720" crc="4d81838c" md5="2483e4f6896631a4921e7026e93836cf" sha1="22aded568e51835ae3dd7c48cdca59e1a4da39e5"/>
 	</game>
 	<game name="Wolfenstein - The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 4)" id="39016">
 		<category>Games</category>
-		<serial>BS-2037, BS-203701W--X44</serial>
+		<serial>BS-2037</serial>
 		<description>Wolfenstein: The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 4)</description>
 		<rom name="Wolfenstein - The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 4).iso" size="8738846720" crc="7368f0c9" md5="b4ad67a8675ba177743b2e9fee9ba8ea" sha1="11c1e675164872f85cbe8bb626472a2989d8d00f"/>
 	</game>
